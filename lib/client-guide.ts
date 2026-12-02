@@ -133,8 +133,8 @@ export const clientNeeds: ClientNeed[] = [
     title: "Customer support (AI + human)",
     plain:
       "Customers get fast, correct answers 24/7 — and a real person for refunds, complaints, and tricky cases.",
-    fit: "AI Chat Assistant from $99/mo, or a dedicated Support Desk agent at $899/mo.",
-    plan: "support-desk",
+    fit: "AI Chat Assistant $99/mo · Live Chat Team $399/mo · dedicated agent $999/mo · phone agent $1,399/mo.",
+    plan: "support-shared",
     cta: "Talk to us",
   },
   {
@@ -142,7 +142,7 @@ export const clientNeeds: ClientNeed[] = [
     title: "Sales & lead generation",
     plain:
       "The right leads get personal outreach and follow-ups, and booked calls land on your calendar.",
-    fit: "Sales Assistant at $999/mo — research, outreach, follow-ups, and booked meetings.",
+    fit: "AI Lead Generation $599/mo · dedicated Sales Assistant $1,299/mo · Sales Caller $1,799/mo.",
     plan: "sales-team",
     cta: "Talk to us",
   },
@@ -172,8 +172,8 @@ const PLAN_PICK: Record<string, string> = {
   audit: "Talk to an expert",
   enterprise: "Talk to an expert",
   ai: "Talk about AI testing",
-  "support-desk": "Support Desk — $899/mo",
-  "sales-team": "Sales Assistant — $999/mo",
+  "support-shared": "Live Chat Team — $399/mo",
+  "sales-team": "Sales Assistant — $1,299/mo",
   build: "Fixed-price build",
 };
 

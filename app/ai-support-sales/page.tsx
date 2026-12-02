@@ -6,9 +6,12 @@ import {
   SUPPORT_SALES_PATH,
   supportSalesCustom,
   supportSalesFaqs,
+  salesPlans,
+  supportPlans,
   supportSalesHref,
   supportSalesOffer,
   supportSalesPlans,
+  type SupportSalesPlan,
   supportSalesSteps,
   supportSalesWhyUs,
 } from "@/lib/support-sales";
@@ -74,6 +77,85 @@ const faqJsonLd = {
     acceptedAnswer: { "@type": "Answer", text: item.answer },
   })),
 };
+
+function PlanGroup({
+  id,
+  title,
+  note,
+  plans,
+}: {
+  id: string;
+  title: string;
+  note: string;
+  plans: SupportSalesPlan[];
+}) {
+  return (
+    <div id={id} className="mt-12 scroll-mt-24">
+      <h3 className="font-[family-name:var(--font-display)] text-2xl font-extrabold text-slate-900">
+        {title}
+      </h3>
+      <p className="mt-2 text-muted">{note}</p>
+      <ul
+        className={`mt-6 grid gap-5 md:grid-cols-2 ${
+          plans.length >= 4 ? "xl:grid-cols-4" : "lg:grid-cols-3"
+        }`}
+      >
+        {plans.map((plan) => (
+          <li key={plan.id} className="h-full">
+            <article
+              className={`flex h-full flex-col rounded-2xl border bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-brand/15 ${
+                plan.featured ? "border-brand ring-2 ring-brand/20" : "border-line"
+              }`}
+            >
+              <p className="flex items-center justify-between gap-2 text-xs font-bold uppercase tracking-[0.12em]">
+                <span className="rounded-full bg-brand-soft px-2.5 py-1 text-brand-deep">
+                  {plan.level}
+                </span>
+                {plan.featured ? <span className="text-brand">Popular</span> : null}
+              </p>
+              <h4 className="mt-4 font-[family-name:var(--font-display)] text-lg font-bold text-slate-900">
+                {plan.name}
+              </h4>
+              <p className="mt-2 flex items-baseline gap-1">
+                <span className="font-[family-name:var(--font-display)] text-3xl font-extrabold text-brand-deep">
+                  {plan.priceLabel}
+                </span>
+                <span className="text-sm text-muted">{plan.priceNote}</span>
+              </p>
+              {plan.setupNote ? (
+                <p className="mt-1 text-sm font-semibold text-slate-600">{plan.setupNote}</p>
+              ) : null}
+              <p className="mt-3 text-sm leading-relaxed text-muted">{plan.description}</p>
+              <p className="mt-4 rounded-xl bg-brand-soft/60 px-3 py-2 text-xs font-semibold leading-relaxed text-brand-deep">
+                Best for: {plan.bestFor}
+              </p>
+              <ul className="mt-5 flex-1 space-y-2 text-sm text-slate-700">
+                {plan.features.map((feature) => (
+                  <li key={feature} className="flex gap-2">
+                    <span className="text-brand" aria-hidden="true">
+                      ✓
+                    </span>
+                    <span>{feature}</span>
+                  </li>
+                ))}
+              </ul>
+              <Link
+                href={supportSalesHref(plan.id, "support-sales-card")}
+                className={`mt-6 inline-flex items-center justify-center rounded-xl px-4 py-3 text-sm font-bold transition ${
+                  plan.featured
+                    ? "bg-brand text-white hover:bg-brand-deep"
+                    : "border border-brand/30 bg-white text-brand-deep hover:bg-brand-soft"
+                }`}
+              >
+                {plan.ctaLabel}
+              </Link>
+            </article>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
 
 export default function SupportSalesPage() {
   return (
@@ -162,72 +244,25 @@ export default function SupportSalesPage() {
               id="plans-heading"
               className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
             >
-              Simple monthly plans
+              Plans for every budget
             </h2>
             <p className="mt-4 max-w-2xl text-lg text-muted">
               No long contracts. Your first week is risk-free — if it is not
               useful, you do not pay for it.
             </p>
           </Reveal>
-          <ul className="mt-12 grid gap-5 lg:grid-cols-3">
-            {supportSalesPlans.map((plan) => (
-              <li key={plan.id} className="h-full">
-                <article
-                  className={`flex h-full flex-col rounded-2xl border bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl hover:shadow-brand/15 sm:p-7 ${
-                    plan.featured ? "border-brand ring-2 ring-brand/20" : "border-line"
-                  }`}
-                >
-                  <p
-                    className={`mb-3 text-xs font-bold uppercase tracking-[0.16em] ${
-                      plan.featured ? "text-brand" : "text-transparent"
-                    }`}
-                  >
-                    {plan.featured ? "Most popular" : "Plan"}
-                  </p>
-                  <h3 className="font-[family-name:var(--font-display)] text-xl font-bold text-slate-900">
-                    {plan.name}
-                  </h3>
-                  <p className="mt-3 flex items-baseline gap-1">
-                    <span className="font-[family-name:var(--font-display)] text-4xl font-extrabold text-brand-deep">
-                      {plan.priceLabel}
-                    </span>
-                    <span className="text-sm text-muted">{plan.priceNote}</span>
-                  </p>
-                  {plan.setupNote ? (
-                    <p className="mt-1 text-sm font-semibold text-slate-600">
-                      {plan.setupNote}
-                    </p>
-                  ) : null}
-                  <p className="mt-3 text-sm leading-relaxed text-muted">
-                    {plan.description}
-                  </p>
-                  <p className="mt-4 rounded-xl bg-brand-soft/60 px-3 py-2 text-xs font-semibold leading-relaxed text-brand-deep">
-                    Best for: {plan.bestFor}
-                  </p>
-                  <ul className="mt-5 flex-1 space-y-2.5 text-sm text-slate-700">
-                    {plan.features.map((feature) => (
-                      <li key={feature} className="flex gap-2">
-                        <span className="text-brand" aria-hidden="true">
-                          ✓
-                        </span>
-                        <span>{feature}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <Link
-                    href={supportSalesHref(plan.id, "support-sales-card")}
-                    className={`mt-7 inline-flex items-center justify-center rounded-xl px-5 py-3 text-sm font-bold transition ${
-                      plan.featured
-                        ? "bg-brand text-white hover:bg-brand-deep"
-                        : "border border-brand/30 bg-white text-brand-deep hover:bg-brand-soft"
-                    }`}
-                  >
-                    {plan.ctaLabel}
-                  </Link>
-                </article>
-              </li>
-            ))}
-          </ul>
+          <PlanGroup
+            id="support-plans"
+            title="Customer support"
+            note="Cheapest first: AI bot → live chat team → dedicated agent → phone agent."
+            plans={supportPlans}
+          />
+          <PlanGroup
+            id="sales-plans"
+            title="Sales & lead generation"
+            note="AI-powered outreach, a dedicated sales assistant, or a sales caller."
+            plans={salesPlans}
+          />
           <aside className="mt-8 flex flex-col items-start justify-between gap-5 rounded-2xl border border-line bg-white p-6 sm:flex-row sm:items-center sm:p-7">
             <div>
               <h3 className="font-[family-name:var(--font-display)] text-lg font-bold text-slate-900">
