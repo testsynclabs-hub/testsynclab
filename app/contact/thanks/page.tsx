@@ -5,8 +5,8 @@ import { ThanksLeadTracker } from "@/components/thanks-lead-tracker";
 import { SITE_EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Audit request received",
-  description: "We received your TestSync Lab QA audit request.",
+  title: "Request received",
+  description: "We received your TestSync Lab request.",
   robots: { index: false, follow: false },
   alternates: { canonical: "/contact/thanks" },
 };
@@ -39,7 +39,7 @@ export default async function ContactThanksPage({
             ✓
           </span>
           <h1 className="mt-6 font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-emerald-950">
-            Audit request received
+            {plan === "audit" ? "Audit request received" : "Request received"}
           </h1>
           <p className="mt-3 text-base leading-relaxed text-emerald-900/80">
             Thank you — a TestSync Lab partner will reply within 24 hours on

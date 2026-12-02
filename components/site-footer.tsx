@@ -5,23 +5,25 @@ import { SITE_EMAIL, SITE_LINKEDIN, SITE_NAME } from "@/lib/site";
 
 /** Top 10 shown first; remainder behind “Show more”. */
 const serviceLinks = [
-  { href: "/services", label: "All services" },
-  { href: "/ai-support-sales", label: "AI support & sales teams" },
-  { href: "/saas-testing-services", label: "SaaS testing" },
+  { href: "/services", label: "Test — QA & testing" },
+  { href: "/ai-development", label: "Build — AI chatbots & development" },
+  { href: "/ai-support-sales", label: "Run — AI support & sales teams" },
+  { href: "/pricing", label: "QA pricing" },
+  { href: "/ai", label: "AI & chatbot testing" },
   { href: "/manual-testing-services", label: "Manual testing services" },
   { href: "/automation-testing-services", label: "Automation testing" },
-  { href: "/ai-qa-testing", label: "AI QA / AI SQA" },
-  { href: "/qa-as-a-service", label: "QA as a service" },
-  { href: "/api-testing-services", label: "API testing services" },
   { href: "/mobile-app-testing", label: "Mobile app testing" },
-  { href: "/software-quality-assurance", label: "Software quality assurance" },
-  { href: "/test-automation-company", label: "Test automation company" },
+  { href: "/api-testing-services", label: "API testing services" },
+  { href: "/saas-testing-services", label: "SaaS testing" },
   // More
   { href: "/services/manual-testing", label: "Manual testing" },
   { href: "/services/api-testing", label: "API testing" },
   { href: "/services/playwright-automation", label: "Playwright automation" },
   { href: "/services/performance-testing", label: "Performance testing" },
-  { href: "/ai", label: "AI testing" },
+  { href: "/ai-qa-testing", label: "AI QA / AI SQA" },
+  { href: "/qa-as-a-service", label: "QA as a service" },
+  { href: "/software-quality-assurance", label: "Software quality assurance" },
+  { href: "/test-automation-company", label: "Test automation company" },
   { href: "/quality-assurance-services", label: "Quality assurance services" },
   { href: "/sqa-services", label: "SQA services" },
   { href: "/qa-qc-services", label: "QA QC services" },
@@ -52,16 +54,17 @@ const companyLinks = [
 
 /** Top 10 shown first; remainder behind “Show more”. */
 const marketLinks = [
-  { href: "/qa-services-usa", label: "QA for US teams" },
-  { href: "/best-qa-company", label: "Best QA company" },
-  { href: "/hire-qa-testers", label: "Hire QA testers" },
+  { href: "/qa-services-usa", label: "United States" },
+  { href: "/qa-services-uk", label: "United Kingdom" },
+  { href: "/qa-services-europe", label: "Europe" },
+  { href: "/qa-services-germany", label: "Germany" },
+  { href: "/qa-services-canada", label: "Canada" },
+  { href: "/qa-services-australia", label: "Australia" },
   { href: "/remote-qa-services", label: "Remote QA services" },
-  { href: "/qa-services-uk", label: "QA for UK teams" },
-  { href: "/qa-services-canada", label: "QA for Canadian teams" },
-  { href: "/qa-services-australia", label: "QA for Australian teams" },
-  { href: "/qa-services-europe", label: "QA for European teams" },
   { href: "/outsourced-qa", label: "Outsourced QA" },
+  { href: "/hire-qa-testers", label: "Hire QA testers" },
   { href: "/qa-agency", label: "QA agency" },
+  { href: "/best-qa-company", label: "Best QA company" },
   // More
   { href: "/qa-retainer-vs-hiring", label: "Retainer vs hiring" },
   { href: "/software-testing-company", label: "Testing company" },
@@ -73,7 +76,6 @@ const marketLinks = [
   { href: "/qa-services-san-francisco", label: "QA for San Francisco" },
   { href: "/qa-services-toronto", label: "QA for Toronto" },
   { href: "/qa-services-london", label: "QA for London" },
-  { href: "/qa-services-germany", label: "QA for German teams" },
   { href: "/qa-services-austin", label: "QA for Austin" },
   { href: "/qa-services-seattle", label: "QA for Seattle" },
   { href: "/qa-services-chicago", label: "QA for Chicago" },
@@ -99,8 +101,8 @@ export function SiteFooter() {
         {SITE_NAME}
       </p>
       <p className="mt-3 max-w-xs text-sm leading-relaxed text-slate-400">
-        Remote QA retainers for SaaS teams — manual, API, Playwright, and AI
-        testing from $999/mo.
+        One senior remote team to test, build, and run your product — QA,
+        AI chatbots, development, and support & sales teams.
       </p>
       <a
         href={`mailto:${SITE_EMAIL}`}

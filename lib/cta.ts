@@ -19,6 +19,8 @@ export const PLAN_LABELS: Record<string, string> = {
   "support-desk": "Support Desk (AI + human agent)",
   "sales-team": "Sales Assistant (AI + human)",
   "support-sales-custom": "AI support & sales team",
+  build: "Build: AI / website / app",
+  general: "Free consultation",
 };
 
 export function planDisplayName(plan: string) {

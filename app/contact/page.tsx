@@ -57,6 +57,7 @@ export default async function ContactPage({
   const tool = sanitizeTool(params.tool || "not-sure");
   const aiMode = isAiInquiry(plan);
   const supportSalesMode = isSupportSalesInquiry(plan);
+  const generalMode = plan === "general" || plan === "build";
 
   return (
     <main className="flex-1">
@@ -70,10 +71,16 @@ export default async function ContactPage({
               ? "Talk about AI testing"
               : supportSalesMode
                 ? "Talk about AI support & sales"
-                : "Talk to an expert — free QA audit"}
+                : generalMode
+                  ? plan === "build"
+                    ? "Tell us what you want built"
+                    : "Free consultation — tell us what you need"
+                  : "Talk to an expert — free QA audit"}
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted">
-            {supportSalesMode
+            {generalMode
+              ? "Testing, an AI chatbot, a website or app, or support and sales help — describe it in your own words. We reply within 24 hours with a simple plan and a price."
+              : supportSalesMode
               ? "Tell us what your support inbox or sales pipeline looks like today — channels, volume, and tools. We reply within 24 hours with what to automate, what needs a person, and the right plan."
               : aiMode
               ? "Share the AI surface (chatbot, RAG, agent), the stack, and the next release date. We will recommend an AI testing sprint or an AI add-on to your QA retainer — or tell you it is not a fit yet."
