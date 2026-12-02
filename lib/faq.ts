@@ -37,9 +37,9 @@ export const faqs: FaqItem[] = [
   },
   {
     category: "Pricing",
-    question: "Is weekly capacity the same on every package?",
+    question: "How many QA hours do I get each week?",
     answer:
-      "Yes for Basic, Growth, and Scale — about 40 QA hours per week. Package price is not linked to hour caps. You pay for how deep the work goes (manual → API/automation → gates and named lead), not for fewer hours on a cheaper plan.",
+      "Starter ($499) is part-time — about 20 QA hours a week. Basic, Growth, and Scale each include about 40 QA hours per week. Package price is not linked to hour caps. You pay for how deep the work goes (manual → API/automation → gates and named lead), not for fewer hours on a cheaper plan.",
   },
   {
     category: "Pricing",
