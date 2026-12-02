@@ -213,6 +213,12 @@ export default function HomePage() {
           <Reveal className="mt-12">
             <StarterPlans />
           </Reveal>
+          <p className="mt-8 text-center text-sm font-semibold text-muted">
+            Need a specific role — support agent, CSM, collections, SDR, MIS?{" "}
+            <Link href="/hire-remote-agents" className="text-brand hover:text-brand-deep">
+              Hire remote agents by role →
+            </Link>
+          </p>
         </div>
       </section>
 

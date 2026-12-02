@@ -58,7 +58,8 @@ export default async function ContactPage({
   const aiMode = isAiInquiry(plan);
   const supportSalesMode = isSupportSalesInquiry(plan);
   const buildMode = plan.startsWith("build") || plan.startsWith("hire-");
-  const generalMode = plan === "general" || buildMode;
+  const roleMode = plan.startsWith("role-");
+  const generalMode = plan === "general" || buildMode || roleMode;
 
   return (
     <main className="flex-1">
@@ -73,7 +74,9 @@ export default async function ContactPage({
               : supportSalesMode
                 ? "Talk about AI support & sales"
                 : generalMode
-                  ? buildMode
+                  ? roleMode
+                    ? "Hire a remote agent"
+                    : buildMode
                     ? plan.startsWith("hire-")
                       ? "Hire an engineer"
                       : "Tell us what you want built"

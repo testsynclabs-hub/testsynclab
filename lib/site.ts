@@ -203,6 +203,11 @@ export const primaryNav: PrimaryNavItem[] = [
         description: "AI chat assistant plus human support and sales agents.",
       },
       {
+        href: "/hire-remote-agents",
+        label: "Hire remote agents by role",
+        description: "Support, CSM, collections, SDR, MIS — from $449/mo.",
+      },
+      {
         href: "/ai-chatbot-development",
         label: "AI chatbot development",
         description: "Website and WhatsApp chatbots from $449 setup.",
