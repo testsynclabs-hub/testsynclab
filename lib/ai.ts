@@ -9,7 +9,7 @@ export const aiOffer = {
     "Most vendors demo prompts. We test AI like a release: happy path, failure path, jailbreaks, and a golden set you can re-run when the model changes.",
 } as const;
 
-/** Why AI stays off the $499 / $999 / $1,899 / $2,799 cards */
+/** Why AI stays off the $449 / $999 / $1,899 / $2,799 cards */
 export const aiPackagePolicy = {
   headline: "AI testing stays separate from monthly QA packages",
   body: "Basic, Growth, and Scale stay predictable for product QA. AI surfaces need a short discovery before a fair quote — so we sell a scoped sprint or a retainer add-on, not a vague line item inside Basic.",

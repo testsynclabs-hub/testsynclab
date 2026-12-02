@@ -14,7 +14,7 @@ import {
 export const metadata: Metadata = {
   title: "AI Chatbot & Software Development | AI Agents, Websites & Apps",
   description:
-    "AI chatbots, AI agents, automations, websites, and web/mobile apps — built and QA-tested by one team. Fixed prices from $499 for clients in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia.",
+    "AI chatbots, AI agents, automations, websites, and web/mobile apps — built and QA-tested by one team. Fixed prices from $449 for clients in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia.",
   keywords: [
     "AI chatbot development",
     "AI agent development",
@@ -147,7 +147,7 @@ export default function AiDevelopmentPage() {
                     ))}
                   </ul>
                   <Link
-                    href={buildHref(`build-card-${item.id}`)}
+                    href={buildHref("build-card", `build-${item.id}`)}
                     className="mt-6 inline-flex items-center justify-center rounded-xl border border-brand/30 bg-white px-5 py-3 text-sm font-bold text-brand-deep transition hover:bg-brand-soft"
                   >
                     Get a price
@@ -177,7 +177,7 @@ export default function AiDevelopmentPage() {
               long contract. Month-to-month, risk-free first week.
             </p>
           </Reveal>
-          <ul className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+          <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {engineerPlans.map((plan) => (
               <li key={plan.id} className="h-full">
                 <article
@@ -216,7 +216,7 @@ export default function AiDevelopmentPage() {
                     ))}
                   </ul>
                   <Link
-                    href={buildHref(`hire-${plan.id}`)}
+                    href={buildHref("hire-card", `hire-${plan.id}`)}
                     className={`mt-6 inline-flex items-center justify-center rounded-xl px-4 py-3 text-sm font-bold transition ${
                       plan.featured
                         ? "bg-brand text-white hover:bg-brand-deep"

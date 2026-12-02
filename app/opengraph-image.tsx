@@ -48,7 +48,7 @@ export default function OpenGraphImage() {
             One remote team to test, build & grow your product
           </div>
           <div style={{ color: "#475569", fontSize: 28, maxWidth: 860 }}>
-            QA testing from $499/mo · AI chatbots & development · AI + human
+            QA testing from $449/mo · AI chatbots & development · AI + human
             support and sales teams. USA, UK, Europe, UAE & beyond.
           </div>
         </div>

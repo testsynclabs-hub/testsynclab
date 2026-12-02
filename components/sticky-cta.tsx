@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
+import { consultHref, FREE_CONSULT_LABEL } from "@/lib/cta";
 import { SITE_EMAIL } from "@/lib/site";
 
 export function StickyCta() {
@@ -10,16 +10,16 @@ export function StickyCta() {
     >
       <div className="mx-auto flex max-w-6xl gap-2">
         <a
-          href={`mailto:${SITE_EMAIL}?subject=Free%20QA%20Audit%20Request`}
+          href={`mailto:${SITE_EMAIL}?subject=Free%20Consultation%20Request`}
           className="inline-flex flex-1 items-center justify-center rounded-lg border border-brand/30 px-3 py-3 text-sm font-bold text-brand-deep"
         >
           Email Us
         </a>
         <Link
-          href={auditHref("sticky-mobile")}
+          href={consultHref("sticky-mobile")}
           className="inline-flex flex-[1.4] items-center justify-center rounded-lg bg-brand px-3 py-3 text-sm font-bold text-white"
         >
-          {FREE_QA_AUDIT_LABEL}
+          {FREE_CONSULT_LABEL}
         </Link>
       </div>
     </div>

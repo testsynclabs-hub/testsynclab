@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
-import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
+import { consultHref, FREE_CONSULT_LABEL } from "@/lib/cta";
 import {
   primaryNav,
   SITE_EMAIL,
@@ -206,10 +206,10 @@ export function SiteHeader() {
           })}
 
           <Link
-            href={auditHref("header")}
+            href={consultHref("header")}
             className="ml-2 rounded-full bg-brand px-4 py-2 text-white shadow-md shadow-brand/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-deep"
           >
-            {FREE_QA_AUDIT_LABEL}
+            {FREE_CONSULT_LABEL}
           </Link>
         </nav>
 
@@ -309,11 +309,11 @@ export function SiteHeader() {
             </li>
             <li>
               <Link
-                href={auditHref("header-mobile")}
+                href={consultHref("header-mobile")}
                 className="mt-1 inline-flex rounded-full bg-brand px-4 py-2.5 text-white"
                 onClick={() => setMobileOpen(false)}
               >
-                {FREE_QA_AUDIT_LABEL}
+                {FREE_CONSULT_LABEL}
               </Link>
             </li>
           </ul>

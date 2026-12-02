@@ -41,7 +41,7 @@ export const qaKeywordBlogPosts: BlogPost[] = [
       {
         heading: "What to buy for a weekly SaaS ship",
         paragraphs: [
-          "You rarely need three vendors. You need a pod that maps risk (SQA), explores and regresses (QA), and signs off smoke (QC). Packages from $499 on /pricing do that for USA, UK, Canada, and global teams.",
+          "You rarely need three vendors. You need a pod that maps risk (SQA), explores and regresses (QA), and signs off smoke (QC). Packages from $449 on /pricing do that for USA, UK, Canada, and global teams.",
           "AI features need AI SQA — golden sets and LLM checks — scoped separately on /ai-qa-testing so classic retainers stay predictable.",
         ],
       },
@@ -81,7 +81,7 @@ export const qaKeywordBlogPosts: BlogPost[] = [
         heading: "SQA services vs hiring an SQA engineer",
         paragraphs: [
           "Hire when you need a daily internal owner. Buy SQA services when coverage must start this month. Many teams do both over a year. Compare: /qa-retainer-vs-hiring.",
-          "Pricing stays public: Starter $499, Basic $999, Growth $1,899, Scale $2,799. AI SQA is separate.",
+          "Pricing stays public: Starter $449, Basic $999, Growth $1,899, Scale $2,799. AI SQA is separate.",
         ],
       },
       {
@@ -165,7 +165,7 @@ export const qaKeywordBlogPosts: BlogPost[] = [
       {
         heading: "Buy inside a retainer",
         paragraphs: [
-          "Regression memory needs continuity. Monthly retainers from $499 beat one-off test weekends. Audit: /contact.",
+          "Regression memory needs continuity. Monthly retainers from $449 beat one-off test weekends. Audit: /contact.",
         ],
       },
     ],

@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { AiServiceBanner } from "@/components/ai-service-banner";
+import { Pillars } from "@/components/pillars";
+import { SupportSalesBanner } from "@/components/support-sales-banner";
 import { CapabilityExplorer } from "@/components/capability-explorer";
 import { Reveal } from "@/components/reveal";
 import { capabilityAreas } from "@/lib/home-content";
@@ -8,9 +10,9 @@ import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
 import { services } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Software Testing & QA Services | Manual, API, Playwright",
+  title: "Services | QA Testing, AI Chatbot Development & Support Teams",
   description:
-    "Remote software testing services for SaaS: manual QA, API testing, Playwright automation, and performance checks. Monthly retainers from $499 — free QA audit.",
+    "All TestSync Lab services: software testing & QA (manual, API, Playwright, performance), AI chatbots, AI agents and app development, and AI + human customer support and sales teams. Starter plans from $449.",
   keywords: [
     "software testing services",
     "QA services",
@@ -18,6 +20,9 @@ export const metadata: Metadata = {
     "API testing services",
     "Playwright automation services",
     "performance testing services",
+    "AI chatbot development",
+    "customer support outsourcing",
+    "AI/ML engineer hiring",
   ],
   alternates: { canonical: "/services" },
 };
@@ -32,15 +37,15 @@ export default function ServicesPage() {
         </div>
         <div className="relative mx-auto max-w-6xl px-5 sm:px-8">
           <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand">
-            Retainer-ready coverage
+            Test · Build · Run
           </p>
           <h1 className="mt-3 font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight text-brand-deep sm:text-5xl">
-            Software testing & QA services for SaaS teams
+            Our services — QA testing, AI & development, support & sales
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted">
-            Manual, API, Playwright automation, and performance QA under clear
-            monthly retainers — plus a dedicated AI testing lane when you ship
-            chatbots or LLM features.
+            Software testing & QA services (manual, API, Playwright, and
+            performance), AI chatbots and app development, and AI + human
+            support and sales teams. Every service has a $449 starter plan.
           </p>
           <div className="mt-6 flex flex-wrap gap-3 text-sm font-semibold">
             <Link href="/services/manual-testing" className="text-brand hover:text-brand-deep">
@@ -61,6 +66,24 @@ export default function ServicesPage() {
             >
               Performance testing →
             </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="border-b border-line bg-white py-14 sm:py-16" aria-labelledby="pillars-heading">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <h2
+            id="pillars-heading"
+            className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
+          >
+            Everything we do
+          </h2>
+          <p className="mt-3 max-w-2xl text-lg text-muted">
+            Pick one or combine them — bundles get 10% off. Software testing
+            details are below.
+          </p>
+          <div className="mt-10">
+            <Pillars />
           </div>
         </div>
       </section>
@@ -169,6 +192,9 @@ export default function ServicesPage() {
       <section className="border-t border-line bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <AiServiceBanner source="services-ai" />
+          <div className="mt-6">
+            <SupportSalesBanner source="services-support-sales" />
+          </div>
         </div>
       </section>
 

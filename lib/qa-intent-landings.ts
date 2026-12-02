@@ -17,9 +17,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Senior exploratory and regression QA on retainers.",
     eyebrow: "Manual testing",
     h1: "Manual testing services for SaaS teams that still need human judgment",
-    title: "Manual Testing Services | Remote QA Retainers from $499 | TestSync Lab",
+    title: "Manual Testing Services | Remote QA Retainers from $449 | TestSync Lab",
     description:
-      "Manual testing services for US and global SaaS. Exploratory QA, regression, and release gates on monthly retainers from $499 — free audit.",
+      "Manual testing services for US and global SaaS. Exploratory QA, regression, and release gates on monthly retainers from $449 — free audit.",
     keywords: [
       "manual testing services",
       "manual QA testing",
@@ -42,7 +42,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -96,9 +96,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "QA for complex web apps and SPAs.",
     eyebrow: "Web app QA",
     h1: "Web application testing for SaaS and internal web products",
-    title: "Web Application Testing Services | Remote QA from $499 | TestSync Lab",
+    title: "Web Application Testing Services | Remote QA from $449 | TestSync Lab",
     description:
-      "Web application testing for SaaS and internal tools. Manual QA, API checks, and Playwright on retainers from $499. Free audit for US and global teams.",
+      "Web application testing for SaaS and internal tools. Manual QA, API checks, and Playwright on retainers from $449. Free audit for US and global teams.",
     keywords: [
       "web application testing",
       "web app testing services",
@@ -108,7 +108,7 @@ export const qaIntentLandings: RankLanding[] = [
       "web software testing",
     ],
     intro:
-      "Web application testing is more than browser clicks — auth, roles, APIs, and state-heavy SPAs need a risk-ranked pack. TestSync Lab delivers remote web app QA on monthly retainers from $499 for product teams shipping weekly.",
+      "Web application testing is more than browser clicks — auth, roles, APIs, and state-heavy SPAs need a risk-ranked pack. TestSync Lab delivers remote web app QA on monthly retainers from $449 for product teams shipping weekly.",
     highlights: [
       {
         title: "Risk-first coverage",
@@ -121,7 +121,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -175,9 +175,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Marketing sites, funnels, and CMS QA.",
     eyebrow: "Website testing",
     h1: "Website testing services for funnels, CMS, and launch pages",
-    title: "Website Testing Services | Form Funnel CMS QA from $499 | TestSync Lab",
+    title: "Website Testing Services | Form Funnel CMS QA from $449 | TestSync Lab",
     description:
-      "Website testing services for marketing sites, funnels, and CMS launches. Forms, tracking, responsive QA on remote retainers from $499. Free audit.",
+      "Website testing services for marketing sites, funnels, and CMS launches. Forms, tracking, responsive QA on remote retainers from $449. Free audit.",
     keywords: [
       "website testing services",
       "website QA testing",
@@ -200,7 +200,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -254,9 +254,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Chartered exploratory sessions before release.",
     eyebrow: "Exploratory QA",
     h1: "Exploratory testing services that find bugs scripts miss",
-    title: "Exploratory Testing Services | Senior QA Sessions from $499 | TestSync Lab",
+    title: "Exploratory Testing Services | Senior QA Sessions from $449 | TestSync Lab",
     description:
-      "Exploratory testing services for SaaS releases. Chartered sessions, risk notes, and engineer-ready bugs on retainers from $499. Free audit.",
+      "Exploratory testing services for SaaS releases. Chartered sessions, risk notes, and engineer-ready bugs on retainers from $449. Free audit.",
     keywords: [
       "exploratory testing services",
       "exploratory QA",
@@ -279,7 +279,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -333,9 +333,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "API, webhook, and third-party integration QA.",
     eyebrow: "Integration testing",
     h1: "Integration testing services for APIs, webhooks, and vendor connectors",
-    title: "Integration Testing Services | API Webhook QA from $499 | TestSync Lab",
+    title: "Integration Testing Services | API Webhook QA from $449 | TestSync Lab",
     description:
-      "Integration testing services for APIs, webhooks, and SaaS connectors. Contract checks and failure paths on retainers from $499. Free audit.",
+      "Integration testing services for APIs, webhooks, and SaaS connectors. Contract checks and failure paths on retainers from $449. Free audit.",
     keywords: [
       "integration testing services",
       "API integration testing",
@@ -358,7 +358,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -412,9 +412,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Chrome, Safari, Firefox, Edge release checks.",
     eyebrow: "Cross-browser QA",
     h1: "Cross-browser testing for SaaS that cannot ship Chrome-only",
-    title: "Cross Browser Testing Services | Chrome Safari Edge QA from $499",
+    title: "Cross Browser Testing Services | Chrome Safari Edge QA from $449",
     description:
-      "Cross-browser testing for SaaS and web apps. Chrome, Safari, Firefox, and Edge checks on remote retainers from $499. Free audit for US and global teams.",
+      "Cross-browser testing for SaaS and web apps. Chrome, Safari, Firefox, and Edge checks on remote retainers from $449. Free audit for US and global teams.",
     keywords: [
       "cross browser testing",
       "cross browser testing services",
@@ -437,7 +437,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -491,9 +491,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "QAaaS retainers instead of hiring headcount.",
     eyebrow: "QAaaS",
     h1: "QA as a service (QAaaS) — monthly coverage without a hire",
-    title: "QA as a Service QAaaS | Remote Retainers from $499 | TestSync Lab",
+    title: "QA as a Service QAaaS | Remote Retainers from $449 | TestSync Lab",
     description:
-      "QA as a service for SaaS teams. Monthly QAaaS retainers from $499 for manual, API, and Playwright coverage — free audit, USA and worldwide.",
+      "QA as a service for SaaS teams. Monthly QAaaS retainers from $449 for manual, API, and Playwright coverage — free audit, USA and worldwide.",
     keywords: [
       "QA as a service",
       "QAaaS",
@@ -516,7 +516,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -570,9 +570,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Named remote QA capacity for your product.",
     eyebrow: "Dedicated QA",
     h1: "Dedicated QA team on a retainer — without the payroll delay",
-    title: "Dedicated QA Team | Remote Named Testers from $499 | TestSync Lab",
+    title: "Dedicated QA Team | Remote Named Testers from $449 | TestSync Lab",
     description:
-      "Hire a dedicated QA team remotely. Named testers, release ownership, and retainers from $499 for US and global SaaS. Free audit in 24 hours.",
+      "Hire a dedicated QA team remotely. Named testers, release ownership, and retainers from $449 for US and global SaaS. Free audit in 24 hours.",
     keywords: [
       "dedicated QA team",
       "hire dedicated QA team",
@@ -595,7 +595,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -649,9 +649,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Offshore QA with senior English delivery.",
     eyebrow: "Offshore QA",
     h1: "Offshore QA testing that still ships engineer-ready bugs",
-    title: "Offshore QA Testing Services | Remote Retainers from $499 | TestSync Lab",
+    title: "Offshore QA Testing Services | Remote Retainers from $449 | TestSync Lab",
     description:
-      "Offshore QA testing for US and global SaaS. Senior English delivery, Slack/Jira bugs, retainers from $499 — not a random offshore bench. Free audit.",
+      "Offshore QA testing for US and global SaaS. Senior English delivery, Slack/Jira bugs, retainers from $449 — not a random offshore bench. Free audit.",
     keywords: [
       "offshore QA testing",
       "offshore QA services",
@@ -661,7 +661,7 @@ export const qaIntentLandings: RankLanding[] = [
       "offshore QA for startups",
     ],
     intro:
-      "Offshore QA testing only works when bugs are engineer-ready and communication is crisp. TestSync Lab is a remote/offshore-capable lab with English reporting, USD retainers from $499, and follow-the-sun handoffs for US product teams.",
+      "Offshore QA testing only works when bugs are engineer-ready and communication is crisp. TestSync Lab is a remote/offshore-capable lab with English reporting, USD retainers from $449, and follow-the-sun handoffs for US product teams.",
     highlights: [
       {
         title: "Risk-first coverage",
@@ -674,7 +674,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -728,9 +728,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Sprint-aligned QA for agile SaaS teams.",
     eyebrow: "Agile testing",
     h1: "Agile testing services for sprint-based SaaS releases",
-    title: "Agile Testing Services | Sprint QA Retainers from $499 | TestSync Lab",
+    title: "Agile Testing Services | Sprint QA Retainers from $449 | TestSync Lab",
     description:
-      "Agile testing services for Scrum and Kanban SaaS teams. Sprint QA, regression, and release gates on retainers from $499. Free audit.",
+      "Agile testing services for Scrum and Kanban SaaS teams. Sprint QA, regression, and release gates on retainers from $449. Free audit.",
     keywords: [
       "agile testing services",
       "agile QA testing",
@@ -753,7 +753,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -807,9 +807,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Payments, ledgers, and fintech workflow QA.",
     eyebrow: "Fintech QA",
     h1: "Fintech testing services for payments, ledgers, and money paths",
-    title: "Fintech Testing Services | Payments Ledger QA from $499 | TestSync Lab",
+    title: "Fintech Testing Services | Payments Ledger QA from $449 | TestSync Lab",
     description:
-      "Fintech testing services for payments, ledgers, and compliance-sensitive workflows. Remote QA retainers from $499. Free audit for US and global fintech.",
+      "Fintech testing services for payments, ledgers, and compliance-sensitive workflows. Remote QA retainers from $449. Free audit for US and global fintech.",
     keywords: [
       "fintech testing services",
       "fintech QA testing",
@@ -832,7 +832,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -886,9 +886,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Playwright-first automation partner for SaaS.",
     eyebrow: "Test automation",
     h1: "Test automation company for SaaS CI — Playwright first",
-    title: "Test Automation Company | Playwright Cypress Services from $499",
+    title: "Test Automation Company | Playwright Cypress Services from $449",
     description:
-      "Test automation company for SaaS. Playwright-first suites, Cypress support, and CI ownership on retainers from $499. Free audit for US and global teams.",
+      "Test automation company for SaaS. Playwright-first suites, Cypress support, and CI ownership on retainers from $449. Free audit for US and global teams.",
     keywords: [
       "test automation company",
       "test automation services",
@@ -911,7 +911,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -965,9 +965,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Third-party QA outside your build team.",
     eyebrow: "Independent QA",
     h1: "Independent software testing — a third-party QA lens on your release",
-    title: "Independent Software Testing | Third-Party QA from $499 | TestSync Lab",
+    title: "Independent Software Testing | Third-Party QA from $449 | TestSync Lab",
     description:
-      "Independent software testing for SaaS releases. Third-party QA retainers from $499 with unbiased risk findings. Free audit for US and global teams.",
+      "Independent software testing for SaaS releases. Third-party QA retainers from $449 with unbiased risk findings. Free audit for US and global teams.",
     keywords: [
       "independent software testing",
       "independent QA testing",
@@ -990,7 +990,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -1044,9 +1044,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Device, OS, and browser compatibility QA.",
     eyebrow: "Compatibility QA",
     h1: "Compatibility testing services across browsers, OS, and devices",
-    title: "Compatibility Testing Services | Browser Device QA from $499",
+    title: "Compatibility Testing Services | Browser Device QA from $449",
     description:
-      "Compatibility testing services for browsers, OS, and devices. Remote retainers from $499 focused on journeys that matter. Free audit.",
+      "Compatibility testing services for browsers, OS, and devices. Remote retainers from $449 focused on journeys that matter. Free audit.",
     keywords: [
       "compatibility testing services",
       "software compatibility testing",
@@ -1069,7 +1069,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -1123,9 +1123,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Heuristic UX QA for SaaS workflows.",
     eyebrow: "Usability QA",
     h1: "Usability testing services that catch confusing SaaS workflows",
-    title: "Usability Testing Services | Heuristic UX QA from $499 | TestSync Lab",
+    title: "Usability Testing Services | Heuristic UX QA from $449 | TestSync Lab",
     description:
-      "Usability testing services for SaaS workflows. Heuristic UX QA, friction notes, and release feedback on retainers from $499. Free audit.",
+      "Usability testing services for SaaS workflows. Heuristic UX QA, friction notes, and release feedback on retainers from $449. Free audit.",
     keywords: [
       "usability testing services",
       "UX testing services",
@@ -1148,7 +1148,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -1227,7 +1227,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -1281,9 +1281,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "iPhone and iPad QA on retainers.",
     eyebrow: "iOS testing",
     h1: "iOS app testing for iPhone and iPad product releases",
-    title: "iOS App Testing Services | iPhone iPad QA from $499 | TestSync Lab",
+    title: "iOS App Testing Services | iPhone iPad QA from $449 | TestSync Lab",
     description:
-      "iOS app testing for iPhone and iPad apps. Manual QA, release checks, and regression on retainers from $499. Free audit for US and global teams.",
+      "iOS app testing for iPhone and iPad apps. Manual QA, release checks, and regression on retainers from $449. Free audit for US and global teams.",
     keywords: [
       "iOS app testing",
       "iOS testing services",
@@ -1306,7 +1306,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
@@ -1360,9 +1360,9 @@ export const qaIntentLandings: RankLanding[] = [
     navDescription: "Android phone and tablet QA coverage.",
     eyebrow: "Android testing",
     h1: "Android app testing across phones, OS versions, and OEM quirks",
-    title: "Android App Testing Services | Remote Mobile QA from $499 | TestSync Lab",
+    title: "Android App Testing Services | Remote Mobile QA from $449 | TestSync Lab",
     description:
-      "Android app testing for phones and tablets. Manual QA, version matrix checks, and regression on retainers from $499. Free audit.",
+      "Android app testing for phones and tablets. Manual QA, version matrix checks, and regression on retainers from $449. Free audit.",
     keywords: [
       "Android app testing",
       "Android testing services",
@@ -1385,7 +1385,7 @@ export const qaIntentLandings: RankLanding[] = [
           "Severity, steps, environment, and evidence in Slack or Jira.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately on /ai.",
       },
