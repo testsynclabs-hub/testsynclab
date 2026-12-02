@@ -221,6 +221,80 @@ async function sendViaBrevo(options: {
   return true;
 }
 
+/** Short, plan-aware "we got it" email to the person who filled the form. Best-effort; never blocks the lead. */
+function confirmationCopy(fields: LeadFields) {
+  const first = fields.name.split(/\s+/)[0] || "there";
+  const plan = fields.plan;
+  let next =
+    "A TestSync Lab specialist will reply within 24 hours on business days with a short plan, the right package, and a price.";
+  let link = "https://www.testsynclab.com/pricing";
+  if (plan.startsWith("support") || plan.startsWith("sales")) {
+    next =
+      "We will reply within 24 hours on business days with what to automate with AI, what needs a person, and the plan that fits — from $99/month.";
+    link = "https://www.testsynclab.com/ai-support-sales";
+  } else if (plan.startsWith("build") || plan.startsWith("hire")) {
+    next =
+      "We will reply within 24 hours on business days with a simple plan, a fixed price, and a delivery date for what you want built.";
+    link = "https://www.testsynclab.com/ai-development";
+  } else if (plan === "audit") {
+    next =
+      "We will reply within 24 hours on business days with your free QA audit: the riskiest journeys in your product and what we would test first.";
+  }
+  const text = [
+    `Hi ${first},`,
+    "",
+    `Thanks for contacting ${SITE_NAME} — we have received your request.`,
+    "",
+    next,
+    "",
+    "If you have a link, staging URL, or document that would help, simply reply to this email and attach it.",
+    "",
+    `In the meantime, our plans and prices are here: ${link}`,
+    "",
+    "Best regards,",
+    `${SITE_NAME}`,
+    "QA testing · AI chatbots & development · Support & sales teams",
+    "info@testsynclab.com · https://www.testsynclab.com",
+    "",
+    "You are receiving this one-time message because this email address was entered on our contact form.",
+  ].join("\n");
+  const html = text
+    .split("\n")
+    .map((line) => (line ? `<p style="margin:0 0 10px;font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:#0f172a">${escapeHtml(line)}</p>` : ""))
+    .join("");
+  return { subject: `We received your request — ${SITE_NAME}`, text, html };
+}
+
+async function sendConfirmation(fields: LeadFields) {
+  const host = process.env.SMTP_HOST?.trim();
+  const user = process.env.SMTP_USER?.trim();
+  const pass = smtpPassword();
+  if (!host || !user || !pass || process.env.LEAD_AUTO_REPLY === "false") return;
+  const { subject, text, html } = confirmationCopy(fields);
+  const port = Number(process.env.SMTP_PORT || "465");
+  try {
+    const transporter = nodemailer.createTransport({
+      host,
+      port,
+      secure: port === 465,
+      auth: { user, pass },
+      connectionTimeout: 8000,
+      greetingTimeout: 8000,
+      socketTimeout: 8000,
+    });
+    await transporter.sendMail({
+      from: `"${SITE_NAME}" <${user}>`,
+      to: fields.email,
+      replyTo: leadMailTargets().to,
+      subject,
+      text,
+      html,
+    });
+  } catch (error) {
+    console.error("Lead confirmation email failed", error);
+  }
+}
+
 export async function submitContact(
   _prev: ContactState,
   formData: FormData,
@@ -306,6 +380,7 @@ export async function submitContact(
           email,
           to: leadMailTargets().all,
         });
+        await sendConfirmation(fields);
         return { status: "success" };
       }
     } catch (error) {
