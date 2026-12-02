@@ -107,8 +107,8 @@ export default function HomePage() {
               We <strong className="text-white">test</strong> software,{" "}
               <strong className="text-white">build</strong> AI chatbots, agents,
               websites and apps, and <strong className="text-white">run</strong>{" "}
-              AI + human support and sales teams. Senior QA engineers (6+ years
-              each) behind everything. Simple plans, fixed prices.
+              AI + human support and sales teams. Every launch is checked by our
+              own QA team. Simple plans, fixed prices.
             </p>
             <div className="animate-fade-up delay-300 mt-6 flex w-full max-w-md flex-col gap-3 sm:mt-8 sm:max-w-none sm:flex-row sm:flex-wrap">
               <Link
@@ -553,7 +553,7 @@ export default function HomePage() {
                 Monthly Packages
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-muted">
-                Part-time from $499, full-time from $999. Risk-free first
+                Part-time from $499, full-time from $499. Risk-free first
                 week, month-to-month — no long contracts.
               </p>
             </div>

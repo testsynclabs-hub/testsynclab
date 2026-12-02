@@ -51,7 +51,7 @@ export const buildOffer = {
   eyebrow: "Build — AI & development",
   title: "AI chatbots, AI agents, websites & apps — built and tested by one team",
   summary:
-    "Tell us what you need in plain words. We give you a simple plan, a fixed price, and a delivery date. Because we are QA engineers first, everything is tested before you see it.",
+    "Tell us what you need in plain words. We give you a simple plan, a fixed price, and a delivery date. Our in-house QA team tests everything before you see it.",
 } as const;
 
 export const buildServices = [

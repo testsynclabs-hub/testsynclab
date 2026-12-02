@@ -55,6 +55,6 @@ export const auditSampleSections = [
   {
     title: "Package fit",
     detail:
-      "Clear Basic / Growth / Scale recommendation — same ~40h/week capacity, depth by package, and what’s out of scope.",
+      "A clear plan recommendation — Starter, Basic, Growth, or Scale — with weekly hours, depth, and what’s out of scope.",
   },
 ] as const;

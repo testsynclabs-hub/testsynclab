@@ -5,19 +5,19 @@ export const coverageStats = [
     detail: "Practical risk map on business days — not a sales deck.",
   },
   {
-    value: "6+ yrs",
-    label: "Senior SQA leads",
-    detail: "Each founding QA lead has 6+ years of hands-on testing across web, mobile, ecommerce, and APIs.",
+    value: "3-in-1",
+    label: "Test · Build · Run",
+    detail: "QA testing, AI & software development, and support & sales teams — one partner, one weekly report.",
   },
   {
     value: "$499",
-    label: "Part-time start",
-    detail: "~20 QA hours a week on Starter, ~40 on Basic, Growth, and Scale. Risk-free first week.",
+    label: "Starting price",
+    detail: "QA from $499/mo, AI chatbots from $99/mo, websites from $799. Risk-free first week.",
   },
   {
     value: "Global",
     label: "Remote delivery",
-    detail: "Timezone-friendly pods for product teams worldwide.",
+    detail: "Working hours that overlap with the USA, UK, Europe, UAE, Saudi Arabia, and Australia.",
   },
 ] as const;
 

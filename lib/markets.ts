@@ -33,9 +33,9 @@ export const markets: MarketPage[] = [
     tier: "country",
     eyebrow: "United States",
     h1: "Remote QA services for US product teams",
-    title: "QA Services for US Startups | Remote Retainers from $999",
+    title: "QA Services for US Startups | Remote Retainers from $499",
     description:
-      "Hire a remote software QA partner for US startups and SaaS teams. Monthly retainers from $999 for manual testing, API checks, and Playwright automation — USD pricing, Slack/Jira, 24h audit.",
+      "Hire a remote software QA partner for US startups and SaaS teams. Monthly retainers from $499 for manual testing, API checks, and Playwright automation — USD pricing, Slack/Jira, 24h audit.",
     keywords: [
       "QA services USA",
       "outsourced QA United States",
@@ -50,7 +50,7 @@ export const markets: MarketPage[] = [
       {
         title: "USD retainers, not hourly drift",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799. Finance can budget quality like any other vendor — no surprise test-hour invoices after a busy sprint.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799. Finance can budget quality like any other vendor — no surprise test-hour invoices after a busy sprint.",
       },
       {
         title: "Follow-the-sun on your release",
@@ -109,9 +109,9 @@ export const markets: MarketPage[] = [
     tier: "country",
     eyebrow: "Canada",
     h1: "Remote QA services for Canadian product teams",
-    title: "QA Services for Canadian Startups | Remote Testing from $999",
+    title: "QA Services for Canadian Startups | Remote Testing from $499",
     description:
-      "Hire a remote software QA partner for Canadian startups and SaaS teams. Monthly retainers from $999 USD for manual, API, and Playwright testing — Slack/Jira cadence and a free audit in 24 hours.",
+      "Hire a remote software QA partner for Canadian startups and SaaS teams. Monthly retainers from $499 USD for manual, API, and Playwright testing — Slack/Jira cadence and a free audit in 24 hours.",
     keywords: [
       "QA services Canada",
       "outsourced QA Canada",
@@ -126,7 +126,7 @@ export const markets: MarketPage[] = [
       {
         title: "Clear USD packages",
         detail:
-          "Same public pricing as our US retainers: $999 / $1,899 / $2,799. No hidden FX games on the quote — you see the number before you start.",
+          "Same public pricing as our US retainers: $499 / $999 / $1,899 / $2,799. No hidden FX games on the quote — you see the number before you start.",
       },
       {
         title: "ET and PT handoffs",
@@ -185,9 +185,9 @@ export const markets: MarketPage[] = [
     tier: "country",
     eyebrow: "United Kingdom",
     h1: "Remote QA services for UK product teams",
-    title: "QA Services UK | Remote Testing Retainers from $999",
+    title: "QA Services UK | Remote Testing Retainers from $499",
     description:
-      "Hire a remote software QA partner for UK startups and SaaS teams. Monthly retainers from $999 USD for manual, API, and Playwright testing — Slack/Jira cadence and a free audit in 24 hours.",
+      "Hire a remote software QA partner for UK startups and SaaS teams. Monthly retainers from $499 USD for manual, API, and Playwright testing — Slack/Jira cadence and a free audit in 24 hours.",
     keywords: [
       "QA services UK",
       "outsourced QA United Kingdom",
@@ -207,7 +207,7 @@ export const markets: MarketPage[] = [
       {
         title: "Clear USD packages",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799. Finance can budget quality like any other vendor. Say if you need a UK-style invoice format before kickoff.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799. Finance can budget quality like any other vendor. Say if you need a UK-style invoice format before kickoff.",
       },
       {
         title: "GDPR-minded access",
@@ -261,9 +261,9 @@ export const markets: MarketPage[] = [
     tier: "country",
     eyebrow: "Australia",
     h1: "Remote QA services for Australian product teams",
-    title: "QA Services Australia | Remote Testing from $999",
+    title: "QA Services Australia | Remote Testing from $499",
     description:
-      "Hire a remote software QA partner for Australian startups and SaaS teams. Monthly retainers from $999 USD for manual, API, and Playwright testing — Slack/Jira cadence and a free audit in 24 hours.",
+      "Hire a remote software QA partner for Australian startups and SaaS teams. Monthly retainers from $499 USD for manual, API, and Playwright testing — Slack/Jira cadence and a free audit in 24 hours.",
     keywords: [
       "QA services Australia",
       "outsourced QA Australia",
@@ -283,7 +283,7 @@ export const markets: MarketPage[] = [
       {
         title: "USD retainers, no hourly drift",
         detail:
-          "Same public pricing: $999 / $1,899 / $2,799. No surprise test-hour invoices after a busy sprint. Ask if finance needs a custom invoice format.",
+          "Same public pricing: $499 / $999 / $1,899 / $2,799. No surprise test-hour invoices after a busy sprint. Ask if finance needs a custom invoice format.",
       },
       {
         title: "Fits AU engineering tools",
@@ -337,9 +337,9 @@ export const markets: MarketPage[] = [
     tier: "country",
     eyebrow: "Europe",
     h1: "Remote QA services for European product teams",
-    title: "QA Services Europe | Remote Testing Retainers from $999 | TestSync Lab",
+    title: "QA Services Europe | Remote Testing Retainers from $499 | TestSync Lab",
     description:
-      "Hire a remote software QA partner for European startups and SaaS teams. Monthly retainers from $999 USD for manual, API, and Playwright testing — Slack/Jira, CET-friendly overlap, free audit in 24 hours.",
+      "Hire a remote software QA partner for European startups and SaaS teams. Monthly retainers from $499 USD for manual, API, and Playwright testing — Slack/Jira, CET-friendly overlap, free audit in 24 hours.",
     keywords: [
       "QA services Europe",
       "outsourced QA Europe",
@@ -360,7 +360,7 @@ export const markets: MarketPage[] = [
       {
         title: "USD retainers EU finance can budget",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799. Clear packages beat open-ended hourly quotes. Ask if you need a custom invoice format before kickoff.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799. Clear packages beat open-ended hourly quotes. Ask if you need a custom invoice format before kickoff.",
       },
       {
         title: "GDPR-minded access",
@@ -414,9 +414,9 @@ export const markets: MarketPage[] = [
     tier: "country",
     eyebrow: "Germany",
     h1: "Remote QA services for German product teams",
-    title: "QA Services Germany | Remote Testing from $999 | TestSync Lab",
+    title: "QA Services Germany | Remote Testing from $499 | TestSync Lab",
     description:
-      "Hire a remote software QA partner for German startups and SaaS teams. Monthly retainers from $999 USD for manual, API, and Playwright testing — English reporting, Slack/Jira, free audit in 24 hours.",
+      "Hire a remote software QA partner for German startups and SaaS teams. Monthly retainers from $499 USD for manual, API, and Playwright testing — English reporting, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Germany",
       "outsourced QA Germany",
@@ -442,7 +442,7 @@ export const markets: MarketPage[] = [
       {
         title: "Predictable USD packages",
         detail:
-          "Same public pricing as our US retainers: $999 / $1,899 / $2,799. Finance can budget quality like any other vendor.",
+          "Same public pricing as our US retainers: $499 / $999 / $1,899 / $2,799. Finance can budget quality like any other vendor.",
       },
     ],
     pains: [
@@ -491,9 +491,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "New York",
     h1: "Remote QA services for New York product teams",
-    title: "QA Services New York NYC | Remote Testing Retainers from $999",
+    title: "QA Services New York NYC | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for New York and NYC SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — EST follow-the-sun handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for New York and NYC SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — EST follow-the-sun handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services New York",
       "QA testing NYC",
@@ -503,7 +503,7 @@ export const markets: MarketPage[] = [
       "software testing company NYC",
     ],
     intro:
-      "New York SaaS teams ship on Eastern Time with expensive local QA talent. TestSync Lab is a remote QA lab for NYC and broader New York product teams: senior testers, USD retainers from $999, and overnight verification so an evening deploy is checked before your next standup.",
+      "New York SaaS teams ship on Eastern Time with expensive local QA talent. TestSync Lab is a remote QA lab for NYC and broader New York product teams: senior testers, USD retainers from $499, and overnight verification so an evening deploy is checked before your next standup.",
     highlights: [
       {
         title: "Built for EST release trains",
@@ -513,7 +513,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a NYC full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a Manhattan hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a Manhattan hiring cycle.",
       },
       {
         title: "Same tools as NYC eng orgs",
@@ -567,9 +567,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "San Francisco Bay Area",
     h1: "Remote QA services for San Francisco & Bay Area teams",
-    title: "QA Services San Francisco Bay Area | Remote Retainers from $999",
+    title: "QA Services San Francisco Bay Area | Remote Retainers from $499",
     description:
-      "Hire remote QA for San Francisco and Bay Area SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — PST follow-the-sun handoffs, free audit in 24 hours.",
+      "Hire remote QA for San Francisco and Bay Area SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — PST follow-the-sun handoffs, free audit in 24 hours.",
     keywords: [
       "QA services San Francisco",
       "QA testing Bay Area",
@@ -643,9 +643,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Toronto",
     h1: "Remote QA services for Toronto product teams",
-    title: "QA Services Toronto | Remote Testing Retainers from $999 USD",
+    title: "QA Services Toronto | Remote Testing Retainers from $499 USD",
     description:
-      "Hire remote QA for Toronto startups and SaaS teams. Monthly retainers from $999 USD for manual, API, and Playwright testing — Eastern Time handoffs, Slack/Jira, free audit.",
+      "Hire remote QA for Toronto startups and SaaS teams. Monthly retainers from $499 USD for manual, API, and Playwright testing — Eastern Time handoffs, Slack/Jira, free audit.",
     keywords: [
       "QA services Toronto",
       "hire QA testers Toronto",
@@ -655,7 +655,7 @@ export const markets: MarketPage[] = [
       "QA testing GTA",
     ],
     intro:
-      "Toronto SaaS teams face US-style release pressure with a competitive local hiring market. TestSync Lab delivers senior remote QA on a USD retainer — ET-friendly handoffs, English reporting, and clear packages from $999/mo so you cover the next launch without waiting on a GTA full-time seat.",
+      "Toronto SaaS teams face US-style release pressure with a competitive local hiring market. TestSync Lab delivers senior remote QA on a USD retainer — ET-friendly handoffs, English reporting, and clear packages from $499/mo so you cover the next launch without waiting on a GTA full-time seat.",
     highlights: [
       {
         title: "ET handoffs Toronto teams understand",
@@ -665,7 +665,7 @@ export const markets: MarketPage[] = [
       {
         title: "USD packages, no hourly drift",
         detail:
-          "Same public pricing as our Canada hub: $999 / $1,899 / $2,799. Ask if finance needs a custom invoice format.",
+          "Same public pricing as our Canada hub: $499 / $999 / $1,899 / $2,799. Ask if finance needs a custom invoice format.",
       },
       {
         title: "Privacy-minded staging access",
@@ -719,9 +719,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "London",
     h1: "Remote QA services for London product teams",
-    title: "QA Services London | Remote Testing Retainers from $999",
+    title: "QA Services London | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for London startups and SaaS teams. Monthly retainers from $999 USD for manual, API, and Playwright testing — UK-hour overlap, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for London startups and SaaS teams. Monthly retainers from $499 USD for manual, API, and Playwright testing — UK-hour overlap, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services London",
       "hire QA testers London",
@@ -731,7 +731,7 @@ export const markets: MarketPage[] = [
       "QA testing UK London",
     ],
     intro:
-      "London product teams need release confidence without a slow local hire. TestSync Lab is a remote QA lab for London and UK-remote SaaS: senior testers, USD retainers from $999, UK-hour overlap for questions, and follow-the-sun verification on evening deploys.",
+      "London product teams need release confidence without a slow local hire. TestSync Lab is a remote QA lab for London and UK-remote SaaS: senior testers, USD retainers from $499, UK-hour overlap for questions, and follow-the-sun verification on evening deploys.",
     highlights: [
       {
         title: "UK-hour overlap, not a black box",
@@ -741,7 +741,7 @@ export const markets: MarketPage[] = [
       {
         title: "Clear USD packages",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799. Finance can budget quality like any other vendor.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799. Finance can budget quality like any other vendor.",
       },
       {
         title: "GDPR-minded access",
@@ -795,9 +795,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Austin / Central Texas",
     h1: "Remote QA services for Austin product teams",
-    title: "QA Services Austin | Remote Testing Retainers from $999",
+    title: "QA Services Austin | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Austin SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — CT handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Austin SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — CT handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Austin",
       "QA testing Austin TX",
@@ -807,7 +807,7 @@ export const markets: MarketPage[] = [
       "software testing company Austin",
     ],
     intro:
-      "Austin SaaS teams ship on Central Time with a competitive local talent market. TestSync Lab is a remote QA lab for Austin product teams: senior testers, USD retainers from $999, and overnight verification so an evening deploy is checked before your next standup.",
+      "Austin SaaS teams ship on Central Time with a competitive local talent market. TestSync Lab is a remote QA lab for Austin product teams: senior testers, USD retainers from $499, and overnight verification so an evening deploy is checked before your next standup.",
     highlights: [
       {
         title: "Built for CT release trains",
@@ -817,7 +817,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -871,9 +871,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Seattle / Pacific Northwest",
     h1: "Remote QA services for Seattle product teams",
-    title: "QA Services Seattle | Remote Testing Retainers from $999",
+    title: "QA Services Seattle | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Seattle SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — PT handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Seattle SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — PT handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Seattle",
       "QA testing Seattle",
@@ -883,7 +883,7 @@ export const markets: MarketPage[] = [
       "software testing company Seattle",
     ],
     intro:
-      "Seattle and PNW SaaS teams need release confidence without a slow local hire. TestSync Lab delivers remote QA for Seattle product teams with USD retainers from $999 and PT-friendly follow-the-sun handoffs.",
+      "Seattle and PNW SaaS teams need release confidence without a slow local hire. TestSync Lab delivers remote QA for Seattle product teams with USD retainers from $499 and PT-friendly follow-the-sun handoffs.",
     highlights: [
       {
         title: "Built for PT release trains",
@@ -893,7 +893,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -947,9 +947,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Chicago / Midwest",
     h1: "Remote QA services for Chicago product teams",
-    title: "QA Services Chicago | Remote Testing Retainers from $999",
+    title: "QA Services Chicago | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Chicago SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — CT handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Chicago SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — CT handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Chicago",
       "QA testing Chicago",
@@ -959,7 +959,7 @@ export const markets: MarketPage[] = [
       "software testing company Chicago",
     ],
     intro:
-      "Chicago product teams ship on Central Time and compete for scarce senior QA. TestSync Lab is a remote QA partner for Chicago SaaS: retainers from $999, Slack/Jira bugs, and overnight verification.",
+      "Chicago product teams ship on Central Time and compete for scarce senior QA. TestSync Lab is a remote QA partner for Chicago SaaS: retainers from $499, Slack/Jira bugs, and overnight verification.",
     highlights: [
       {
         title: "Built for CT release trains",
@@ -969,7 +969,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1023,9 +1023,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Los Angeles / Southern California",
     h1: "Remote QA services for Los Angeles product teams",
-    title: "QA Services Los Angeles | Remote Testing Retainers from $999",
+    title: "QA Services Los Angeles | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Los Angeles SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — PT handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Los Angeles SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — PT handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Los Angeles",
       "QA testing LA",
@@ -1035,7 +1035,7 @@ export const markets: MarketPage[] = [
       "software testing company Los Angeles",
     ],
     intro:
-      "Los Angeles SaaS and consumer product teams need QA that keeps up with weekly releases. TestSync Lab runs remote QA for LA teams on USD retainers from $999 with PT handoffs.",
+      "Los Angeles SaaS and consumer product teams need QA that keeps up with weekly releases. TestSync Lab runs remote QA for LA teams on USD retainers from $499 with PT handoffs.",
     highlights: [
       {
         title: "Built for PT release trains",
@@ -1045,7 +1045,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1099,9 +1099,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Boston / New England",
     h1: "Remote QA services for Boston product teams",
-    title: "QA Services Boston | Remote Testing Retainers from $999",
+    title: "QA Services Boston | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Boston SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — ET handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Boston SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — ET handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Boston",
       "QA testing Boston",
@@ -1111,7 +1111,7 @@ export const markets: MarketPage[] = [
       "software testing company Boston",
     ],
     intro:
-      "Boston SaaS and health-tech teams ship on Eastern Time with expensive local QA seats. TestSync Lab provides remote QA retainers from $999 with EST-friendly overnight verification.",
+      "Boston SaaS and health-tech teams ship on Eastern Time with expensive local QA seats. TestSync Lab provides remote QA retainers from $499 with EST-friendly overnight verification.",
     highlights: [
       {
         title: "Built for ET release trains",
@@ -1121,7 +1121,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1175,9 +1175,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Dallas / Fort Worth",
     h1: "Remote QA services for Dallas product teams",
-    title: "QA Services Dallas | Remote Testing Retainers from $999",
+    title: "QA Services Dallas | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Dallas SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — CT handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Dallas SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — CT handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Dallas",
       "QA testing Dallas TX",
@@ -1187,7 +1187,7 @@ export const markets: MarketPage[] = [
       "software testing company Dallas",
     ],
     intro:
-      "Dallas–Fort Worth product teams need predictable QA without a long hiring cycle. TestSync Lab delivers remote QA for Dallas SaaS on retainers from $999 with CT-friendly handoffs.",
+      "Dallas–Fort Worth product teams need predictable QA without a long hiring cycle. TestSync Lab delivers remote QA for Dallas SaaS on retainers from $499 with CT-friendly handoffs.",
     highlights: [
       {
         title: "Built for CT release trains",
@@ -1197,7 +1197,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1251,9 +1251,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Denver / Colorado",
     h1: "Remote QA services for Denver product teams",
-    title: "QA Services Denver | Remote Testing Retainers from $999",
+    title: "QA Services Denver | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Denver SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — MT handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Denver SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — MT handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Denver",
       "QA testing Denver",
@@ -1263,7 +1263,7 @@ export const markets: MarketPage[] = [
       "software testing company Denver",
     ],
     intro:
-      "Denver and Boulder SaaS teams ship on Mountain Time and often outgrow founder-led QA. TestSync Lab offers remote retainers from $999 with MT-aware follow-the-sun coverage.",
+      "Denver and Boulder SaaS teams ship on Mountain Time and often outgrow founder-led QA. TestSync Lab offers remote retainers from $499 with MT-aware follow-the-sun coverage.",
     highlights: [
       {
         title: "Built for MT release trains",
@@ -1273,7 +1273,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1327,9 +1327,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Miami / South Florida",
     h1: "Remote QA services for Miami product teams",
-    title: "QA Services Miami | Remote Testing Retainers from $999",
+    title: "QA Services Miami | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Miami SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — ET handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Miami SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — ET handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Miami",
       "QA testing Miami",
@@ -1339,7 +1339,7 @@ export const markets: MarketPage[] = [
       "software testing company Miami",
     ],
     intro:
-      "Miami and South Florida startups need release QA without waiting on a local hire. TestSync Lab runs remote QA for Miami product teams on USD retainers from $999 with EST handoffs.",
+      "Miami and South Florida startups need release QA without waiting on a local hire. TestSync Lab runs remote QA for Miami product teams on USD retainers from $499 with EST handoffs.",
     highlights: [
       {
         title: "Built for ET release trains",
@@ -1349,7 +1349,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1403,9 +1403,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Vancouver / BC",
     h1: "Remote QA services for Vancouver product teams",
-    title: "QA Services Vancouver | Remote Testing Retainers from $999",
+    title: "QA Services Vancouver | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Vancouver SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — PT handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Vancouver SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — PT handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Vancouver",
       "QA testing Vancouver",
@@ -1415,7 +1415,7 @@ export const markets: MarketPage[] = [
       "software testing company Vancouver",
     ],
     intro:
-      "Vancouver SaaS teams want USD-clear packages and PT-friendly delivery. TestSync Lab is a remote QA lab for Vancouver product teams — retainers from $999, English reporting, Slack/Jira.",
+      "Vancouver SaaS teams want USD-clear packages and PT-friendly delivery. TestSync Lab is a remote QA lab for Vancouver product teams — retainers from $499, English reporting, Slack/Jira.",
     highlights: [
       {
         title: "Built for PT release trains",
@@ -1425,7 +1425,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1479,9 +1479,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Sydney / NSW",
     h1: "Remote QA services for Sydney product teams",
-    title: "QA Services Sydney | Remote Testing Retainers from $999",
+    title: "QA Services Sydney | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Sydney SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — AEST handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Sydney SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — AEST handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Sydney",
       "QA testing Sydney",
@@ -1491,7 +1491,7 @@ export const markets: MarketPage[] = [
       "software testing company Sydney",
     ],
     intro:
-      "Sydney product teams need QA overlap that respects AEST without a slow local hire. TestSync Lab delivers remote QA for Sydney SaaS on USD retainers from $999 with AEST-friendly handoffs.",
+      "Sydney product teams need QA overlap that respects AEST without a slow local hire. TestSync Lab delivers remote QA for Sydney SaaS on USD retainers from $499 with AEST-friendly handoffs.",
     highlights: [
       {
         title: "Built for AEST release trains",
@@ -1501,7 +1501,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1555,9 +1555,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Melbourne / Victoria",
     h1: "Remote QA services for Melbourne product teams",
-    title: "QA Services Melbourne | Remote Testing Retainers from $999",
+    title: "QA Services Melbourne | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Melbourne SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — AEST handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Melbourne SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — AEST handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Melbourne",
       "QA testing Melbourne",
@@ -1567,7 +1567,7 @@ export const markets: MarketPage[] = [
       "software testing company Melbourne",
     ],
     intro:
-      "Melbourne SaaS teams ship on AEST and compete for scarce senior QA. TestSync Lab provides remote retainers from $999 with English delivery and AEST-friendly overlap.",
+      "Melbourne SaaS teams ship on AEST and compete for scarce senior QA. TestSync Lab provides remote retainers from $499 with English delivery and AEST-friendly overlap.",
     highlights: [
       {
         title: "Built for AEST release trains",
@@ -1577,7 +1577,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1631,9 +1631,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Manchester / Northern England",
     h1: "Remote QA services for Manchester product teams",
-    title: "QA Services Manchester | Remote Testing Retainers from $999",
+    title: "QA Services Manchester | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Manchester SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — UK handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Manchester SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — UK handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Manchester",
       "QA testing Manchester",
@@ -1643,7 +1643,7 @@ export const markets: MarketPage[] = [
       "software testing company Manchester",
     ],
     intro:
-      "Manchester and Northern England product teams need UK-hour overlap without London hire costs. TestSync Lab runs remote QA for Manchester SaaS on USD retainers from $999.",
+      "Manchester and Northern England product teams need UK-hour overlap without London hire costs. TestSync Lab runs remote QA for Manchester SaaS on USD retainers from $499.",
     highlights: [
       {
         title: "Built for UK release trains",
@@ -1653,7 +1653,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1707,9 +1707,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Berlin",
     h1: "Remote QA services for Berlin product teams",
-    title: "QA Services Berlin | Remote Testing Retainers from $999",
+    title: "QA Services Berlin | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Berlin SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — CET handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Berlin SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — CET handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Berlin",
       "QA testing Berlin",
@@ -1719,7 +1719,7 @@ export const markets: MarketPage[] = [
       "software testing company Berlin",
     ],
     intro:
-      "Berlin SaaS teams ship in English with CET calendars and GDPR-minded access needs. TestSync Lab delivers remote QA for Berlin product teams on USD retainers from $999.",
+      "Berlin SaaS teams ship in English with CET calendars and GDPR-minded access needs. TestSync Lab delivers remote QA for Berlin product teams on USD retainers from $499.",
     highlights: [
       {
         title: "Built for CET release trains",
@@ -1729,7 +1729,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1783,9 +1783,9 @@ export const markets: MarketPage[] = [
     tier: "city",
     eyebrow: "Amsterdam / Netherlands",
     h1: "Remote QA services for Amsterdam product teams",
-    title: "QA Services Amsterdam | Remote Testing Retainers from $999",
+    title: "QA Services Amsterdam | Remote Testing Retainers from $499",
     description:
-      "Hire remote QA for Amsterdam SaaS teams. Monthly retainers from $999 for manual, API, and Playwright testing — CET handoffs, Slack/Jira, free audit in 24 hours.",
+      "Hire remote QA for Amsterdam SaaS teams. Monthly retainers from $499 for manual, API, and Playwright testing — CET handoffs, Slack/Jira, free audit in 24 hours.",
     keywords: [
       "QA services Amsterdam",
       "QA testing Amsterdam",
@@ -1795,7 +1795,7 @@ export const markets: MarketPage[] = [
       "software testing company Amsterdam",
     ],
     intro:
-      "Amsterdam and Dutch SaaS teams want CET overlap and clear USD packages. TestSync Lab is a remote QA partner for Amsterdam product teams — retainers from $999, English Slack/Jira delivery.",
+      "Amsterdam and Dutch SaaS teams want CET overlap and clear USD packages. TestSync Lab is a remote QA partner for Amsterdam product teams — retainers from $499, English Slack/Jira delivery.",
     highlights: [
       {
         title: "Built for CET release trains",
@@ -1805,7 +1805,7 @@ export const markets: MarketPage[] = [
       {
         title: "Cheaper than a local full-time seat",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — coverage this month without a long hiring cycle.",
       },
       {
         title: "Same tools as your eng org",
@@ -1881,9 +1881,9 @@ export const outsourcedQa = {
   navDescription: "Senior coverage this month — without a six-week hiring cycle.",
   eyebrow: "Outsourced QA",
   h1: "Outsourced QA that product teams can actually run with",
-  title: "Outsourced QA for Startups | Monthly Testing Retainers from $999",
+  title: "Outsourced QA for Startups | Monthly Testing Retainers from $499",
   description:
-    "Outsource software QA without losing visibility. TestSync Lab monthly retainers cover manual testing, API validation, and Playwright automation for US, UK, Canadian, Australian, and European product teams from $999.",
+    "Outsource software QA without losing visibility. TestSync Lab monthly retainers cover manual testing, API validation, and Playwright automation for US, UK, Canadian, Australian, and European product teams from $499.",
   keywords: [
     "outsourced QA",
     "outsource software testing",
@@ -1954,9 +1954,9 @@ export const qaAgency = {
   navDescription: "Who TestSync Lab is — a remote QA agency for SaaS teams.",
   eyebrow: "TestSync Lab QA agency",
   h1: "TestSync Lab is a remote QA agency for SaaS teams",
-  title: "TestSync Lab QA Agency | Remote Software Testing Retainers from $999",
+  title: "TestSync Lab QA Agency | Remote Software Testing Retainers from $499",
   description:
-    "TestSync Lab is a remote software QA agency for SaaS startups and product teams. Monthly testing retainers from $999 cover manual QA, API testing, Playwright automation, and AI product QA worldwide.",
+    "TestSync Lab is a remote software QA agency for SaaS startups and product teams. Monthly testing retainers from $499 cover manual QA, API testing, Playwright automation, and AI product QA worldwide.",
   keywords: [
     "TestSync Lab",
     "TestSync Lab QA agency",
@@ -1978,7 +1978,7 @@ export const qaAgency = {
     {
       title: "Built for SaaS release trains",
       detail:
-        "Manual + API + Playwright + performance gates under one retainer. Packages start at $999/mo so finance can budget quality like any other vendor.",
+        "Manual + API + Playwright + performance gates under one retainer. Packages start at $499/mo so finance can budget quality like any other vendor.",
     },
     {
       title: "Global buyers, English delivery",

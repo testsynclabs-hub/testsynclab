@@ -12,9 +12,9 @@ import {
 import { futureRoadmap, SITE_LINKEDIN, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About TestSync Lab | Remote QA Agency",
+  title: "About TestSync Lab | QA, AI & Development Team",
   description:
-    "About TestSync Lab — a remote QA agency for SaaS teams. Monthly retainers for manual, API, Playwright, and AI testing, plus a free QA audit.",
+    "About TestSync Lab — one remote team to test, build, and run your product: QA testing, AI chatbots and development, and AI + human support and sales teams.",
   keywords: [
     "About TestSync Lab",
     "TestSync Lab QA agency",
@@ -23,9 +23,9 @@ export const metadata: Metadata = {
   ],
   alternates: { canonical: "/about" },
   openGraph: {
-    title: "About TestSync Lab | Remote QA Agency",
+    title: "About TestSync Lab | QA, AI & Development Team",
     description:
-      "Learn who TestSync Lab is — a remote QA agency delivering monthly SaaS testing retainers worldwide.",
+      "One remote team to test, build, and run your product — QA, AI chatbots, development, support and sales.",
     url: "/about",
   },
 };
@@ -36,7 +36,7 @@ const aboutJsonLd = {
   name: `About ${SITE_NAME}`,
   url: `${SITE_URL}/about`,
   description:
-    "TestSync Lab is a remote software QA agency for SaaS teams worldwide.",
+    "TestSync Lab is a remote team for QA testing, AI and software development, and AI-assisted support and sales.",
   mainEntity: {
     "@type": "Organization",
     name: SITE_NAME,
@@ -55,15 +55,15 @@ export default function AboutPage() {
       <section className="border-b border-line bg-gradient-to-br from-white via-sky-50 to-blue-100 py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand">
-            Remote QA agency
+            Test · Build · Run
           </p>
           <h1 className="mt-3 font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight text-brand-deep sm:text-5xl">
             About {SITE_NAME}
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted">
-            {SITE_NAME} is a remote QA agency for SaaS teams. Hands-on monthly
-            retainers, clear reporting, and the same release bar for AI features
-            your customers already use.
+            {SITE_NAME} is one remote team to test, build, and run your
+            product — QA testing, AI chatbots and software development, and
+            AI + human support and sales teams.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
@@ -89,16 +89,16 @@ export default function AboutPage() {
               Who we are
             </h2>
             <p className="mt-4 leading-relaxed text-muted">
-              {SITE_NAME} ({SITE_URL.replace("https://", "")}) is a focused
-              software quality assurance agency — not a generic IT body shop.
-              Strategy and execution stay close, reporting stays clear, and you
-              always know who owns quality outcomes.
+              {SITE_NAME} ({SITE_URL.replace("https://", "")}) started as a
+              software testing team — and quality is still how we work. Today
+              we test software, build AI chatbots, agents, websites, and apps,
+              and run AI-assisted support and sales teams. Everything we build
+              is checked by our own QA team before it reaches you.
             </p>
             <p className="mt-4 leading-relaxed text-muted">
-              We deliver remote QA retainers for product teams worldwide,
-              especially US and Canadian SaaS buyers: manual exploratory testing,
-              API checks, Playwright automation, performance gates, and AI product
-              QA for chatbots, RAG, and LLM workflows.
+              We work remotely with startups and businesses in the USA, UK,
+              Europe, Canada, Australia, UAE, and Saudi Arabia — month-to-month,
+              with simple plans and fixed prices.
             </p>
             <a
               href={SITE_LINKEDIN}
@@ -124,14 +124,12 @@ export default function AboutPage() {
       <section className="border-t border-line bg-surface py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-slate-900">
-            Where we&apos;re going
+            What we do
           </h2>
           <p className="mt-4 max-w-2xl leading-relaxed text-muted">
-            QA remains the foundation. AI is already a live lane. We will expand
-            into adjacent delivery later — without diluting quality as the core
-            promise.
+            Three simple services. Use one, or combine them and save 10%.
           </p>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-2">
+          <ul className="mt-6 grid gap-4 sm:grid-cols-3">
             {futureRoadmap.map((item) => (
               <li
                 key={item.title}
@@ -139,9 +137,12 @@ export default function AboutPage() {
               >
                 <p className="font-bold text-brand-deep">{item.title}</p>
                 <p className="mt-1 text-sm text-muted">{item.description}</p>
-                <p className="mt-2 text-xs font-semibold uppercase tracking-wide text-slate-400">
-                  Coming later
-                </p>
+                <Link
+                  href={item.href}
+                  className="mt-3 inline-flex text-sm font-bold text-brand hover:text-brand-deep"
+                >
+                  Learn more →
+                </Link>
               </li>
             ))}
           </ul>

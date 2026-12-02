@@ -17,9 +17,9 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "SQA retainers for SaaS — process + release testing.",
     eyebrow: "SQA",
     h1: "Software quality assurance (SQA) for SaaS teams that ship weekly",
-    title: "Software Quality Assurance SQA Services | Remote Retainers from $999",
+    title: "Software Quality Assurance SQA Services | Remote Retainers from $499",
     description:
-      "Software quality assurance (SQA) for US and global SaaS teams. Monthly SQA retainers from $999 cover process, manual QA, API checks, and Playwright — free audit.",
+      "Software quality assurance (SQA) for US and global SaaS teams. Monthly SQA retainers from $499 cover process, manual QA, API checks, and Playwright — free audit.",
     keywords: [
       "software quality assurance",
       "SQA services",
@@ -30,7 +30,7 @@ export const qaKeywordLandings: RankLanding[] = [
       "SQA for SaaS",
     ],
     intro:
-      "Software quality assurance is more than clicking through a build. SQA means risk maps, release gates, reproducible bugs, and a cadence your eng team can trust. TestSync Lab delivers remote SQA retainers from $999/mo — USA-first, also UK, Canada, Australia, and Europe.",
+      "Software quality assurance is more than clicking through a build. SQA means risk maps, release gates, reproducible bugs, and a cadence your eng team can trust. TestSync Lab delivers remote SQA retainers from $499/mo — USA-first, also UK, Canada, Australia, and Europe.",
     highlights: [
       {
         title: "SQA that matches how you ship",
@@ -45,7 +45,7 @@ export const qaKeywordLandings: RankLanding[] = [
       {
         title: "Predictable monthly capacity",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — ~40 QA hours/week. AI SQA stays scoped separately.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — ~20 QA hours/week on Starter, ~40 on the rest. AI SQA stays scoped separately.",
       },
     ],
     pains: [
@@ -92,9 +92,9 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "QA services for SaaS — manual, API, automation.",
     eyebrow: "QA services",
     h1: "Quality assurance services for SaaS product teams",
-    title: "Quality Assurance Services | Remote QA Retainers from $999",
+    title: "Quality Assurance Services | Remote QA Retainers from $499",
     description:
-      "Quality assurance services for US and global SaaS. Hire remote QA for manual testing, API validation, Playwright automation, and release gates — retainers from $999, free audit.",
+      "Quality assurance services for US and global SaaS. Hire remote QA for manual testing, API validation, Playwright automation, and release gates — retainers from $499, free audit.",
     keywords: [
       "quality assurance services",
       "QA services",
@@ -166,9 +166,9 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "Hire remote SQA — release gates and senior testing.",
     eyebrow: "SQA services",
     h1: "SQA services: senior software quality assurance on a retainer",
-    title: "SQA Services | Hire Remote Software Quality Assurance from $999",
+    title: "SQA Services | Hire Remote Software Quality Assurance from $499",
     description:
-      "SQA services for SaaS startups. Hire remote software quality assurance for release gates, manual QA, API testing, and Playwright — monthly from $999. Free SQA audit.",
+      "SQA services for SaaS startups. Hire remote software quality assurance for release gates, manual QA, API testing, and Playwright — monthly from $499. Free SQA audit.",
     keywords: [
       "SQA services",
       "SQA testing services",
@@ -240,9 +240,9 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "QC-style verification before you ship.",
     eyebrow: "QC testing",
     h1: "Quality control testing for software releases",
-    title: "Quality Control Testing QC Services | Remote QA from $999",
+    title: "Quality Control Testing QC Services | Remote QA from $499",
     description:
-      "Quality control testing for SaaS releases. QC-style verification, regression, and release smoke on monthly retainers from $999 — USA, UK, Canada, and worldwide.",
+      "Quality control testing for SaaS releases. QC-style verification, regression, and release smoke on monthly retainers from $499 — USA, UK, Canada, and worldwide.",
     keywords: [
       "quality control testing",
       "QC testing",
@@ -313,9 +313,9 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "QA and QC together — assurance + verification.",
     eyebrow: "QA + QC",
     h1: "QA and QC services under one remote retainer",
-    title: "QA QC Services | Quality Assurance & Quality Control from $999",
+    title: "QA QC Services | Quality Assurance & Quality Control from $499",
     description:
-      "QA QC services for SaaS: quality assurance planning plus quality control verification. Remote retainers from $999 for manual, API, and Playwright testing. Free audit.",
+      "QA QC services for SaaS: quality assurance planning plus quality control verification. Remote retainers from $499 for manual, API, and Playwright testing. Free audit.",
     keywords: [
       "QA QC services",
       "QA and QC",
@@ -333,7 +333,7 @@ export const qaKeywordLandings: RankLanding[] = [
           "PMs hear QA outcomes. Ops hears QC verification. Engineers get bugs they can fix.",
       },
       {
-        title: "Retainers from $999",
+        title: "Retainers from $499",
         detail:
           "Depth scales with Growth and Scale — API, automation, performance gates.",
       },
@@ -386,9 +386,9 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "Release regression packs that protect money paths.",
     eyebrow: "Regression testing",
     h1: "Regression testing services for weekly SaaS releases",
-    title: "Regression Testing Services | Remote QA Retainers from $999",
+    title: "Regression Testing Services | Remote QA Retainers from $499",
     description:
-      "Regression testing services for SaaS. Protect checkout, auth, and critical paths every release — manual + Playwright regression on retainers from $999. Free audit.",
+      "Regression testing services for SaaS. Protect checkout, auth, and critical paths every release — manual + Playwright regression on retainers from $499. Free audit.",
     keywords: [
       "regression testing services",
       "regression testing company",
@@ -460,7 +460,7 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "Playwright, Cypress, Selenium — CI-ready suites.",
     eyebrow: "Test automation",
     h1: "Automation testing services for SaaS CI/CD",
-    title: "Automation Testing Services | Playwright Cypress Selenium from $999+",
+    title: "Automation Testing Services | Playwright Cypress Selenium from $499+",
     description:
       "Automation testing services for SaaS: Playwright, Cypress, or Selenium suites wired into CI. Pair with senior manual QA on retainers — USA, UK, Canada, worldwide.",
     keywords: [
@@ -534,9 +534,9 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "iOS & Android QA on remote retainers.",
     eyebrow: "Mobile QA",
     h1: "Mobile app testing services for iOS and Android SaaS",
-    title: "Mobile App Testing Services | iOS & Android QA from $999",
+    title: "Mobile App Testing Services | iOS & Android QA from $499",
     description:
-      "Mobile app testing for iOS and Android. Remote QA retainers for functional, regression, and release testing — USA and global product teams from $999. Free audit.",
+      "Mobile app testing for iOS and Android. Remote QA retainers for functional, regression, and release testing — USA and global product teams from $499. Free audit.",
     keywords: [
       "mobile app testing",
       "mobile app testing services",
@@ -684,9 +684,9 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "End-to-end software QA on monthly retainers.",
     eyebrow: "Software QA",
     h1: "Software QA services for product teams that cannot ship blind",
-    title: "Software QA Services | Hire Remote QA from $999/mo | TestSync Lab",
+    title: "Software QA Services | Hire Remote QA from $499/mo | TestSync Lab",
     description:
-      "Software QA services for startups and SaaS. Remote manual QA, API testing, automation, and release gates from $999/mo — USA, UK, Canada, Australia, Europe. Free audit.",
+      "Software QA services for startups and SaaS. Remote manual QA, API testing, automation, and release gates from $499/mo — USA, UK, Canada, Australia, Europe. Free audit.",
     keywords: [
       "software QA services",
       "software QA testing",

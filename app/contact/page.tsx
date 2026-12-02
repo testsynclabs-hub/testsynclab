@@ -40,7 +40,7 @@ export async function generateMetadata({
   return {
     title: "Book a Free QA Audit",
     description:
-      "Request a free software QA audit from TestSync Lab. Manual, API, and automation retainers from $999/mo for product teams worldwide.",
+      "Request a free software QA audit from TestSync Lab. Manual, API, and automation retainers from $499/mo for product teams worldwide.",
     alternates: { canonical: "/contact" },
   };
 }

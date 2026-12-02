@@ -58,7 +58,7 @@ export const seoBlogPosts: BlogPost[] = [
         heading: "How to apply this on your next release",
         paragraphs: [
           "Write two exit questions on the release checklist: (1) Did we verify acceptance criteria and contracts? (2) Did a human validate the revenue and trust paths? Block release on open criticals from either lane. Keep AI chatbot and LLM checks in a separate scope — model behavior needs its own golden set, not a vague “validated” checkbox.",
-          "If you want a second pair of eyes, TestSync Lab runs a free QA audit via /contact. Monthly QA retainers start at $999. AI testing (chatbots, RAG, copilots) is scoped separately so product QA capacity stays predictable.",
+          "If you want a second pair of eyes, TestSync Lab runs a free QA audit via /contact. Monthly QA retainers start at $499. AI testing (chatbots, RAG, copilots) is scoped separately so product QA capacity stays predictable.",
         ],
       },
     ],
@@ -104,7 +104,7 @@ export const seoBlogPosts: BlogPost[] = [
         heading: "Triage cadence and when to get help",
         paragraphs: [
           "Run a daily 15-minute triage on release weeks. Re-score severity only when new evidence appears; change priority when dates or customers change. Keep AI model “wrong answer” defects on a separate severity rubric — hallucination risk is not the same as a null pointer.",
-          "TestSync Lab writes severity-aware bugs as part of monthly QA. Retainers start at $999; request a free QA audit on /contact. AI testing for chatbots and LLMs stays a separate lane so triage rules stay clean.",
+          "TestSync Lab writes severity-aware bugs as part of monthly QA. Retainers start at $499; request a free QA audit on /contact. AI testing for chatbots and LLMs stays a separate lane so triage rules stay clean.",
         ],
       },
     ],
@@ -150,7 +150,7 @@ export const seoBlogPosts: BlogPost[] = [
         heading: "Getting coverage without hiring a full team",
         paragraphs: [
           "If smoke is tribal knowledge in one engineer’s head, your next PTO week is a risk event. External QA can own the smoke pack and sanity templates while your eng team keeps shipping.",
-          "TestSync Lab includes release smoke and fix sanity in monthly retainers from $999. Start with a free QA audit at /contact. Chatbot and LLM checks are scoped separately from classic product smoke.",
+          "TestSync Lab includes release smoke and fix sanity in monthly retainers from $499. Start with a free QA audit at /contact. Chatbot and LLM checks are scoped separately from classic product smoke.",
         ],
       },
     ],
@@ -196,7 +196,7 @@ export const seoBlogPosts: BlogPost[] = [
         heading: "Build the pack or borrow capacity",
         paragraphs: [
           "A healthy regression pack grows with the product, not with fear. Start with ten money paths, add from production incidents, and retire dead features. Separate AI prompt/model regression from product UI regression — different failure modes, different owners.",
-          "TestSync Lab maintains regression packs inside retainers from $999. Book a free QA audit on /contact for a risk-ranked starter list. AI testing remains a separate offer when chatbots or LLMs are in scope.",
+          "TestSync Lab maintains regression packs inside retainers from $499. Book a free QA audit on /contact for a risk-ranked starter list. AI testing remains a separate offer when chatbots or LLMs are in scope.",
         ],
       },
     ],
@@ -242,7 +242,7 @@ export const seoBlogPosts: BlogPost[] = [
         heading: "How TestSync Lab uses both",
         paragraphs: [
           "Our retainers emphasize black-box product risk with gray-box API depth. We partner with your eng unit tests rather than replacing them. For LLM products, evaluation harnesses behave more like white/gray box on prompts and retrieval — we keep that in the AI testing lane.",
-          "Request a free QA audit at /contact. Classic QA retainers start at $999. AI chatbot and model testing is quoted separately.",
+          "Request a free QA audit at /contact. Classic QA retainers start at $499. AI chatbot and model testing is quoted separately.",
         ],
       },
     ],
@@ -288,7 +288,7 @@ export const seoBlogPosts: BlogPost[] = [
         heading: "Where an external lab fits",
         paragraphs: [
           "If your SDLC is fine but STLC is ad hoc, you do not need a process consultant — you need executed testing with clear artifacts. TestSync Lab plugs into your sprint tools and owns the STLC execution slice.",
-          "Start with a free QA audit on /contact. Retainers begin at $999. AI feature testing follows a parallel STLC-style plan and is priced separately from product QA.",
+          "Start with a free QA audit on /contact. Retainers begin at $499. AI feature testing follows a parallel STLC-style plan and is priced separately from product QA.",
         ],
       },
     ],
@@ -334,7 +334,7 @@ export const seoBlogPosts: BlogPost[] = [
         heading: "Operational help without process theater",
         paragraphs: [
           "If your board is full of bugs stuck in Fixed for weeks, you have a retest capacity problem. That is a staffing or partner problem, not a Jira plugin problem.",
-          "TestSync Lab runs defect intake and retest inside retainers from $999. Ask for a free QA audit via /contact. AI model failures use a related but separate defect taxonomy when you add that lane.",
+          "TestSync Lab runs defect intake and retest inside retainers from $499. Ask for a free QA audit via /contact. AI model failures use a related but separate defect taxonomy when you add that lane.",
         ],
       },
     ],
@@ -380,7 +380,7 @@ export const seoBlogPosts: BlogPost[] = [
         heading: "How we package the work",
         paragraphs: [
           "TestSync Lab retainers emphasize functional and API risk; Scale can include performance spot checks. Security-heavy programs may need a specialist — we will say so in the audit rather than fake depth.",
-          "Book a free QA audit at /contact. Packages start at $999. AI/LLM quality (hallucinations, jailbreaks, evals) is non-functional-adjacent and sold as a separate AI testing scope.",
+          "Book a free QA audit at /contact. Packages start at $499. AI/LLM quality (hallucinations, jailbreaks, evals) is non-functional-adjacent and sold as a separate AI testing scope.",
         ],
       },
     ],
@@ -425,7 +425,7 @@ export const seoBlogPosts: BlogPost[] = [
       {
         heading: "Buy a mixed model, not a tool religion",
         paragraphs: [
-          "TestSync Lab retainers mix senior manual insight with API and Playwright/Selenium where it pays. We will tell you what not to automate. Monthly plans start at $999; start via a free QA audit on /contact.",
+          "TestSync Lab retainers mix senior manual insight with API and Playwright/Selenium where it pays. We will tell you what not to automate. Monthly plans start at $499; start via a free QA audit on /contact.",
           "AI testing (prompt evals, jailbreaks, RAG checks) is neither classic manual nor classic UI automation — we keep it as a separate lane so your product automation budget stays honest.",
         ],
       },
@@ -472,7 +472,7 @@ export const seoBlogPosts: BlogPost[] = [
         heading: "When to bring in help",
         paragraphs: [
           "If you only need functional confidence, do not buy a theater load test. If you have a launch date and a traffic thesis, fund a focused performance pass with clear SLOs.",
-          "TestSync Lab includes performance spot checks on higher-tier retainers and can scope deeper load work after a free QA audit at /contact. Base QA retainers start at $999. AI model eval load (token throughput, queueing) is handled in the separate AI testing lane when relevant.",
+          "TestSync Lab includes performance spot checks on higher-tier retainers and can scope deeper load work after a free QA audit at /contact. Base QA retainers start at $499. AI model eval load (token throughput, queueing) is handled in the separate AI testing lane when relevant.",
         ],
       },
     ],
@@ -517,7 +517,7 @@ export const seoBlogPosts: BlogPost[] = [
       {
         heading: "How TestSync Lab scopes AI vs product QA",
         paragraphs: [
-          "Product QA retainers cover app functionality from $999. AI testing is a scoped sprint or add-on with a written surface: chatbot, RAG, evals, or workflows. We do not bury unbounded LLM work inside Basic.",
+          "Product QA retainers cover app functionality from $499. AI testing is a scoped sprint or add-on with a written surface: chatbot, RAG, evals, or workflows. We do not bury unbounded LLM work inside Basic.",
           "Open /contact for a free QA audit on classic product risk, or select an AI Testing Sprint when the model surface is the risk. We will recommend one, both, or neither.",
         ],
       },
@@ -618,7 +618,7 @@ export const seoBlogPosts: BlogPost[] = [
         heading: "Practice with real product risk",
         paragraphs: [
           "Interview answers land better when you can point to real release gates, bug reports, and a thin automation pack. If you are a hiring manager building a US QA function, look for that judgment over buzzwords.",
-          "TestSync Lab helps product teams with hands-on QA retainers from $999 and a free audit via /contact. AI chatbot/LLM testing is a separate scope — useful context if your roadmap includes copilots, but not a substitute for core testing fundamentals above.",
+          "TestSync Lab helps product teams with hands-on QA retainers from $499 and a free audit via /contact. AI chatbot/LLM testing is a separate scope — useful context if your roadmap includes copilots, but not a substitute for core testing fundamentals above.",
         ],
       },
     ],
