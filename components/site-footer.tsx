@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { FooterColumns } from "@/components/footer-link-group";
-import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
+import { consultHref, FREE_CONSULT_LABEL } from "@/lib/cta";
 import { SITE_EMAIL, SITE_LINKEDIN, SITE_NAME } from "@/lib/site";
 
 /** Top 10 shown first; remainder behind “Show more”. */
@@ -120,10 +120,10 @@ export function SiteFooter() {
       </a>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <Link
-          href={auditHref("footer-contact")}
+          href={consultHref("footer-contact")}
           className="inline-flex rounded-lg bg-brand px-3.5 py-2 text-sm font-bold text-white hover:bg-brand-bright"
         >
-          {FREE_QA_AUDIT_LABEL}
+          {FREE_CONSULT_LABEL}
         </Link>
         <a
           href={SITE_LINKEDIN}
@@ -176,7 +176,7 @@ export function SiteFooter() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-5 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-8 sm:text-sm">
           <p>
-            © {year} {SITE_NAME}. Remote QA for product teams worldwide.
+            © {year} {SITE_NAME}. QA testing, AI development, and support &amp; sales teams worldwide.
           </p>
           <nav aria-label="Legal">
             <ul className="flex flex-wrap gap-x-4 gap-y-1">
