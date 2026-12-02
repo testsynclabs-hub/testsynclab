@@ -39,7 +39,7 @@ const pricingOfferJsonLd = {
     {
       "@type": "Offer",
       name: "Starter QA plan",
-      price: "499",
+      price: "449",
       priceCurrency: "USD",
       description:
         "Part-time manual QA with ~15 hours per week on your region's calendar.",

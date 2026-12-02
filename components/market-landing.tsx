@@ -45,7 +45,7 @@ export function marketJsonLd(options: {
         offers: {
           "@type": "AggregateOffer",
           priceCurrency: "USD",
-          lowPrice: "999",
+          lowPrice: "449",
           highPrice: "2799",
         },
       },

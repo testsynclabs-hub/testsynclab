@@ -5,6 +5,7 @@ import { growthBlogPosts } from "@/lib/blog-growth-posts";
 import { intentBlogPosts } from "@/lib/blog-intent-posts";
 import { qaKeywordBlogPosts } from "@/lib/blog-qa-keyword-posts";
 import { seoBlogPosts } from "@/lib/blog-seo-posts";
+import { servicesBlogPosts } from "@/lib/blog-services-posts";
 import { testingBlogPosts } from "@/lib/blog-testing-posts";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -25,6 +26,7 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  ...servicesBlogPosts,
   ...intentBlogPosts,
   ...cityBlogPosts,
   ...testingBlogPosts,
