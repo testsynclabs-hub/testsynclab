@@ -20,7 +20,7 @@ export const serviceLandings: ServiceLanding[] = [
     title: "Manual Testing Services",
     metaTitle: "Manual Testing Services for SaaS | Remote QA Retainers",
     metaDescription:
-      "Hire remote manual testing services for US SaaS teams. Exploratory QA, regression, and release smoke from $499/mo — free QA audit.",
+      "Hire remote manual testing services for US SaaS teams. Exploratory QA, regression, and release smoke from $449/mo — free QA audit.",
     keywords: [
       "manual testing services",
       "exploratory testing company",
@@ -72,7 +72,7 @@ export const serviceLandings: ServiceLanding[] = [
     title: "API Testing Services",
     metaTitle: "API Testing Services | REST & GraphQL QA Retainers",
     metaDescription:
-      "Remote API testing services for SaaS: contract checks, auth, error handling, and CI-ready suites. Monthly QA from $499 — free audit.",
+      "Remote API testing services for SaaS: contract checks, auth, error handling, and CI-ready suites. Monthly QA from $449 — free audit.",
     keywords: [
       "API testing services",
       "REST API QA",
@@ -124,7 +124,7 @@ export const serviceLandings: ServiceLanding[] = [
     title: "Playwright Automation Services",
     metaTitle: "Playwright Automation Services | CI QA for SaaS",
     metaDescription:
-      "Playwright test automation services for startups: critical-path suites, flake control, and CI gates. Remote retainers from $499 — free QA audit.",
+      "Playwright test automation services for startups: critical-path suites, flake control, and CI gates. Remote retainers from $449 — free QA audit.",
     keywords: [
       "Playwright automation services",
       "Playwright testing company",

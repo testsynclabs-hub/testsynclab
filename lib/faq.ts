@@ -7,6 +7,24 @@ export type FaqItem = {
 export const faqs: FaqItem[] = [
   {
     category: "Getting Started",
+    question: "What does TestSync Lab do?",
+    answer:
+      "Three things: we test software (QA), we build AI chatbots, AI agents, websites, and apps, and we run AI + human customer support and sales teams. Use one service or combine them — bundles get 10% off.",
+  },
+  {
+    category: "Pricing",
+    question: "What is the cheapest way to start?",
+    answer:
+      "Every service has a $449/month starter plan: QA Starter, Live Chat Team, AI Lead Generation, or a Starter Engineer. An AI Chat Assistant starts at $99/month plus $449 setup. Your first week is risk-free and everything is month-to-month.",
+  },
+  {
+    category: "Getting Started",
+    question: "Which countries do you work with?",
+    answer:
+      "Mostly the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia. We work remotely in English, in hours that overlap with your team, and bill in USD.",
+  },
+  {
+    category: "Getting Started",
     question: "I am not a QA person — can you still help?",
     answer:
       "Yes. Tell us what you built in your own words: Shopify store, game, desktop app, web app, Cypress suite. We map that to a test plan and a package. You do not need to know QA, QC, SQA, alpha, or beta.",
@@ -39,7 +57,7 @@ export const faqs: FaqItem[] = [
     category: "Pricing",
     question: "How many QA hours do I get each week?",
     answer:
-      "Starter ($499) is part-time — about 20 QA hours a week. Basic, Growth, and Scale each include about 40 QA hours per week. Package price is not linked to hour caps. You pay for how deep the work goes (manual → API/automation → gates and named lead), not for fewer hours on a cheaper plan.",
+      "Starter ($449) is part-time — about 15 QA hours a week. Basic, Growth, and Scale each include about 40 QA hours per week. Package price is not linked to hour caps. You pay for how deep the work goes (manual → API/automation → gates and named lead), not for fewer hours on a cheaper plan.",
   },
   {
     category: "Pricing",
@@ -135,7 +153,7 @@ export const faqs: FaqItem[] = [
     category: "AI",
     question: "How is AI testing priced compared with monthly QA retainers?",
     answer:
-      "QA stays on clear monthly packages ($499 / $999 / $1,899 / $2,799). AI testing is a scoped sprint (fixed quote) or a monthly add-on beside your retainer. You get a written scope before we start — not an open-ended AI experiment billed by the hour.",
+      "QA stays on clear monthly packages ($449 / $999 / $1,899 / $2,799). AI testing is a scoped sprint (fixed quote) or a monthly add-on beside your retainer. You get a written scope before we start — not an open-ended AI experiment billed by the hour.",
   },
   {
     category: "AI",

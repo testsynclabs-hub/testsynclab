@@ -12,7 +12,7 @@ export const pillars = [
     title: "QA & software testing",
     summary:
       "Senior testers find the bugs before your customers do — web, mobile, ecommerce, APIs, and automation.",
-    fromPrice: "from $499/mo",
+    fromPrice: "from $449/mo",
     href: "/pricing",
     cta: "See QA plans",
     points: ["Manual & exploratory testing", "API & Playwright automation", "AI / chatbot testing"],
@@ -23,7 +23,7 @@ export const pillars = [
     title: "AI chatbots, agents & development",
     summary:
       "We build AI chatbots, AI agents, automations, websites, and apps — and test them properly before launch.",
-    fromPrice: "projects from $499 · engineers from $1,199/mo",
+    fromPrice: "projects from $449 · engineers from $449/mo",
     href: BUILD_PATH,
     cta: "See what we build",
     points: ["AI chatbots & AI agents", "Websites, web apps & MVPs", "Hire AI/ML engineers monthly"],
@@ -41,8 +41,9 @@ export const pillars = [
   },
 ] as const;
 
-export function buildHref(source?: string) {
-  const params = new URLSearchParams({ plan: "build", need: "build" });
+/** Plan ids: "build", "build-<service>", or "hire-<engineer plan>" so the lead shows exactly what was clicked. */
+export function buildHref(source?: string, plan = "build") {
+  const params = new URLSearchParams({ plan, need: "build" });
   if (source) params.set("source", source);
   return `/contact?${params.toString()}`;
 }
@@ -58,7 +59,7 @@ export const buildServices = [
   {
     id: "chatbot",
     title: "AI chatbot",
-    price: "from $499",
+    price: "from $449",
     priceNote: "+ $99/mo to run",
     detail:
       "A chatbot for your website or WhatsApp that answers from your own content, captures leads, and hands hard questions to a person.",
@@ -76,8 +77,8 @@ export const buildServices = [
   {
     id: "website",
     title: "Website or landing page",
-    price: "from $799",
-    priceNote: "one-time",
+    price: "from $449",
+    priceNote: "landing page · full website from $799",
     detail:
       "A fast, modern business website or landing page that loads quickly, works on every phone, and is ready for Google.",
     points: ["Next.js or WordPress", "Mobile-first & SEO-ready", "Contact forms that work"],
@@ -95,6 +96,16 @@ export const buildServices = [
 
 /** Monthly "hire" plans — same idea as QA retainers. Benchmarked below typical offshore AI rates. */
 export const engineerPlans = [
+  {
+    id: "starter",
+    title: "Starter Engineer",
+    price: "$449",
+    priceNote: "per month",
+    hours: "~10 hours / week",
+    detail: "Small fixes, updates, and one feature at a time — developer or AI engineer.",
+    points: ["Website & app updates", "Small AI / automation tasks", "Upgrade any month"],
+    featured: false,
+  },
   {
     id: "dev",
     title: "Dedicated Developer",

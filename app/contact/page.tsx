@@ -40,7 +40,7 @@ export async function generateMetadata({
   return {
     title: "Book a Free QA Audit",
     description:
-      "Request a free software QA audit from TestSync Lab. Manual, API, and automation retainers from $499/mo for product teams worldwide.",
+      "Request a free software QA audit from TestSync Lab. Manual, API, and automation retainers from $449/mo for product teams worldwide.",
     alternates: { canonical: "/contact" },
   };
 }
@@ -57,7 +57,8 @@ export default async function ContactPage({
   const tool = sanitizeTool(params.tool || "not-sure");
   const aiMode = isAiInquiry(plan);
   const supportSalesMode = isSupportSalesInquiry(plan);
-  const generalMode = plan === "general" || plan === "build";
+  const buildMode = plan.startsWith("build") || plan.startsWith("hire-");
+  const generalMode = plan === "general" || buildMode;
 
   return (
     <main className="flex-1">
@@ -72,8 +73,10 @@ export default async function ContactPage({
               : supportSalesMode
                 ? "Talk about AI support & sales"
                 : generalMode
-                  ? plan === "build"
-                    ? "Tell us what you want built"
+                  ? buildMode
+                    ? plan.startsWith("hire-")
+                      ? "Hire an engineer"
+                      : "Tell us what you want built"
                     : "Free consultation — tell us what you need"
                   : "Talk to an expert — free QA audit"}
           </h1>
@@ -140,7 +143,7 @@ export default async function ContactPage({
                   <li>
                     • Free audit — no retainer required to start the conversation
                   </li>
-                  <li>• QA plans from $499 / $999 / $1,899 / $2,799 per month</li>
+                  <li>• QA plans from $449 / $999 / $1,899 / $2,799 per month</li>
                   <li>• AI support & sales teams from $99 per month</li>
                   <li>• Serving startups and product teams worldwide</li>
                 </>

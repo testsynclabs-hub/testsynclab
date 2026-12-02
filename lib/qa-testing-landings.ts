@@ -17,9 +17,9 @@ export const qaTestingLandings: RankLanding[] = [
     navDescription: "QA for multi-tenant SaaS that ships weekly.",
     eyebrow: "SaaS testing",
     h1: "SaaS testing services for product teams that ship every week",
-    title: "SaaS Testing Services | Remote QA Retainers from $499 | TestSync Lab",
+    title: "SaaS Testing Services | Remote QA Retainers from $449 | TestSync Lab",
     description:
-      "SaaS testing services for US and global product teams. Manual QA, API checks, Playwright automation, and release gates on monthly retainers from $499. Free audit.",
+      "SaaS testing services for US and global product teams. Manual QA, API checks, Playwright automation, and release gates on monthly retainers from $449. Free audit.",
     keywords: [
       "SaaS testing services",
       "SaaS QA testing",
@@ -42,7 +42,7 @@ export const qaTestingLandings: RankLanding[] = [
           "Contract checks catch backend breaks; exploratory QA catches UX and logic gaps.",
       },
       {
-        title: "Retainers from $499",
+        title: "Retainers from $449",
         detail:
           "Basic / Growth / Scale — ~40 QA hours/week. AI features scoped separately.",
       },
@@ -90,9 +90,9 @@ export const qaTestingLandings: RankLanding[] = [
     navDescription: "Shopify, Magento, and custom store QA.",
     eyebrow: "Ecommerce QA",
     h1: "Ecommerce testing services for Shopify, Magento, and custom stores",
-    title: "Ecommerce Testing Services | Shopify Magento QA from $499",
+    title: "Ecommerce Testing Services | Shopify Magento QA from $449",
     description:
-      "Ecommerce testing services for Shopify, Magento, and custom stores. Cart, checkout, payments, coupons, and admin QA on remote retainers from $499. Free audit.",
+      "Ecommerce testing services for Shopify, Magento, and custom stores. Cart, checkout, payments, coupons, and admin QA on remote retainers from $449. Free audit.",
     keywords: [
       "ecommerce testing services",
       "Shopify testing services",
@@ -164,9 +164,9 @@ export const qaTestingLandings: RankLanding[] = [
     navDescription: "Does the feature work — end user journeys verified.",
     eyebrow: "Functional testing",
     h1: "Functional testing services for web and SaaS products",
-    title: "Functional Testing Services | Remote QA from $499 | TestSync Lab",
+    title: "Functional Testing Services | Remote QA from $449 | TestSync Lab",
     description:
-      "Functional testing services for SaaS and web apps. Verify features against requirements with exploratory + structured QA — monthly retainers from $499. Free audit.",
+      "Functional testing services for SaaS and web apps. Verify features against requirements with exploratory + structured QA — monthly retainers from $449. Free audit.",
     keywords: [
       "functional testing services",
       "functional QA testing",
@@ -235,9 +235,9 @@ export const qaTestingLandings: RankLanding[] = [
     navDescription: "Full user journeys across UI, API, and integrations.",
     eyebrow: "E2E testing",
     h1: "End-to-end testing for critical SaaS user journeys",
-    title: "End-to-End Testing Services E2E | Remote QA Retainers from $499",
+    title: "End-to-End Testing Services E2E | Remote QA Retainers from $449",
     description:
-      "End-to-end testing (E2E) for SaaS journeys across UI, API, and integrations. Manual + Playwright E2E on retainers from $499. Free QA audit.",
+      "End-to-end testing (E2E) for SaaS journeys across UI, API, and integrations. Manual + Playwright E2E on retainers from $449. Free QA audit.",
     keywords: [
       "end to end testing",
       "E2E testing services",
@@ -308,9 +308,9 @@ export const qaTestingLandings: RankLanding[] = [
     navDescription: "Fast ship/no-ship checks on every build.",
     eyebrow: "Smoke testing",
     h1: "Smoke testing services for fast SaaS release confidence",
-    title: "Smoke Testing Services | Release Smoke QA from $499 | TestSync Lab",
+    title: "Smoke Testing Services | Release Smoke QA from $449 | TestSync Lab",
     description:
-      "Smoke testing services for SaaS releases. Fast ship/no-ship checks on critical paths — manual and CI smoke — on remote retainers from $499. Free audit.",
+      "Smoke testing services for SaaS releases. Fast ship/no-ship checks on critical paths — manual and CI smoke — on remote retainers from $449. Free audit.",
     keywords: [
       "smoke testing services",
       "smoke testing QA",
@@ -379,9 +379,9 @@ export const qaTestingLandings: RankLanding[] = [
     navDescription: "User acceptance style verification before go-live.",
     eyebrow: "UAT",
     h1: "UAT testing services that make go-live less scary",
-    title: "UAT Testing Services | User Acceptance Testing Support from $499",
+    title: "UAT Testing Services | User Acceptance Testing Support from $449",
     description:
-      "UAT testing services for SaaS and web launches. Structured user-acceptance style verification, scripts, and defect triage on remote retainers from $499. Free audit.",
+      "UAT testing services for SaaS and web launches. Structured user-acceptance style verification, scripts, and defect triage on remote retainers from $449. Free audit.",
     keywords: [
       "UAT testing services",
       "user acceptance testing services",
@@ -671,7 +671,7 @@ export const qaTestingLandings: RankLanding[] = [
     h1: "Selenium testing services for teams standardized on Selenium",
     title: "Selenium Testing Services | Selenium QA Automation | TestSync Lab",
     description:
-      "Selenium testing services for SaaS teams on Selenium. Stabilize suites, cut flakes, wire CI — or migrate paths to Playwright when it pays. Retainers from $499+. Free audit.",
+      "Selenium testing services for SaaS teams on Selenium. Stabilize suites, cut flakes, wire CI — or migrate paths to Playwright when it pays. Retainers from $449+. Free audit.",
     keywords: [
       "Selenium testing services",
       "Selenium automation services",
@@ -814,7 +814,7 @@ export const qaTestingLandings: RankLanding[] = [
     h1: "Continuous testing services for CI/CD SaaS teams",
     title: "Continuous Testing Services | CI/CD QA Retainers | TestSync Lab",
     description:
-      "Continuous testing services for SaaS CI/CD — smoke gates, regression packs, and human exploratory QA that keep pace with deploys. Retainers from $499. Free audit.",
+      "Continuous testing services for SaaS CI/CD — smoke gates, regression packs, and human exploratory QA that keep pace with deploys. Retainers from $449. Free audit.",
     keywords: [
       "continuous testing services",
       "continuous testing CI/CD",

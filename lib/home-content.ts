@@ -10,9 +10,9 @@ export const coverageStats = [
     detail: "QA testing, AI & software development, and support & sales teams — one partner, one weekly report.",
   },
   {
-    value: "$499",
-    label: "Starting price",
-    detail: "QA from $499/mo, AI chatbots from $99/mo, websites from $799. Risk-free first week.",
+    value: "$449",
+    label: "Starter plans",
+    detail: "Every service has a $449 starter plan. AI chatbots from $99/mo. Risk-free first week.",
   },
   {
     value: "Global",

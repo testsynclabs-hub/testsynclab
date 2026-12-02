@@ -16,6 +16,7 @@ import { StickyCta } from "@/components/sticky-cta";
 import { AiServiceBanner } from "@/components/ai-service-banner";
 import { SupportSalesBanner } from "@/components/support-sales-banner";
 import { Pillars } from "@/components/pillars";
+import { StarterPlans } from "@/components/starter-plans";
 import { NeedChooser, QaPlainSpeak } from "@/components/client-guide";
 import { ExpertiseSwitcher } from "@/components/expertise-switcher";
 import { ServiceTiles } from "@/components/service-tiles";
@@ -29,7 +30,7 @@ import {
   engagementModels,
   serviceTiles,
 } from "@/lib/home-content";
-import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
+import { auditHref, consultHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
 import { clientNeeds, needContactHref } from "@/lib/client-guide";
 import { faqs } from "@/lib/faq";
 import { SITE_EMAIL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from "@/lib/site";
@@ -112,7 +113,7 @@ export default function HomePage() {
             </p>
             <div className="animate-fade-up delay-300 mt-6 flex w-full max-w-md flex-col gap-3 sm:mt-8 sm:max-w-none sm:flex-row sm:flex-wrap">
               <Link
-                href="/contact?plan=general&source=home-hero"
+                href={consultHref("home-hero")}
                 className="animate-cta-pulse inline-flex w-full items-center justify-center rounded-full bg-brand px-5 py-3.5 text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-brand-bright sm:w-auto sm:px-7 sm:py-3.5 sm:text-base"
               >
                 Free consultation
@@ -127,7 +128,7 @@ export default function HomePage() {
 
             <div className="animate-fade-up delay-300 mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 sm:mt-6">
               <span className="text-xs font-semibold text-slate-200 sm:text-sm">
-                QA from $499/mo · Chatbots from $99/mo · Risk-free first week
+                QA from $449/mo · Chatbots from $99/mo · Risk-free first week
               </span>
               <span className="hidden h-4 w-px bg-white/20 sm:block" aria-hidden />
               <Link
@@ -190,68 +191,27 @@ export default function HomePage() {
       </section>
 
       <section
-        id="impact"
+        id="starter-plans"
         className="border-t border-line bg-surface py-14 sm:py-20"
-        aria-labelledby="impact-heading"
+        aria-labelledby="starter-plans-heading"
       >
         <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
           <Reveal>
             <div className="mx-auto max-w-2xl text-center">
               <h2
-                id="impact-heading"
+                id="starter-plans-heading"
                 className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
               >
-                Coverage and depth without hiring delay
+                Start small — every service from $449
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-muted">
-                Clear offer. Fast response. Senior QA partners — not a bloated
-                bench.
+                Pick a starter plan, try it risk-free for a week, and grow when
+                it works. No long contracts.
               </p>
             </div>
           </Reveal>
-          <ul className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-            {coverageStats.map((stat, index) => (
-              <li key={stat.label}>
-                <Reveal delayMs={index * 80}>
-                  <article className="h-full border-l-2 border-brand/30 pl-5">
-                    <p className="font-[family-name:var(--font-display)] text-4xl font-extrabold text-brand">
-                      {stat.value}
-                    </p>
-                    <h3 className="mt-3 font-[family-name:var(--font-display)] text-lg font-bold text-slate-900">
-                      {stat.label}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-muted">
-                      {stat.detail}
-                    </p>
-                  </article>
-                </Reveal>
-              </li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section
-        className="border-t border-line bg-white py-14 sm:py-20"
-        aria-labelledby="plain-speak-heading"
-      >
-        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
-          <Reveal>
-            <div className="max-w-2xl">
-              <h2
-                id="plain-speak-heading"
-                className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
-              >
-                Not a QA person? Start here.
-              </h2>
-              <p className="mt-4 text-lg text-muted">
-                Tell us what you built. We translate it into a test plan and a
-                package. You never have to say “SQA” out loud.
-              </p>
-            </div>
-          </Reveal>
-          <Reveal>
-            <QaPlainSpeak />
+          <Reveal className="mt-12">
+            <StarterPlans />
           </Reveal>
         </div>
       </section>
@@ -288,29 +248,129 @@ export default function HomePage() {
       </section>
 
       <section
+        id="impact"
         className="border-t border-line bg-surface py-14 sm:py-20"
-        aria-labelledby="expertise-heading"
+        aria-labelledby="impact-heading"
       >
         <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
           <Reveal>
             <div className="mx-auto max-w-2xl text-center">
               <h2
-                id="expertise-heading"
+                id="impact-heading"
                 className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
               >
-                Tools we use. Products we know.
+                Senior help without hiring delay
               </h2>
-              <p className="mt-4 text-lg text-muted">
-                The stack that shows up in your repo — and the product types we
-                actually test. Not a 20-industry logo wall.
+              <p className="mt-4 text-lg leading-relaxed text-muted">
+                Clear offers. Fast replies. A senior team — not a bloated
+                bench.
               </p>
             </div>
           </Reveal>
-          <Reveal className="mt-10" delayMs={80}>
-            <ExpertiseSwitcher />
+          <ul className="mt-12 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {coverageStats.map((stat, index) => (
+              <li key={stat.label}>
+                <Reveal delayMs={index * 80}>
+                  <article className="h-full border-l-2 border-brand/30 pl-5">
+                    <p className="font-[family-name:var(--font-display)] text-4xl font-extrabold text-brand">
+                      {stat.value}
+                    </p>
+                    <h3 className="mt-3 font-[family-name:var(--font-display)] text-lg font-bold text-slate-900">
+                      {stat.label}
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-muted">
+                      {stat.detail}
+                    </p>
+                  </article>
+                </Reveal>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section
+        className="border-t border-line bg-gradient-to-b from-background to-white py-14 sm:py-20"
+        aria-labelledby="services-preview-heading"
+      >
+        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
+          <Reveal>
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+              <div className="max-w-2xl">
+                <h2
+                  id="services-preview-heading"
+                  className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
+                >
+                  Our services
+                </h2>
+                <p className="mt-4 text-lg leading-relaxed text-muted">
+                  QA testing below — plus AI testing, AI & software development,
+                  and AI + human support and sales teams.
+                </p>
+              </div>
+              <Link
+                href="/services"
+                className="text-sm font-bold text-brand hover:text-brand-deep"
+              >
+                All services →
+              </Link>
+            </div>
+          </Reveal>
+          <Reveal>
+            <ServiceTiles tiles={serviceTiles} />
+          </Reveal>
+          <Reveal className="mt-12">
+            <AiServiceBanner source="home-services" />
+          </Reveal>
+          <Reveal className="mt-6">
+            <SupportSalesBanner source="home-services" />
           </Reveal>
         </div>
       </section>
+
+      <section
+        className="border-t border-line bg-surface py-14 sm:py-20"
+        aria-labelledby="packages-preview-heading"
+      >
+        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
+          <Reveal>
+            <div className="mx-auto mb-12 max-w-2xl text-center">
+              <h2
+                id="packages-preview-heading"
+                className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
+              >
+                QA monthly plans
+              </h2>
+              <p className="mt-4 text-lg leading-relaxed text-muted">
+                Part-time from $449, full-time from $999. Risk-free first
+                week, month-to-month — no long contracts.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal>
+            <PackageGrid />
+          </Reveal>
+          <p className="mt-10 text-center text-sm text-muted">
+            Shipping a chatbot or RAG feature? AI testing stays separate —{" "}
+            <Link
+              href="/pricing#ai-testing"
+              className="font-semibold text-brand hover:text-brand-deep"
+            >
+              see AI testing options
+            </Link>{" "}
+            or{" "}
+            <Link
+              href="/ai"
+              className="font-semibold text-brand hover:text-brand-deep"
+            >
+              explore the AI lane
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
+      <CaseStudiesSection />
 
       <section
         className="border-t border-line bg-white py-14 sm:py-20"
@@ -350,6 +410,129 @@ export default function HomePage() {
               </li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      <ReviewsCarousel />
+
+      <AuditSamplePreview source="home-audit-sample" />
+
+      <section
+        className="border-t border-line bg-white py-14 sm:py-20"
+        aria-labelledby="audit-heading"
+      >
+        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
+          <Reveal>
+            <div className="max-w-2xl">
+              <h2
+                id="audit-heading"
+                className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
+              >
+                Free QA audit in 3 steps
+              </h2>
+              <p className="mt-4 text-lg text-muted">
+                Low-friction path from first message to first test cycle.
+              </p>
+            </div>
+          </Reveal>
+          <ol className="mt-12 grid gap-8 md:grid-cols-3">
+            {auditSteps.map((item, index) => (
+              <li key={item.step}>
+                <Reveal delayMs={index * 80}>
+                  <p className="font-[family-name:var(--font-display)] text-sm font-bold text-brand">
+                    Step {item.step}
+                  </p>
+                  <h3 className="mt-2 font-[family-name:var(--font-display)] text-xl font-bold text-slate-900">
+                    {item.title}
+                  </h3>
+                  <p className="mt-2 text-muted">{item.detail}</p>
+                </Reveal>
+              </li>
+            ))}
+          </ol>
+          <Reveal className="mt-10">
+            <Link
+              href={auditHref("home-audit-steps")}
+              className="inline-flex rounded-xl bg-brand px-6 py-3.5 font-bold text-white transition hover:bg-brand-deep"
+            >
+              {FREE_QA_AUDIT_LABEL}
+            </Link>
+          </Reveal>
+        </div>
+      </section>
+
+      <section
+        className="border-t border-line bg-white py-14 sm:py-20"
+        aria-labelledby="plain-speak-heading"
+      >
+        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
+          <Reveal>
+            <div className="max-w-2xl">
+              <h2
+                id="plain-speak-heading"
+                className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
+              >
+                Not a QA person? Start here.
+              </h2>
+              <p className="mt-4 text-lg text-muted">
+                Tell us what you built. We translate it into a test plan and a
+                package. You never have to say “SQA” out loud.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal>
+            <QaPlainSpeak />
+          </Reveal>
+        </div>
+      </section>
+
+      <section
+        className="border-t border-line bg-surface py-14 sm:py-20"
+        aria-labelledby="expertise-heading"
+      >
+        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
+          <Reveal>
+            <div className="mx-auto max-w-2xl text-center">
+              <h2
+                id="expertise-heading"
+                className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
+              >
+                Tools we use. Products we know.
+              </h2>
+              <p className="mt-4 text-lg text-muted">
+                The stack that shows up in your repo — and the product types we
+                actually test. Not a 20-industry logo wall.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal className="mt-10" delayMs={80}>
+            <ExpertiseSwitcher />
+          </Reveal>
+        </div>
+      </section>
+
+      <section
+        className="border-t border-line bg-gradient-to-b from-sky-50/80 to-white py-14 sm:py-20"
+        aria-labelledby="capabilities-heading"
+      >
+        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
+          <Reveal>
+            <div className="max-w-2xl">
+              <h2
+                id="capabilities-heading"
+                className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
+              >
+                Validation for demanding releases
+              </h2>
+              <p className="mt-4 text-lg text-muted">
+                Explore the lanes we cover — then pick the retainer depth that
+                matches your roadmap.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal className="mt-12" delayMs={100}>
+            <CapabilityExplorer />
+          </Reveal>
         </div>
       </section>
 
@@ -396,116 +579,6 @@ export default function HomePage() {
       </section>
 
       <section
-        className="border-t border-line bg-gradient-to-b from-sky-50/80 to-white py-14 sm:py-20"
-        aria-labelledby="capabilities-heading"
-      >
-        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
-          <Reveal>
-            <div className="max-w-2xl">
-              <h2
-                id="capabilities-heading"
-                className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
-              >
-                Validation for demanding releases
-              </h2>
-              <p className="mt-4 text-lg text-muted">
-                Explore the lanes we cover — then pick the retainer depth that
-                matches your roadmap.
-              </p>
-            </div>
-          </Reveal>
-          <Reveal className="mt-12" delayMs={100}>
-            <CapabilityExplorer />
-          </Reveal>
-        </div>
-      </section>
-
-      <section
-        className="border-t border-line bg-white py-14 sm:py-20"
-        aria-labelledby="audit-heading"
-      >
-        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
-          <Reveal>
-            <div className="max-w-2xl">
-              <h2
-                id="audit-heading"
-                className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
-              >
-                Free QA audit in 3 steps
-              </h2>
-              <p className="mt-4 text-lg text-muted">
-                Low-friction path from first message to first test cycle.
-              </p>
-            </div>
-          </Reveal>
-          <ol className="mt-12 grid gap-8 md:grid-cols-3">
-            {auditSteps.map((item, index) => (
-              <li key={item.step}>
-                <Reveal delayMs={index * 80}>
-                  <p className="font-[family-name:var(--font-display)] text-sm font-bold text-brand">
-                    Step {item.step}
-                  </p>
-                  <h3 className="mt-2 font-[family-name:var(--font-display)] text-xl font-bold text-slate-900">
-                    {item.title}
-                  </h3>
-                  <p className="mt-2 text-muted">{item.detail}</p>
-                </Reveal>
-              </li>
-            ))}
-          </ol>
-          <Reveal className="mt-10">
-            <Link
-              href={auditHref("home-audit-steps")}
-              className="inline-flex rounded-xl bg-brand px-6 py-3.5 font-bold text-white transition hover:bg-brand-deep"
-            >
-              {FREE_QA_AUDIT_LABEL}
-            </Link>
-          </Reveal>
-        </div>
-      </section>
-
-      <AuditSamplePreview source="home-audit-sample" />
-
-      <section
-        className="border-t border-line bg-gradient-to-b from-background to-white py-14 sm:py-20"
-        aria-labelledby="services-preview-heading"
-      >
-        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
-          <Reveal>
-            <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
-              <div className="max-w-2xl">
-                <h2
-                  id="services-preview-heading"
-                  className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
-                >
-                  QA Services
-                </h2>
-                <p className="mt-4 text-lg leading-relaxed text-muted">
-                  Manual, API, automation, and performance — scoped to how you
-                  ship.
-                </p>
-              </div>
-              <Link
-                href="/services"
-                className="text-sm font-bold text-brand hover:text-brand-deep"
-              >
-                All services →
-              </Link>
-            </div>
-          </Reveal>
-          <Reveal>
-            <ServiceTiles tiles={serviceTiles} />
-          </Reveal>
-          <Reveal className="mt-12">
-            <AiServiceBanner source="home-services" />
-          </Reveal>
-          <Reveal className="mt-6">
-            <SupportSalesBanner source="home-services" />
-          </Reveal>
-        </div>
-      </section>
-
-      <section
         className="border-t border-line bg-brand-deep py-14 sm:py-20"
         aria-labelledby="outcomes-heading"
       >
@@ -538,52 +611,6 @@ export default function HomePage() {
           </ul>
         </div>
       </section>
-
-      <section
-        className="border-t border-line bg-surface py-14 sm:py-20"
-        aria-labelledby="packages-preview-heading"
-      >
-        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
-          <Reveal>
-            <div className="mx-auto mb-12 max-w-2xl text-center">
-              <h2
-                id="packages-preview-heading"
-                className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
-              >
-                Monthly Packages
-              </h2>
-              <p className="mt-4 text-lg leading-relaxed text-muted">
-                Part-time from $499, full-time from $499. Risk-free first
-                week, month-to-month — no long contracts.
-              </p>
-            </div>
-          </Reveal>
-          <Reveal>
-            <PackageGrid />
-          </Reveal>
-          <p className="mt-10 text-center text-sm text-muted">
-            Shipping a chatbot or RAG feature? AI testing stays separate —{" "}
-            <Link
-              href="/pricing#ai-testing"
-              className="font-semibold text-brand hover:text-brand-deep"
-            >
-              see AI testing options
-            </Link>{" "}
-            or{" "}
-            <Link
-              href="/ai"
-              className="font-semibold text-brand hover:text-brand-deep"
-            >
-              explore the AI lane
-            </Link>
-            .
-          </p>
-        </div>
-      </section>
-
-      <CaseStudiesSection />
-
-      <ReviewsCarousel />
 
       <section
         className="border-t border-line bg-white py-14 sm:py-20"

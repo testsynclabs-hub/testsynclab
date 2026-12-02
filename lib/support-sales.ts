@@ -66,7 +66,7 @@ export const supportSalesPlans: SupportSalesPlan[] = [
     name: "AI Chat Assistant",
     priceLabel: "$99",
     priceNote: "per month",
-    setupNote: "+ $499 one-time setup",
+    setupNote: "+ $449 one-time setup",
     description:
       "A 24/7 website / WhatsApp assistant trained on your FAQs, products, and policies. Hard questions go to your team.",
     bestFor: "Small stores and SaaS teams answering the same questions all day.",
@@ -85,7 +85,7 @@ export const supportSalesPlans: SupportSalesPlan[] = [
     group: "support",
     level: "AI + human",
     name: "Live Chat Team",
-    priceLabel: "$399",
+    priceLabel: "$449",
     priceNote: "per month",
     description:
       "AI answers first; our trained chat agents take over when a real person is needed — during your business hours.",
@@ -146,13 +146,13 @@ export const supportSalesPlans: SupportSalesPlan[] = [
     group: "sales",
     level: "AI + human",
     name: "AI Lead Generation",
-    priceLabel: "$599",
+    priceLabel: "$449",
     priceNote: "per month",
     description:
       "AI finds and researches the right leads; our team writes and sends personal email and LinkedIn outreach and hands you the replies.",
     bestFor: "Founders who need a steady flow of conversations, not another tool.",
     features: [
-      "Up to 1,000 researched leads / month",
+      "Up to 500 researched leads / month",
       "Personalised email + LinkedIn outreach",
       "Follow-up sequences",
       "Warm replies sent to your inbox",
@@ -227,7 +227,7 @@ export const supportSalesWhyUs = [
   {
     title: "Pay for the level you need",
     detail:
-      "Start with an AI bot for $99, add human chat for $399, or get a dedicated agent or sales caller. Cheaper than typical outsourcing firms, month-to-month, and a fraction of a local hire.",
+      "Start with an AI bot for $99, add human chat for $449, or get a dedicated agent or sales caller. Cheaper than typical outsourcing firms, month-to-month, and a fraction of a local hire.",
   },
   {
     title: "Time zones that work for you",

@@ -133,7 +133,7 @@ export const clientNeeds: ClientNeed[] = [
     title: "Customer support (AI + human)",
     plain:
       "Customers get fast, correct answers 24/7 — and a real person for refunds, complaints, and tricky cases.",
-    fit: "AI Chat Assistant $99/mo · Live Chat Team $399/mo · dedicated agent $999/mo · phone agent $1,399/mo.",
+    fit: "AI Chat Assistant $99/mo · Live Chat Team $449/mo · dedicated agent $999/mo · phone agent $1,399/mo.",
     plan: "support-shared",
     cta: "Talk to us",
   },
@@ -142,7 +142,7 @@ export const clientNeeds: ClientNeed[] = [
     title: "Sales & lead generation",
     plain:
       "The right leads get personal outreach and follow-ups, and booked calls land on your calendar.",
-    fit: "AI Lead Generation $599/mo · dedicated Sales Assistant $1,299/mo · Sales Caller $1,799/mo.",
+    fit: "AI Lead Generation $449/mo · dedicated Sales Assistant $1,299/mo · Sales Caller $1,799/mo.",
     plan: "sales-team",
     cta: "Talk to us",
   },
@@ -151,7 +151,7 @@ export const clientNeeds: ClientNeed[] = [
     title: "Build something (AI or software)",
     plain:
       "An AI chatbot, an AI agent that saves your team time, a website, or a web/mobile app — built and tested.",
-    fit: "Fixed price after a short call. Chatbots from $499, websites from $799, apps from $2,999.",
+    fit: "Fixed price after a short call. Chatbots and landing pages from $449, websites from $799, apps from $2,999.",
     plan: "build",
     cta: "Talk to us",
   },
@@ -172,7 +172,7 @@ const PLAN_PICK: Record<string, string> = {
   audit: "Talk to an expert",
   enterprise: "Talk to an expert",
   ai: "Talk about AI testing",
-  "support-shared": "Live Chat Team — $399/mo",
+  "support-shared": "Live Chat Team — $449/mo",
   "sales-team": "Sales Assistant — $1,299/mo",
   build: "Fixed-price build",
 };

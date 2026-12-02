@@ -10,9 +10,9 @@ import { packageNeedMap } from "@/lib/client-guide";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "QA Testing Pricing | Monthly Plans from $499",
+  title: "QA Testing Pricing | Monthly Plans from $449",
   description:
-    "QA testing pricing: Starter $499 (~20h/week), Starter $499, Basic $999, Growth $1,899, Scale $2,799 (~40h/week each). Risk-free first week, month-to-month. AI support & sales teams from $99/mo.",
+    "QA testing pricing: Starter $449 (~15h/week), Basic $999, Growth $1,899, Scale $2,799 (~40h/week each). Risk-free first week, month-to-month. AI support & sales teams from $99/mo.",
   keywords: [
     "QA testing pricing",
     "QA retainer pricing",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `QA Testing Pricing | ${SITE_NAME}`,
     description:
-      "Starter from $499/mo. Basic, Growth, and Scale each include ~40 QA hours/week. Risk-free first week, month-to-month.",
+      "Starter from $449/mo. Basic, Growth, and Scale each include ~40 QA hours/week. Risk-free first week, month-to-month.",
     url: `${SITE_URL}/pricing`,
   },
 };
@@ -42,7 +42,7 @@ const pricingOfferJsonLd = {
       price: "499",
       priceCurrency: "USD",
       description:
-        "Part-time manual QA with ~20 hours per week on your region's calendar.",
+        "Part-time manual QA with ~15 hours per week on your region's calendar.",
       url: `${SITE_URL}/pricing`,
     },
     {
@@ -97,10 +97,10 @@ export default function PricingPage() {
       <section className="border-b border-line bg-gradient-to-br from-white via-sky-50 to-blue-100 py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight text-brand-deep sm:text-5xl">
-            Simple QA pricing — part-time from $499, full-time from $499
+            Simple QA pricing — part-time from $449, full-time from $999
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted">
-            Starter gives you ~20 QA hours a week. Basic, Growth, and Scale
+            Starter gives you ~15 QA hours a week. Basic, Growth, and Scale
             each include about 40 hours a week — the price buys depth of work,
             not more hours. Your first week is risk-free, and every plan is
             month-to-month.

@@ -9,7 +9,7 @@ export const SITE_TITLE =
   "TestSync Lab | QA Testing, AI Chatbots & Development — USA, UK, Europe, UAE" as const;
 
 export const SITE_DESCRIPTION =
-  "TestSync Lab tests, builds, and runs software for teams in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia: QA testing from $499/mo, AI chatbots and agents, websites and apps, and AI + human support and sales teams. Senior QA engineers, fixed prices, risk-free first week." as const;
+  "TestSync Lab tests, builds, and runs software for teams in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia: QA testing from $449/mo, AI chatbots and agents, websites and apps, and AI + human support and sales teams. Senior QA engineers, fixed prices, risk-free first week." as const;
 
 export const SITE_TAGLINE =
   "One senior remote team to test, build, and run your product — with AI." as const;
@@ -190,7 +190,7 @@ export const primaryNav: PrimaryNavItem[] = [
       {
         href: "/services",
         label: "Test — QA & testing",
-        description: "Manual, API, automation, and AI testing from $499/mo.",
+        description: "Manual, API, automation, and AI testing from $449/mo.",
       },
       {
         href: "/ai-development",
@@ -471,7 +471,7 @@ export const futureRoadmap = [
   {
     title: "Test — QA & software testing",
     description:
-      "Manual, automation, API, and AI chatbot testing on simple monthly plans from $499.",
+      "Manual, automation, API, and AI chatbot testing on simple monthly plans from $449.",
     href: "/pricing",
   },
   {
