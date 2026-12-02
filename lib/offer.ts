@@ -23,10 +23,10 @@ export const pillars = [
     title: "AI chatbots, agents & development",
     summary:
       "We build AI chatbots, AI agents, automations, websites, and apps — and test them properly before launch.",
-    fromPrice: "from $499",
+    fromPrice: "projects from $499 · engineers from $1,199/mo",
     href: BUILD_PATH,
     cta: "See what we build",
-    points: ["AI chatbots & AI agents", "Websites, web apps & MVPs", "Workflow automation"],
+    points: ["AI chatbots & AI agents", "Websites, web apps & MVPs", "Hire AI/ML engineers monthly"],
   },
   {
     id: "run",
@@ -91,14 +91,49 @@ export const buildServices = [
       "Turn your idea into a working first version — login, payments, dashboard, and the core feature — tested before launch.",
     points: ["Web app or mobile app", "Payments & user accounts", "QA included, not extra"],
   },
+] as const;
+
+/** Monthly "hire" plans — same idea as QA retainers. Benchmarked below typical offshore AI rates. */
+export const engineerPlans = [
   {
-    id: "developer",
-    title: "Dedicated developer",
+    id: "dev",
+    title: "Dedicated Developer",
     price: "$1,499",
-    priceNote: "per month · ~40h/week",
-    detail:
-      "A developer working on your product every week, with a QA engineer checking the work — month-to-month.",
-    points: ["React / Next.js / Node", "Weekly demo & report", "Cancel any month"],
+    priceNote: "per month",
+    hours: "~40 hours / week",
+    detail: "Websites, web apps, Shopify, and integrations — React, Next.js, Node.",
+    points: ["Works only on your product", "Weekly demo & report", "QA review of every release"],
+    featured: false,
+  },
+  {
+    id: "ai-part",
+    title: "Part-time AI/ML Engineer",
+    price: "$1,199",
+    priceNote: "per month",
+    hours: "~20 hours / week",
+    detail: "For one AI feature at a time: a chatbot, RAG search, or an automation.",
+    points: ["LLMs: OpenAI, Claude, Gemini", "RAG, vector search, agents", "Python & APIs"],
+    featured: false,
+  },
+  {
+    id: "ai-full",
+    title: "Dedicated AI/ML Engineer",
+    price: "$2,199",
+    priceNote: "per month",
+    hours: "~40 hours / week",
+    detail: "Your own AI engineer for agents, ML models, data pipelines, and AI features.",
+    points: ["LLM apps, agents & evals", "ML models & data pipelines", "Weekly demo + QA checks"],
+    featured: true,
+  },
+  {
+    id: "ai-pod",
+    title: "AI Product Team",
+    price: "$4,499",
+    priceNote: "per month",
+    hours: "AI engineer + developer + QA",
+    detail: "A small team to design, build, test, and launch an AI product or big feature.",
+    points: ["3 people, one weekly plan", "Build → test → launch", "Scale up or down monthly"],
+    featured: false,
   },
 ] as const;
 

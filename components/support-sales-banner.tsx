@@ -24,8 +24,12 @@ export function SupportSalesBanner({ source }: SupportSalesBannerProps) {
         people own refunds, complaints, and real buyers. QA-tested before your
         customers ever see it.
       </p>
-      <ul className="mt-6 grid gap-3 sm:grid-cols-3">
-        {supportSalesPlans.map((plan) => (
+      <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+        {supportSalesPlans
+          .filter((plan) =>
+            ["support-bot", "support-shared", "support-desk", "sales-outreach"].includes(plan.id),
+          )
+          .map((plan) => (
           <li
             key={plan.id}
             className="rounded-xl border border-line bg-surface px-4 py-3"

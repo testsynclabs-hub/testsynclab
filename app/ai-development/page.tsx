@@ -8,6 +8,7 @@ import {
   buildOffer,
   buildServices,
   buildSteps,
+  engineerPlans,
 } from "@/lib/offer";
 
 export const metadata: Metadata = {
@@ -91,10 +92,10 @@ export default function AiDevelopmentPage() {
               Get a free plan & price
             </Link>
             <Link
-              href="#services"
+              href="#hire"
               className="inline-flex rounded-full border border-white/25 bg-white/5 px-6 py-3.5 font-bold text-white transition hover:bg-white/10"
             >
-              See what we build
+              Hire an AI/ML engineer
             </Link>
           </div>
           <p className="mt-6 text-sm font-semibold text-slate-300">
@@ -121,7 +122,7 @@ export default function AiDevelopmentPage() {
               — no surprise invoices.
             </p>
           </Reveal>
-          <ul className="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
             {buildServices.map((item) => (
               <li key={item.id} className="h-full">
                 <article className="flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-brand/10 sm:p-7">
@@ -158,7 +159,80 @@ export default function AiDevelopmentPage() {
         </div>
       </section>
 
-      <section className="border-t border-line bg-white py-16 sm:py-20" aria-labelledby="build-steps-heading">
+      <section
+        id="hire"
+        className="scroll-mt-24 border-t border-line bg-white py-16 sm:py-20"
+        aria-labelledby="hire-heading"
+      >
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <Reveal>
+            <h2
+              id="hire-heading"
+              className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
+            >
+              Hire an AI/ML engineer or developer monthly
+            </h2>
+            <p className="mt-4 max-w-2xl text-lg text-muted">
+              Like having your own team member — without hiring, payroll, or a
+              long contract. Month-to-month, risk-free first week.
+            </p>
+          </Reveal>
+          <ul className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-4">
+            {engineerPlans.map((plan) => (
+              <li key={plan.id} className="h-full">
+                <article
+                  className={`flex h-full flex-col rounded-2xl border bg-white p-6 shadow-sm ${
+                    plan.featured ? "border-brand ring-2 ring-brand/20" : "border-line"
+                  }`}
+                >
+                  <p
+                    className={`text-xs font-bold uppercase tracking-[0.14em] ${
+                      plan.featured ? "text-brand" : "text-slate-400"
+                    }`}
+                  >
+                    {plan.featured ? "Most popular" : plan.hours}
+                  </p>
+                  <h3 className="mt-3 font-[family-name:var(--font-display)] text-lg font-bold text-slate-900">
+                    {plan.title}
+                  </h3>
+                  <p className="mt-2 flex items-baseline gap-1">
+                    <span className="font-[family-name:var(--font-display)] text-3xl font-extrabold text-brand-deep">
+                      {plan.price}
+                    </span>
+                    <span className="text-sm text-muted">{plan.priceNote}</span>
+                  </p>
+                  {plan.featured ? (
+                    <p className="mt-1 text-sm font-semibold text-slate-600">{plan.hours}</p>
+                  ) : null}
+                  <p className="mt-3 text-sm leading-relaxed text-muted">{plan.detail}</p>
+                  <ul className="mt-4 flex-1 space-y-2 text-sm text-slate-700">
+                    {plan.points.map((point) => (
+                      <li key={point} className="flex gap-2">
+                        <span className="text-brand" aria-hidden="true">
+                          ✓
+                        </span>
+                        <span>{point}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <Link
+                    href={buildHref(`hire-${plan.id}`)}
+                    className={`mt-6 inline-flex items-center justify-center rounded-xl px-4 py-3 text-sm font-bold transition ${
+                      plan.featured
+                        ? "bg-brand text-white hover:bg-brand-deep"
+                        : "border border-brand/30 bg-white text-brand-deep hover:bg-brand-soft"
+                    }`}
+                  >
+                    Hire now
+                  </Link>
+                </article>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="border-t border-line bg-surface py-16 sm:py-20" aria-labelledby="build-steps-heading">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <Reveal>
             <h2

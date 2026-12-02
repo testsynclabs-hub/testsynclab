@@ -8,8 +8,12 @@ export const SUPPORT_SALES_PATH = "/ai-support-sales" as const;
 
 export const supportSalesPlanIds = [
   "support-bot",
+  "support-shared",
   "support-desk",
+  "support-voice",
+  "sales-outreach",
   "sales-team",
+  "sales-caller",
   "support-sales-custom",
 ] as const;
 
@@ -20,7 +24,7 @@ export function isSupportSalesInquiry(plan: string) {
 }
 
 export function supportSalesHref(plan: SupportSalesPlanId, source?: string) {
-  const params = new URLSearchParams({ plan, need: plan === "sales-team" ? "sales" : "support" });
+  const params = new URLSearchParams({ plan, need: plan.startsWith("sales") ? "sales" : "support" });
   if (source) params.set("source", source);
   return `/contact?${params.toString()}`;
 }
@@ -36,6 +40,8 @@ export const supportSalesOffer = {
 
 export type SupportSalesPlan = {
   id: SupportSalesPlanId;
+  group: "support" | "sales";
+  level: "AI" | "AI + human" | "Human-led";
   name: string;
   priceLabel: string;
   priceNote: string;
@@ -47,66 +53,158 @@ export type SupportSalesPlan = {
   ctaLabel: string;
 };
 
+/**
+ * Priced cheapest → most human effort. Chat < email/tickets < phone; AI outreach < SDR < calling.
+ * Benchmarked below typical US-facing offshore vendors (dedicated agents ~$1,100–$2,500/mo,
+ * offshore SDR programs ~$3,000+/mo) while staying sustainable.
+ */
 export const supportSalesPlans: SupportSalesPlan[] = [
   {
     id: "support-bot",
+    group: "support",
+    level: "AI",
     name: "AI Chat Assistant",
     priceLabel: "$99",
     priceNote: "per month",
     setupNote: "+ $499 one-time setup",
     description:
-      "A website / WhatsApp assistant trained on your FAQs, products, and policies — answers 24/7 and hands hard cases to a human.",
-    bestFor: "Stores and SaaS teams drowning in the same 20 questions.",
+      "A 24/7 website / WhatsApp assistant trained on your FAQs, products, and policies. Hard questions go to your team.",
+    bestFor: "Small stores and SaaS teams answering the same questions all day.",
     features: [
       "Trained on your site, docs, and policies",
       "Website chat + WhatsApp (optional)",
-      "Captures leads and books calls",
-      "Smart handoff to you or our team",
+      "Order status, returns, and FAQs",
+      "Lead capture and call booking",
       "Tested on 100+ real questions before launch",
-      "Monthly accuracy check and updates",
       "Up to 1,000 conversations / month",
     ],
     ctaLabel: "Get an AI assistant",
   },
   {
-    id: "support-desk",
-    name: "Support Desk",
-    priceLabel: "$899",
+    id: "support-shared",
+    group: "support",
+    level: "AI + human",
+    name: "Live Chat Team",
+    priceLabel: "$399",
     priceNote: "per month",
     description:
-      "A dedicated, trained support agent working your inbox, chat, and tickets in your business hours — with AI drafting so replies are fast and consistent.",
-    bestFor: "Ecommerce and SaaS teams that need a real person on support.",
+      "AI answers first; our trained chat agents take over when a real person is needed — during your business hours.",
+    bestFor: "Shopify and online stores that want real people on chat without a full-time hire.",
     featured: true,
     features: [
-      "1 dedicated agent · ~40 hours / week",
-      "Email, live chat, and ticket queues",
-      "Zendesk, Gorgias, Freshdesk, Intercom, Shopify inbox",
-      "AI-drafted replies, human-approved",
-      "Refunds, order issues, and escalations",
-      "Weekly report: volume, response time, top issues",
-      "AI Chat Assistant included free",
+      "AI Chat Assistant included",
+      "Shared human agents · your business hours",
+      "Up to 300 human-handled chats / month",
+      "Shopify, Gorgias, Tidio, Zendesk, WhatsApp",
+      "Order issues, returns, and pre-sale questions",
+      "Monthly report: top questions and lost sales",
     ],
-    ctaLabel: "Start Support Desk",
+    ctaLabel: "Start Live Chat Team",
   },
   {
-    id: "sales-team",
-    name: "Sales Assistant",
+    id: "support-desk",
+    group: "support",
+    level: "Human-led",
+    name: "Dedicated Support Agent",
     priceLabel: "$999",
     priceNote: "per month",
     description:
-      "A trained sales assistant plus AI research: find the right leads, send personal outreach, follow up, and book calls on your calendar.",
-    bestFor: "Founders and agencies who need more booked calls, not more tools.",
+      "One trained agent who works only on your brand — chat, email, and tickets — about 40 hours a week, with AI drafting for speed.",
+    bestFor: "Growing brands with steady daily tickets.",
     features: [
-      "Lead research & list building for your ICP",
-      "Personal email + LinkedIn outreach",
-      "Follow-ups until a clear yes or no",
+      "1 dedicated agent · ~40 hours / week",
+      "Live chat, email, tickets, and social DMs",
+      "Refunds, exchanges, and escalations",
+      "AI-drafted replies, human-approved",
+      "Weekly report: volume, response time, CSAT",
+      "AI Chat Assistant included",
+    ],
+    ctaLabel: "Hire a support agent",
+  },
+  {
+    id: "support-voice",
+    group: "support",
+    level: "Human-led",
+    name: "Phone + Chat Support Agent",
+    priceLabel: "$1,399",
+    priceNote: "per month",
+    description:
+      "A dedicated agent who also answers and returns phone calls in clear English, plus chat and email — about 40 hours a week.",
+    bestFor: "Businesses whose customers call: services, clinics, high-ticket stores.",
+    features: [
+      "1 dedicated agent · ~40 hours / week",
+      "Inbound & callback phone support",
+      "Chat, email, and tickets too",
+      "Call notes logged in your CRM",
+      "Weekly call and ticket report",
+      "AI Chat Assistant included",
+    ],
+    ctaLabel: "Hire a phone agent",
+  },
+  {
+    id: "sales-outreach",
+    group: "sales",
+    level: "AI + human",
+    name: "AI Lead Generation",
+    priceLabel: "$599",
+    priceNote: "per month",
+    description:
+      "AI finds and researches the right leads; our team writes and sends personal email and LinkedIn outreach and hands you the replies.",
+    bestFor: "Founders who need a steady flow of conversations, not another tool.",
+    features: [
+      "Up to 1,000 researched leads / month",
+      "Personalised email + LinkedIn outreach",
+      "Follow-up sequences",
+      "Warm replies sent to your inbox",
+      "Weekly results report",
+    ],
+    ctaLabel: "Start lead generation",
+  },
+  {
+    id: "sales-team",
+    group: "sales",
+    level: "Human-led",
+    name: "Dedicated Sales Assistant",
+    priceLabel: "$1,299",
+    priceNote: "per month",
+    description:
+      "A trained sales assistant working only for you — outreach, live sales chat, follow-ups, and meetings booked on your calendar.",
+    bestFor: "B2B teams and agencies that want more booked calls every week.",
+    featured: true,
+    features: [
+      "1 dedicated assistant · ~40 hours / week",
+      "Email, LinkedIn, and sales chat",
+      "Lead research with AI tools",
       "Meetings booked on your calendar",
       "CRM kept clean (HubSpot, Pipedrive, Sheets)",
       "Weekly pipeline report",
     ],
-    ctaLabel: "Start Sales Assistant",
+    ctaLabel: "Hire a sales assistant",
+  },
+  {
+    id: "sales-caller",
+    group: "sales",
+    level: "Human-led",
+    name: "Sales Caller / Appointment Setter",
+    priceLabel: "$1,799",
+    priceNote: "per month",
+    description:
+      "A dedicated English-speaking caller for cold calls, lead follow-up, and appointment setting — in your time zone.",
+    bestFor: "Teams with leads or lists that need real phone conversations.",
+    features: [
+      "1 dedicated caller · ~40 hours / week",
+      "Cold calls and inbound lead follow-up",
+      "Appointment setting and reminders",
+      "Call scripts improved every week",
+      "Call recordings and notes in your CRM",
+      "Weekly calls / meetings report",
+    ],
+    ctaLabel: "Hire a sales caller",
   },
 ];
+
+export const supportPlans = supportSalesPlans.filter((plan) => plan.group === "support");
+export const salesPlans = supportSalesPlans.filter((plan) => plan.group === "sales");
 
 export const supportSalesCustom = {
   title: "Need a bigger team or a mix?",
@@ -127,9 +225,9 @@ export const supportSalesWhyUs = [
       "We run our own QA team. Every bot and every reply template is tested for wrong answers, made-up policies, and tone before launch.",
   },
   {
-    title: "A fraction of a local hire",
+    title: "Pay for the level you need",
     detail:
-      "A full-time support or sales hire in the US, UK, or Gulf costs several times more once salary, benefits, and tools are added. We start this week, month-to-month.",
+      "Start with an AI bot for $99, add human chat for $399, or get a dedicated agent or sales caller. Cheaper than typical outsourcing firms, month-to-month, and a fraction of a local hire.",
   },
   {
     title: "Time zones that work for you",
