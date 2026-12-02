@@ -221,7 +221,7 @@ async function sendViaBrevo(options: {
   return true;
 }
 
-/** Short, plan-aware "we got it" email to the person who filled the form. Best-effort; never blocks the lead. */
+/** Short, plan-aware "we got it" email to the person who filled the form. Best-effort; OFF unless LEAD_AUTO_REPLY=true (personal replies preferred). */
 function confirmationCopy(fields: LeadFields) {
   const first = fields.name.split(/\s+/)[0] || "there";
   const plan = fields.plan;
@@ -269,7 +269,7 @@ async function sendConfirmation(fields: LeadFields) {
   const host = process.env.SMTP_HOST?.trim();
   const user = process.env.SMTP_USER?.trim();
   const pass = smtpPassword();
-  if (!host || !user || !pass || process.env.LEAD_AUTO_REPLY === "false") return;
+  if (!host || !user || !pass || process.env.LEAD_AUTO_REPLY !== "true") return;
   const { subject, text, html } = confirmationCopy(fields);
   const port = Number(process.env.SMTP_PORT || "465");
   try {
