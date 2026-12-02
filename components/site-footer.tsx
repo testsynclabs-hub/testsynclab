@@ -47,7 +47,7 @@ const companyLinks = [
   { href: "/blog", label: "Blog" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
-  { href: "/become-a-tester", label: "Become a tester" },
+  { href: "/become-a-tester", label: "Careers / Join us" },
 ] as const;
 
 /** Top 10 shown first; remainder behind “Show more”. */

@@ -419,8 +419,8 @@ export const primaryNav: PrimaryNavItem[] = [
       },
       {
         href: "/become-a-tester",
-        label: "Become a tester",
-        description: "Apply, freelance with us, or request a CV review.",
+        label: "Careers / Join us",
+        description: "QA testers, support agents, and sales assistants.",
       },
     ],
   },

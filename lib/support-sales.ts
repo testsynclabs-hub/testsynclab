@@ -64,6 +64,7 @@ export const supportSalesPlans: SupportSalesPlan[] = [
       "Smart handoff to you or our team",
       "Tested on 100+ real questions before launch",
       "Monthly accuracy check and updates",
+      "Up to 1,000 conversations / month",
     ],
     ctaLabel: "Get an AI assistant",
   },
