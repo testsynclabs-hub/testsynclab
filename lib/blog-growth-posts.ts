@@ -43,7 +43,7 @@ export const growthBlogPosts: BlogPost[] = [
       {
         heading: "Cost and speed: what changes in the first 90 days",
         paragraphs: [
-          "Full-time cost is mostly fixed and slow to start. Retainer cost is fixed monthly and fast to start after a short audit. For many Series A–B teams, the expensive failure mode is shipping without coverage while a job post sits open. Paying for a Basic or Growth retainer from $999/mo is usually cheaper than one serious billing or auth incident — and cheaper than three months of “engineers will just test.”",
+          "Full-time cost is mostly fixed and slow to start. Retainer cost is fixed monthly and fast to start after a short audit. For many Series A–B teams, the expensive failure mode is shipping without coverage while a job post sits open. Paying for a Basic or Growth retainer from $499/mo is usually cheaper than one serious billing or auth incident — and cheaper than three months of “engineers will just test.”",
           "Speed also includes handoff quality. A good retainer delivers engineer-ready bugs (steps, severity, evidence) into Jira or Linear. A rushed contractor who dumps “please check” notes burns eng time and makes outsourcing look broken when the real problem was bug quality.",
         ],
       },
@@ -196,7 +196,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "A practical next step",
         paragraphs: [
           "Shortlist two or three partners. Give each the same brief: staging access, top five revenue flows, and last month’s production bugs. Compare the quality of their audit notes — not their slide decks. The partner who finds real risk fastest is usually the right hire.",
-          "TestSync Lab offers a free QA audit at /contact so US startups can see coverage gaps before committing. Monthly retainers start at $999. Chatbot and LLM testing stay a separate lane so product QA capacity stays predictable.",
+          "TestSync Lab offers a free QA audit at /contact so US startups can see coverage gaps before committing. Monthly retainers start at $499. Chatbot and LLM testing stay a separate lane so product QA capacity stays predictable.",
         ],
       },
     ],
@@ -242,7 +242,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "Start with an audit, then lock a retainer",
         paragraphs: [
           "Ask any vendor for a time-boxed audit: top risks, suggested pack, and a monthly plan. Compare how specific the findings are. Generic checklists are a red flag; named gaps in your flows are a green one.",
-          "TestSync Lab runs a free QA audit via /contact. Affordable monthly retainers start at $999 for ongoing product QA. AI chatbot and LLM work is scoped separately so your budget stays transparent.",
+          "TestSync Lab runs a free QA audit via /contact. Affordable monthly retainers start at $499 for ongoing product QA. AI chatbot and LLM work is scoped separately so your budget stays transparent.",
         ],
       },
     ],
@@ -288,7 +288,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "Build the habit or borrow the capacity",
         paragraphs: [
           "If your team cannot own a release checklist today, outsource the habit until hiring makes sense. The goal is predictable quality gates, not a particular org chart.",
-          "TestSync Lab helps US teams institutionalize testing with retainers from $999 and a free QA audit at /contact. AI testing for chatbots and LLMs is offered separately so core product QA stays focused.",
+          "TestSync Lab helps US teams institutionalize testing with retainers from $499 and a free QA audit at /contact. AI testing for chatbots and LLMs is offered separately so core product QA stays focused.",
         ],
       },
     ],
@@ -334,7 +334,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "Put SQA in place without a big department",
         paragraphs: [
           "You do not need a VP of Quality on day one. You need ownership. Assign a QA partner or internal lead to maintain the pack and enforce gates. Review escape trends in the same meeting where you plan sprints.",
-          "TestSync Lab embeds practical SQA inside monthly retainers from $999. Request a free QA audit at /contact. Separate AI/LLM testing keeps model quality work from diluting classic product SQA.",
+          "TestSync Lab embeds practical SQA inside monthly retainers from $499. Request a free QA audit at /contact. Separate AI/LLM testing keeps model quality work from diluting classic product SQA.",
         ],
       },
     ],
@@ -380,7 +380,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "Try coverage before you open a req",
         paragraphs: [
           "Run a 30–60 day retainer against your real release train. If the partner finds high-severity issues and your eng team trusts the bugs, you have proof of value — and a clearer job description if you still hire.",
-          "TestSync Lab retainers start at $999/month. Start with a free QA audit at /contact to size the pack. AI testing remains a separate engagement when chatbots or copilots are in scope.",
+          "TestSync Lab retainers start at $499/month. Start with a free QA audit at /contact to size the pack. AI testing remains a separate engagement when chatbots or copilots are in scope.",
         ],
       },
     ],
@@ -426,7 +426,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "Get a SaaS-shaped audit",
         paragraphs: [
           "Before you sign a large SOW, insist on a short audit of your critical journeys and escape history. The findings should name your product’s risks, not a recycled template.",
-          "TestSync Lab specializes in practical SaaS QA. Book a free QA audit at /contact; retainers start at $999. LLM and chatbot testing is scoped separately from core product services.",
+          "TestSync Lab specializes in practical SaaS QA. Book a free QA audit at /contact; retainers start at $499. LLM and chatbot testing is scoped separately from core product services.",
         ],
       },
     ],
@@ -472,7 +472,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "A better “affordable” middle path",
         paragraphs: [
           "Most US startups do better with a modest retainer and sharp scope than with the absolute cheapest outsourcing. Predictable coverage beats bargain chaos.",
-          "TestSync Lab keeps pricing clear: free QA audit at /contact, retainers from $999. You get practical product QA without the false economy of unmanaged cheap outsourcing. AI testing stays optional and separate.",
+          "TestSync Lab keeps pricing clear: free QA audit at /contact, retainers from $499. You get practical product QA without the false economy of unmanaged cheap outsourcing. AI testing stays optional and separate.",
         ],
       },
     ],
@@ -518,7 +518,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "Get help choosing and implementing",
         paragraphs: [
           "A short spike on your actual staging app beats a blog opinion. Time how long it takes to automate three critical journeys and how often they flake over a week of CI.",
-          "TestSync Lab helps SaaS teams design lean Playwright packs inside QA retainers from $999. Start with a free QA audit at /contact. AI/LLM evaluation remains a separate service from UI automation work.",
+          "TestSync Lab helps SaaS teams design lean Playwright packs inside QA retainers from $499. Start with a free QA audit at /contact. AI/LLM evaluation remains a separate service from UI automation work.",
         ],
       },
     ],
@@ -564,7 +564,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "Capture the benefits without a huge org",
         paragraphs: [
           "Start with ownership of a small pack and a monthly escape review. Expand automation only on stable, high-value paths. Measure benefits in incidents avoided and release predictability, not vanity case counts.",
-          "TestSync Lab delivers these SQA benefits through retainers from $999 and a free QA audit at /contact. AI quality work for chatbots is optional and separate so classic product benefits stay clear.",
+          "TestSync Lab delivers these SQA benefits through retainers from $499 and a free QA audit at /contact. AI quality work for chatbots is optional and separate so classic product benefits stay clear.",
         ],
       },
     ],
@@ -610,7 +610,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "Make the decision with a trial, then scale",
         paragraphs: [
           "Run a two-to-four-week trial against one release. Involve your eng lead in reviewing bugs. Keep the winner on a monthly retainer with clear hours and deliverables. Re-bid only if quality drops — switching agencies has a context cost.",
-          "TestSync Lab invites that trial mindset: free QA audit at /contact, then retainers from $999. We keep AI chatbot testing as a separate lane so your agency choice for product QA stays apples-to-apples.",
+          "TestSync Lab invites that trial mindset: free QA audit at /contact, then retainers from $499. We keep AI chatbot testing as a separate lane so your agency choice for product QA stays apples-to-apples.",
         ],
       },
     ],
@@ -656,7 +656,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "Choose coverage, then decide the seating model",
         paragraphs: [
           "Start from outcomes: which revenue paths must stay green every release? Size the pack first, then decide whether staff aug or retainer is the vehicle. Many teams use a retainer now and hire or staff-aug later once volume justifies an internal seat.",
-          "TestSync Lab runs product QA as monthly retainers from $999 with a free QA audit at /contact so you can compare models against your real staging app. Chatbot and LLM testing stays a separate lane so staff-aug versus retainer math for classic product QA stays clean.",
+          "TestSync Lab runs product QA as monthly retainers from $499 with a free QA audit at /contact so you can compare models against your real staging app. Chatbot and LLM testing stays a separate lane so staff-aug versus retainer math for classic product QA stays clean.",
         ],
       },
     ],
@@ -702,7 +702,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "A practical budget starting point",
         paragraphs: [
           "For many early US startups, a modest monthly retainer that owns a risk-ranked pack beats a large agency SOW. Compare proposals on sample findings and written deliverables, not logos. Revisit price after 60 days using escape defects and eng time saved as the scorecard.",
-          "TestSync Lab keeps agency-style pricing transparent: free QA audit at /contact, then retainers from $999 for ongoing product QA. AI chatbot and LLM testing is scoped separately so USA buyers see classic QA cost clearly.",
+          "TestSync Lab keeps agency-style pricing transparent: free QA audit at /contact, then retainers from $499 for ongoing product QA. AI chatbot and LLM testing is scoped separately so USA buyers see classic QA cost clearly.",
         ],
       },
     ],
@@ -748,7 +748,7 @@ export const growthBlogPosts: BlogPost[] = [
         heading: "Start small, then widen the net",
         paragraphs: [
           "Begin with a smoke pack on staging from CI and a weekly regression pass on revenue paths. Add coverage when escape data shows a hole — not when a vendor proposes a thousand cases. Measure success by fewer Sev-1s after deploy and shorter time-to-signal on pull requests.",
-          "TestSync Lab helps SaaS teams stand up continuous testing habits inside retainers from $999. Request a free QA audit at /contact to size CI gates and packs. Chatbot and LLM evaluation remains a separate lane from classic CI QA services.",
+          "TestSync Lab helps SaaS teams stand up continuous testing habits inside retainers from $499. Request a free QA audit at /contact to size CI gates and packs. Chatbot and LLM evaluation remains a separate lane from classic CI QA services.",
         ],
       },
     ],

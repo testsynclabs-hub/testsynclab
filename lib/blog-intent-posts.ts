@@ -34,7 +34,7 @@ export const intentBlogPosts: BlogPost[] = [
       {
         heading: "QAaaS buys capacity this month",
         paragraphs: [
-          "Hiring a senior QA in the US often takes months. QA as a service buys ~40 hours/week on a retainer starting at $999. Hub: /qa-as-a-service. Compare headcount math on /qa-retainer-vs-hiring.",
+          "Hiring a senior QA in the US often takes months. QA as a service buys ~40 hours/week on a retainer starting at $499. Hub: /qa-as-a-service. Compare headcount math on /qa-retainer-vs-hiring.",
           "USA teams usually start on /qa-services-usa with the same packages.",
         ],
       },

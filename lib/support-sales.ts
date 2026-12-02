@@ -31,7 +31,7 @@ export const supportSalesOffer = {
   summary:
     "AI handles the repetitive questions, drafts, and research. Trained people own every customer conversation that matters — refunds, angry customers, real buyers. You get faster replies and more booked calls for a fraction of a local hire.",
   differentiator:
-    "We are a QA team first: every bot is tested against real customer questions before it goes live, and re-checked every month. No embarrassing AI answers in front of your customers.",
+    "Every bot is tested by our in-house QA team against real customer questions before it goes live, and re-checked every month. No embarrassing AI answers in front of your customers.",
 } as const;
 
 export type SupportSalesPlan = {
@@ -124,7 +124,7 @@ export const supportSalesWhyUs = [
   {
     title: "QA-tested before your customers see it",
     detail:
-      "Our background is software testing. Every bot and every reply template is tested for wrong answers, made-up policies, and tone before launch.",
+      "We run our own QA team. Every bot and every reply template is tested for wrong answers, made-up policies, and tone before launch.",
   },
   {
     title: "A fraction of a local hire",

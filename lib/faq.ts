@@ -135,7 +135,7 @@ export const faqs: FaqItem[] = [
     category: "AI",
     question: "How is AI testing priced compared with monthly QA retainers?",
     answer:
-      "QA stays on clear monthly packages ($999 / $1,899 / $2,799). AI testing is a scoped sprint (fixed quote) or a monthly add-on beside your retainer. You get a written scope before we start — not an open-ended AI experiment billed by the hour.",
+      "QA stays on clear monthly packages ($499 / $999 / $1,899 / $2,799). AI testing is a scoped sprint (fixed quote) or a monthly add-on beside your retainer. You get a written scope before we start — not an open-ended AI experiment billed by the hour.",
   },
   {
     category: "AI",

@@ -20,7 +20,7 @@ export const cityBlogPosts: BlogPost[] = [
     slug: "qa-services-austin-for-saas-startups",
     title: "QA Services Austin: Remote Testing for Central Texas SaaS",
     description:
-      "QA services Austin buyers guide — CT handoffs, retainers from $999, and when Austin startups should outsource vs hire.",
+      "QA services Austin buyers guide — CT handoffs, retainers from $499, and when Austin startups should outsource vs hire.",
     date: "2026-10-10",
     readingTime: "6 min",
     tags: ["Austin", "USA", "Outsourced QA"],
@@ -47,7 +47,7 @@ export const cityBlogPosts: BlogPost[] = [
     slug: "qa-services-seattle-bay-pnw",
     title: "QA Services Seattle for PNW Product Teams",
     description:
-      "QA services Seattle — PT handoffs, remote retainers from $999, and how Seattle startups buy outsourced QA.",
+      "QA services Seattle — PT handoffs, remote retainers from $499, and how Seattle startups buy outsourced QA.",
     date: "2026-10-10",
     readingTime: "5 min",
     tags: ["Seattle", "USA"],

@@ -76,7 +76,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: `${SITE_NAME} — Best remote QA retainers for USA startups from $999`,
+        alt: `${SITE_NAME} — QA testing, AI chatbots & development, support & sales teams`,
       },
     ],
   },

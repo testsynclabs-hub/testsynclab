@@ -97,7 +97,7 @@ export const blogPosts: BlogPost[] = [
         heading: "US startups do not fail from a lack of test tools",
         paragraphs: [
           "They fail from a lack of named coverage on the week of launch. Playwright is installed. Nobody owns the flaky spec. The founder is still clicking through checkout on Friday night. That is the moment to buy a retainer, not open a two-month req.",
-          "TestSync Lab sells monthly QA to US product teams in USD: Basic $999, Growth $1,899, Scale $2,799. The job is senior testing in your Slack — not a 40-person offshore dump. If that is your situation, start on the QA for US teams page or book a free audit.",
+          "TestSync Lab sells monthly QA to US product teams in USD: Starter $499, Basic $999, Growth $1,899, Scale $2,799. The job is senior testing in your Slack — not a 40-person offshore dump. If that is your situation, start on the QA for US teams page or book a free audit.",
         ],
       },
       {
@@ -147,7 +147,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Pay in USD, demand English evidence",
         paragraphs: [
-          "Public packages are $999 / $1,899 / $2,799 USD. Ask any vendor for the number before a “discovery workshop.” Ask how bugs are written. If you cannot paste a sample into Jira, the process will not survive your sprint review.",
+          "Public packages are $499 / $999 / $1,899 / $2,799 USD. Ask any vendor for the number before a “discovery workshop.” Ask how bugs are written. If you cannot paste a sample into Jira, the process will not survive your sprint review.",
           "Privacy questions are reasonable. Least-privilege staging, no extra production data, terms before kickoff. Share a staging URL in the audit form — that is enough to start.",
         ],
       },
@@ -193,7 +193,7 @@ export const blogPosts: BlogPost[] = [
         heading: "What we test (and what we will not pretend to be)",
         paragraphs: [
           "We test AI surfaces that already hit users: in-app chat, RAG over docs or tickets, tool-calling copilots, and LLM steps inside workflows (triage, summaries, classification). The deliverable is a golden set, severity-ranked findings, and a release gate you can re-run after the next model swap.",
-          "We will not sell an “AI transformation,” a custom foundation model, or a six-month strategy workshop. If you also need a small feature built, we can scope build + test — but most buyers start with testing what they already shipped. QA retainers stay the core offer at $999 / $1,899 / $2,799.",
+          "We will not sell an “AI transformation,” a custom foundation model, or a six-month strategy workshop. If you also need a small feature built, we can scope build + test — but most buyers start with testing what they already shipped. QA retainers stay the core offer at $499 / $999 / $1,899 / $2,799.",
         ],
       },
       {
@@ -350,7 +350,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Bugs are not abstract",
         paragraphs: [
           "One checkout defect, one failed onboarding, or one broken invite link can cost more than a month of senior QA. The invoice is obvious. The churn, support load, and lost demo are not.",
-          "TestSync Lab prices retainers so founders can do this math in one sitting: Basic $999, Growth $1,899, Scale $2,799. Enterprise is custom when one pod is not enough.",
+          "TestSync Lab prices retainers so founders can do this math in one sitting: Starter $499, Basic $999, Growth $1,899, Scale $2,799. Enterprise is custom when one pod is not enough.",
         ],
       },
       {
@@ -694,7 +694,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Why retainers win for teams that ship weekly",
         paragraphs: [
           "Monthly retainers win when you ship continuously. You get reserved capacity, faster context, and predictable cost. Typical US/EU boutique retainers often sit well above $3k–$8k for senior coverage.",
-          "TestSync Lab positions intentionally lower: Basic $999, Growth $1,899, Scale $2,799 — senior execution without enterprise markup.",
+          "TestSync Lab positions intentionally lower: Starter $499, Basic $999, Growth $1,899, Scale $2,799 — senior execution without enterprise markup.",
         ],
       },
       {

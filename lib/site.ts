@@ -466,27 +466,36 @@ export const services = [
   },
 ] as const;
 
+/** Shown on /about as "What we do" (name kept for existing imports). */
 export const futureRoadmap = [
   {
-    title: "BPO Support",
+    title: "Test — QA & software testing",
     description:
-      "CSR, sales assistance, and chat support pods for teams that need reliable customer operations.",
+      "Manual, automation, API, and AI chatbot testing on simple monthly plans from $499.",
+    href: "/pricing",
   },
   {
-    title: "Custom Development",
+    title: "Build — AI chatbots & development",
     description:
-      "On-demand engineering capacity when your roadmap needs an extra pair of hands beyond QA and AI.",
+      "AI chatbots, AI agents, automations, websites, and apps at fixed prices.",
+    href: "/ai-development",
+  },
+  {
+    title: "Run — AI support & sales teams",
+    description:
+      "AI chat assistant plus trained support and sales agents, from $99/mo.",
+    href: "/ai-support-sales",
   },
 ] as const;
 
 export const team = [
   {
-    title: "Founding QA partner",
+    title: "QA & delivery lead",
     detail:
       "Hands-on manual, exploratory, and release quality — strategy stays next to execution.",
   },
   {
-    title: "Founding QA partner",
+    title: "Automation & engineering lead",
     detail:
       "Automation, API, and performance cadence so coverage compounds month over month.",
   },

@@ -33,9 +33,9 @@ export const rankLandings: RankLanding[] = [
     navDescription: "How to judge a QA partner — and when TestSync Lab fits.",
     eyebrow: "Buyer guide",
     h1: "Best QA company for SaaS — especially US product teams",
-    title: "Best QA Company USA & Worldwide | Remote Retainers from $999 | TestSync Lab",
+    title: "Best QA Company USA & Worldwide | Remote Retainers from $499 | TestSync Lab",
     description:
-      "Looking for the best QA company for US SaaS startups? Compare fit signals: release speed, bug quality, retainer clarity. TestSync Lab offers remote QA from $999/mo with a free audit — also serving Canada, UK, AU, and worldwide.",
+      "Looking for the best QA company for US SaaS startups? Compare fit signals: release speed, bug quality, retainer clarity. TestSync Lab offers remote QA from $499/mo with a free audit — also serving Canada, UK, AU, and worldwide.",
     keywords: [
       "best QA company",
       "best QA company USA",
@@ -58,7 +58,7 @@ export const rankLandings: RankLanding[] = [
       {
         title: "Predictable weekly capacity",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 — each with ~40 QA hours/week. Clear retainers beat open-ended hourly quotes when you ship every week.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 — Starter is ~20 QA hours/week, the others ~40. Clear retainers beat open-ended hourly quotes when you ship every week.",
       },
       {
         title: "Built for US release trains (and global)",
@@ -110,9 +110,9 @@ export const rankLandings: RankLanding[] = [
     navDescription: "Hire a remote QA agency on a monthly retainer.",
     eyebrow: "TestSync Lab QA agency",
     h1: "TestSync Lab is a remote QA agency for SaaS product teams",
-    title: "TestSync Lab QA Agency | Hire Remote Software Testers from $999/mo",
+    title: "TestSync Lab QA Agency | Hire Remote Software Testers from $499/mo",
     description:
-      "TestSync Lab is a remote QA agency for SaaS and startups. Monthly software testing retainers from $999 cover manual QA, API testing, Playwright automation, and release gates. Free audit.",
+      "TestSync Lab is a remote QA agency for SaaS and startups. Monthly software testing retainers from $499 cover manual QA, API testing, Playwright automation, and release gates. Free audit.",
     keywords: [
       "TestSync Lab",
       "TestSync Lab QA agency",
@@ -139,7 +139,7 @@ export const rankLandings: RankLanding[] = [
       {
         title: "Transparent pricing",
         detail:
-          "Published packages from $999. Upgrade when automation needs grow. Pause or adjust with notice — no mystery SOWs.",
+          "Published packages from $499. Upgrade when automation needs grow. Pause or adjust with notice — no mystery SOWs.",
       },
     ],
     pains: [
@@ -163,7 +163,7 @@ export const rankLandings: RankLanding[] = [
       {
         question: "What does a QA agency typically cost?",
         answer:
-          "Depends on model. TestSync Lab monthly retainers start at $999 for focused manual coverage and scale to Growth and Scale packages when API and automation depth are required.",
+          "Depends on model. TestSync Lab monthly retainers start at $499 for focused manual coverage and scale to Growth and Scale packages when API and automation depth are required.",
       },
       {
         question: "QA agency vs hiring in-house?",
@@ -187,9 +187,9 @@ export const rankLandings: RankLanding[] = [
     eyebrow: "Software testing company",
     h1: "Software testing company for SaaS — manual, API, and automation",
     title:
-      "Software Testing Company | Remote QA from $999/mo | TestSync Lab",
+      "Software Testing Company | Remote QA from $499/mo | TestSync Lab",
     description:
-      "TestSync Lab is a software testing company for SaaS teams. Remote monthly QA for manual testing, API testing, Playwright automation, and performance checks. Free QA audit — from $999/mo.",
+      "TestSync Lab is a software testing company for SaaS teams. Remote monthly QA for manual testing, API testing, Playwright automation, and performance checks. Free QA audit — from $499/mo.",
     keywords: [
       "software testing company",
       "testing company",
@@ -264,7 +264,7 @@ export const rankLandings: RankLanding[] = [
     title:
       "QA Agency in Lahore | Software Testing Company Pakistan | TestSync Lab",
     description:
-      "Looking for a QA agency in Lahore? TestSync Lab is a Lahore-based software testing company serving Pakistan and worldwide SaaS teams. Manual, API, Playwright QA from $999/mo. Free audit.",
+      "Looking for a QA agency in Lahore? TestSync Lab is a Lahore-based software testing company serving Pakistan and worldwide SaaS teams. Manual, API, Playwright QA from $499/mo. Free audit.",
     keywords: [
       "QA agency Lahore",
       "QA company Lahore",
@@ -286,7 +286,7 @@ export const rankLandings: RankLanding[] = [
       {
         title: "Same retainers as our global offer",
         detail:
-          "Basic $999 · Growth $1,899 · Scale $2,799 in USD. Local buyers and international buyers get the same clarity.",
+          "Starter $499 · Basic $999 · Growth $1,899 · Scale $2,799 in USD. Local buyers and international buyers get the same clarity.",
       },
       {
         title: "Practical Lahore QA talent path",
@@ -338,9 +338,9 @@ export const rankLandings: RankLanding[] = [
     navDescription: "Retainer vs full-time hire — when a remote QA team wins.",
     eyebrow: "Hire QA · Retainer alternative",
     h1: "Hire QA testers for SaaS — without a six-month recruiting cycle",
-    title: "Hire QA Testers for SaaS | Remote Retainers from $999 | TestSync Lab",
+    title: "Hire QA Testers for SaaS | Remote Retainers from $499 | TestSync Lab",
     description:
-      "Need to hire QA testers for a US or global SaaS team? Compare full-time hiring vs a remote QA retainer. TestSync Lab delivers ~40 QA hours/week from $999/mo — manual, API, Playwright. Free audit.",
+      "Need to hire QA testers for a US or global SaaS team? Compare full-time hiring vs a remote QA retainer. TestSync Lab delivers ~40 QA hours/week from $499/mo — manual, API, Playwright. Free audit.",
     keywords: [
       "hire QA testers",
       "hire QA testers USA",
@@ -446,7 +446,7 @@ export const rankLandings: RankLanding[] = [
       {
         title: "Honest cost framing",
         detail:
-          "US mid-level fully loaded often $90k–$130k+. Retainers start at $999/mo with published packages on /pricing — compare apples to apples.",
+          "US mid-level fully loaded often $90k–$130k+. Retainers start at $499/mo with published packages on /pricing — compare apples to apples.",
       },
     ],
     pains: [
@@ -498,9 +498,9 @@ export const rankLandings: RankLanding[] = [
     navDescription: "Follow-the-sun QA for US, UK, EU, CA, and AU teams.",
     eyebrow: "Remote QA",
     h1: "Remote QA services for SaaS teams that ship every week",
-    title: "Remote QA Services USA & Worldwide | Monthly Retainers from $999",
+    title: "Remote QA Services USA & Worldwide | Monthly Retainers from $499",
     description:
-      "Remote QA services for US, UK, Canadian, Australian, and European SaaS teams. Monthly retainers from $999 for manual testing, API checks, and Playwright automation — free audit in 24 hours.",
+      "Remote QA services for US, UK, Canadian, Australian, and European SaaS teams. Monthly retainers from $499 for manual testing, API checks, and Playwright automation — free audit in 24 hours.",
     keywords: [
       "remote QA services",
       "remote QA testing",
@@ -511,7 +511,7 @@ export const rankLandings: RankLanding[] = [
       "remote QA USA",
     ],
     intro:
-      "Remote QA works when a named pod sits in your Slack, tests revenue journeys, and returns engineer-ready bugs on a follow-the-sun cadence — not when a vendor hides behind a ticket portal. TestSync Lab sells remote QA retainers from $999/mo for SaaS teams in the USA first, plus UK, Canada, Australia, Europe, and worldwide.",
+      "Remote QA works when a named pod sits in your Slack, tests revenue journeys, and returns engineer-ready bugs on a follow-the-sun cadence — not when a vendor hides behind a ticket portal. TestSync Lab sells remote QA retainers from $499/mo for SaaS teams in the USA first, plus UK, Canada, Australia, Europe, and worldwide.",
     highlights: [
       {
         title: "Follow-the-sun verification",
@@ -581,9 +581,9 @@ export const rankLandings: RankLanding[] = [
     navDescription: "Outsource software QA without losing release visibility.",
     eyebrow: "QA outsourcing",
     h1: "QA outsourcing that keeps you in control of the release",
-    title: "QA Outsourcing for SaaS | Outsource Software Testing from $999/mo",
+    title: "QA Outsourcing for SaaS | Outsource Software Testing from $499/mo",
     description:
-      "QA outsourcing for US and global SaaS teams. Outsource software testing on a monthly retainer from $999 — manual, API, Playwright — with Slack/Jira visibility and a free audit.",
+      "QA outsourcing for US and global SaaS teams. Outsource software testing on a monthly retainer from $499 — manual, API, Playwright — with Slack/Jira visibility and a free audit.",
     keywords: [
       "QA outsourcing",
       "outsource software testing",
@@ -604,7 +604,7 @@ export const rankLandings: RankLanding[] = [
       {
         title: "Retainer beats hourly drift",
         detail:
-          "Busy release weeks should not punish you with surprise invoices. Capacity is reserved month to month from $999.",
+          "Busy release weeks should not punish you with surprise invoices. Capacity is reserved month to month from $499.",
       },
       {
         title: "USA-first, globally ready",
@@ -665,7 +665,7 @@ export const rankLandings: RankLanding[] = [
     h1: "Playwright testing company for SaaS release trains",
     title: "Playwright Testing Company | Automation for SaaS CI from TestSync Lab",
     description:
-      "Hire a Playwright testing company for SaaS CI. TestSync Lab builds stable Playwright suites on critical paths, wires them into CI, and pairs automation with senior manual QA — retainers from $999.",
+      "Hire a Playwright testing company for SaaS CI. TestSync Lab builds stable Playwright suites on critical paths, wires them into CI, and pairs automation with senior manual QA — retainers from $499.",
     keywords: [
       "Playwright testing company",
       "Playwright automation services",
@@ -738,9 +738,9 @@ export const rankLandings: RankLanding[] = [
     navDescription: "Manual, API, automation, and performance under one retainer.",
     eyebrow: "Software testing",
     h1: "Software testing services for SaaS product teams",
-    title: "Software Testing Services | Manual, API & Playwright from $999",
+    title: "Software Testing Services | Manual, API & Playwright from $499",
     description:
-      "Software testing services for US and global SaaS teams: manual QA, API testing, Playwright automation, and performance spot checks on monthly retainers from $999. Free QA audit.",
+      "Software testing services for US and global SaaS teams: manual QA, API testing, Playwright automation, and performance spot checks on monthly retainers from $499. Free QA audit.",
     keywords: [
       "software testing services",
       "software testing company",

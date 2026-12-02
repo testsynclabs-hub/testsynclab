@@ -12,7 +12,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "QA Testing Pricing | Monthly Plans from $499",
   description:
-    "QA testing pricing: Starter $499 (~20h/week), Basic $999, Growth $1,899, Scale $2,799 (~40h/week each). Risk-free first week, month-to-month. AI support & sales teams from $99/mo.",
+    "QA testing pricing: Starter $499 (~20h/week), Starter $499, Basic $999, Growth $1,899, Scale $2,799 (~40h/week each). Risk-free first week, month-to-month. AI support & sales teams from $99/mo.",
   keywords: [
     "QA testing pricing",
     "QA retainer pricing",
@@ -97,7 +97,7 @@ export default function PricingPage() {
       <section className="border-b border-line bg-gradient-to-br from-white via-sky-50 to-blue-100 py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight text-brand-deep sm:text-5xl">
-            Simple QA pricing — part-time from $499, full-time from $999
+            Simple QA pricing — part-time from $499, full-time from $499
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted">
             Starter gives you ~20 QA hours a week. Basic, Growth, and Scale

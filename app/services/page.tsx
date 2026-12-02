@@ -10,7 +10,7 @@ import { services } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Software Testing & QA Services | Manual, API, Playwright",
   description:
-    "Remote software testing services for SaaS: manual QA, API testing, Playwright automation, and performance checks. Monthly retainers from $999 — free QA audit.",
+    "Remote software testing services for SaaS: manual QA, API testing, Playwright automation, and performance checks. Monthly retainers from $499 — free QA audit.",
   keywords: [
     "software testing services",
     "QA services",

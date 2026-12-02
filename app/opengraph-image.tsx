@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const alt =
-  "TestSync Lab — Affordable monthly QA retainers from $999";
+  "TestSync Lab — QA testing, AI chatbots & development, support & sales teams";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -45,11 +45,11 @@ export default function OpenGraphImage() {
               maxWidth: 920,
             }}
           >
-            QA retainers that keep every release shippable
+            One remote team to test, build & grow your product
           </div>
           <div style={{ color: "#475569", fontSize: 28, maxWidth: 860 }}>
-            Manual, API, Playwright automation, and release gates — monthly
-            packages from $999 for US and Canadian product teams.
+            QA testing from $499/mo · AI chatbots & development · AI + human
+            support and sales teams. USA, UK, Europe, UAE & beyond.
           </div>
         </div>
         <div style={{ color: "#1e40af", fontSize: 22, fontWeight: 600 }}>
