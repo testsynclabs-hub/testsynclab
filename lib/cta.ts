@@ -1,3 +1,4 @@
+import { allRoles } from "@/lib/roles";
 export const FREE_QA_AUDIT_LABEL = "Free QA Audit" as const;
 export const FREE_CONSULT_LABEL = "Free Consultation" as const;
 
@@ -45,7 +46,12 @@ export const PLAN_LABELS: Record<string, string> = {
 };
 
 export function planDisplayName(plan: string) {
-  return PLAN_LABELS[plan] ?? plan.replace(/-/g, " ");
+  if (PLAN_LABELS[plan]) return PLAN_LABELS[plan];
+  if (plan.startsWith("role-")) {
+    const role = allRoles.find((item) => `role-${item.id}` === plan);
+    return role ? `${role.title} (part-time from $449, full-time ${role.fullTime}/mo)` : "Custom remote team";
+  }
+  return plan.replace(/-/g, " ");
 }
 
 export function auditHref(source?: string) {

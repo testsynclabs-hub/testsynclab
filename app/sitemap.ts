@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/ai-support-sales",
     "/ai-development",
     "/ai-chatbot-development",
+    "/hire-remote-agents",
     "/customer-support-outsourcing",
     "/shopify-customer-support-outsourcing",
     "/hire-ai-ml-engineers",

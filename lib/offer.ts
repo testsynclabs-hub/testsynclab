@@ -37,7 +37,7 @@ export const pillars = [
     fromPrice: "from $99/mo",
     href: "/ai-support-sales",
     cta: "See support & sales plans",
-    points: ["24/7 AI chat assistant", "Support desk agents", "Sales assistants & lead gen"],
+    points: ["24/7 AI chat assistant", "Agents by role: support, CSM, collections", "SDRs, lead gen, MIS & back office"],
   },
 ] as const;
 
