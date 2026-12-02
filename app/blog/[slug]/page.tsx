@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { BlogCoverImage } from "@/components/blog-cover-image";
 import { FreeQaAuditCta } from "@/components/free-qa-audit-cta";
 import { getBlogCover } from "@/lib/blog-covers";
-import { auditHref } from "@/lib/cta";
+import { auditHref, consultHref } from "@/lib/cta";
 import {
   blogPostingJsonLd,
   blogPosts,
@@ -63,6 +63,8 @@ export default async function BlogPostPage({ params }: Props) {
 
   const related = getRelatedPosts(post.slug);
   const source = `blog:${post.slug}`;
+  const nonQaTags = ["AI Chatbots", "Customer Support", "Sales", "Lead Generation", "AI Development", "Outsourcing"];
+  const isServicesPost = post.tags.some((tag) => nonQaTags.includes(tag));
   const canonical = `${SITE_URL}/blog/${post.slug}`;
 
   return (
@@ -114,10 +116,10 @@ export default async function BlogPostPage({ params }: Props) {
           <p className="text-lg leading-relaxed text-slate-700">
             {post.description}{" "}
             <Link
-              href={auditHref(source)}
+              href={isServicesPost ? consultHref(source) : auditHref(source)}
               className="font-bold text-brand hover:text-brand-deep"
             >
-              Start a free QA audit
+              {isServicesPost ? "Get a free consultation" : "Start a free QA audit"}
             </Link>{" "}
             or{" "}
             <Link
