@@ -10,9 +10,9 @@ import { packageNeedMap } from "@/lib/client-guide";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "QA Testing Pricing | Monthly Retainers from $999",
+  title: "QA Testing Pricing | Monthly Plans from $499",
   description:
-    "QA testing pricing for SaaS teams: Basic $999, Growth $1,899, Scale $2,799 — each with ~40 QA hours/week on your region's calendar. Price buys depth, not fewer hours. AI testing scoped separately.",
+    "QA testing pricing: Starter $499 (~20h/week), Basic $999, Growth $1,899, Scale $2,799 (~40h/week each). Risk-free first week, month-to-month. AI support & sales teams from $99/mo.",
   keywords: [
     "QA testing pricing",
     "QA retainer pricing",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: `QA Testing Pricing | ${SITE_NAME}`,
     description:
-      "Basic, Growth, and Scale each include ~40 QA hours/week. Price buys depth — not fewer hours. AI testing scoped separately.",
+      "Starter from $499/mo. Basic, Growth, and Scale each include ~40 QA hours/week. Risk-free first week, month-to-month.",
     url: `${SITE_URL}/pricing`,
   },
 };
@@ -36,6 +36,15 @@ const pricingOfferJsonLd = {
   name: `${SITE_NAME} QA and AI testing packages`,
   url: `${SITE_URL}/pricing`,
   itemListElement: [
+    {
+      "@type": "Offer",
+      name: "Starter QA plan",
+      price: "499",
+      priceCurrency: "USD",
+      description:
+        "Part-time manual QA with ~20 hours per week on your region's calendar.",
+      url: `${SITE_URL}/pricing`,
+    },
     {
       "@type": "Offer",
       name: "Basic QA retainer",
@@ -88,13 +97,19 @@ export default function PricingPage() {
       <section className="border-b border-line bg-gradient-to-br from-white via-sky-50 to-blue-100 py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight text-brand-deep sm:text-5xl">
-            QA testing pricing — ~40 hours a week on every package
+            Simple QA pricing — part-time from $499, full-time from $999
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted">
-            Basic, Growth, and Scale each include about 40 QA hours every week.
-            Package price is not linked to hour caps — you pay for depth of
-            work, not a thinner clock. Weekends and holidays follow your
-            region's calendar.
+            Starter gives you ~20 QA hours a week. Basic, Growth, and Scale
+            each include about 40 hours a week — the price buys depth of work,
+            not more hours. Your first week is risk-free, and every plan is
+            month-to-month.
+          </p>
+          <p className="mt-3 max-w-2xl text-base font-semibold text-brand-deep">
+            Need customer support or sales help too?{" "}
+            <Link href="/ai-support-sales" className="underline hover:text-brand">
+              AI support & sales teams from $99/mo →
+            </Link>
           </p>
           <Link
             href={auditHref("pricing-hero")}

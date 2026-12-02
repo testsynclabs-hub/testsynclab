@@ -5,14 +5,14 @@ export const coverageStats = [
     detail: "Practical risk map on business days — not a sales deck.",
   },
   {
-    value: "4",
-    label: "Core QA lanes",
-    detail: "Manual, API, automation, and performance under one retainer.",
+    value: "6+ yrs",
+    label: "Senior SQA leads",
+    detail: "Each founding QA lead has 6+ years of hands-on testing across web, mobile, ecommerce, and APIs.",
   },
   {
-    value: "~40h",
-    label: "Every week",
-    detail: "Same weekly capacity on Basic, Growth, and Scale — price buys depth.",
+    value: "$499",
+    label: "Part-time start",
+    detail: "~20 QA hours a week on Starter, ~40 on Basic, Growth, and Scale. Risk-free first week.",
   },
   {
     value: "Global",

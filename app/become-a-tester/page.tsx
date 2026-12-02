@@ -7,9 +7,9 @@ import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
 export const maxDuration = 30;
 
 export const metadata: Metadata = {
-  title: "Become a Tester | Apply to TestSync Lab",
+  title: "Careers | QA Testers, Support Agents & Sales Assistants",
   description:
-    `Apply to join ${SITE_NAME} as a QA tester. Short form + CV. Process: Apply → Initial call → Final interview → Selected or rejected.`,
+    `Apply to join ${SITE_NAME} as a QA tester, customer support agent, or sales assistant. Short form + CV. Process: Apply → Initial call → Final interview → Selected or rejected.`,
   alternates: { canonical: CAREERS_PATH },
   openGraph: {
     title: `Become a Tester | ${SITE_NAME}`,
@@ -28,12 +28,18 @@ export default function BecomeATesterPage() {
             Careers
           </p>
           <h1 className="mt-3 max-w-3xl font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight text-brand-deep sm:text-5xl">
-            Become a tester with {SITE_NAME}
+            Join {SITE_NAME} — testers, support agents & sales assistants
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-slate-600">
-            Short application. Clear process. We hire QA talent for client
-            retainers when capacity opens — and we tell you yes or no.
+            Short application. Clear process. We hire QA testers, customer
+            support / chat agents, and sales assistants (SDRs) for international
+            clients when capacity opens — and we tell you yes or no.
           </p>
+          <ul className="mt-5 flex flex-wrap gap-2 text-sm font-semibold text-brand-deep">
+            <li className="rounded-full bg-white/70 px-3 py-1">QA tester</li>
+            <li className="rounded-full bg-white/70 px-3 py-1">Customer support / chat agent</li>
+            <li className="rounded-full bg-white/70 px-3 py-1">Sales assistant / SDR</li>
+          </ul>
           <p className="mt-4 text-sm text-slate-500">
             Looking for QA for your product?{" "}
             <Link href="/contact" className="font-semibold text-brand hover:text-brand-deep">
@@ -73,7 +79,8 @@ export default function BecomeATesterPage() {
             </h2>
             <ul className="mt-6 space-y-3 text-sm leading-relaxed text-slate-600">
               <li>• Real CV (PDF or Word)</li>
-              <li>• Honest years of QA experience</li>
+              <li>• Honest years of experience (QA, support, or sales)</li>
+              <li>• Strong written English for international clients</li>
               <li>• City / timezone for overlap</li>
               <li>• Phone or WhatsApp for the initial call</li>
             </ul>

@@ -31,6 +31,8 @@ export const careerSkillOptions = [
   "Playwright / automation",
   "Mobile QA",
   "AI / chatbot QA",
+  "Customer support / chat agent",
+  "Sales / lead generation (SDR)",
 ] as const;
 
 export const hiringProcessSteps = [

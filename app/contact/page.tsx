@@ -9,6 +9,7 @@ import {
 } from "@/lib/cta";
 import { SITE_EMAIL, SITE_LINKEDIN } from "@/lib/site";
 import { sanitizeNeed, sanitizeTool } from "@/lib/client-guide";
+import { isSupportSalesInquiry } from "@/lib/support-sales";
 
 export const maxDuration = 30;
 
@@ -55,6 +56,7 @@ export default async function ContactPage({
   const need = sanitizeNeed(params.need || "not-sure");
   const tool = sanitizeTool(params.tool || "not-sure");
   const aiMode = isAiInquiry(plan);
+  const supportSalesMode = isSupportSalesInquiry(plan);
 
   return (
     <main className="flex-1">
@@ -66,10 +68,14 @@ export default async function ContactPage({
           <h1 className="mt-3 font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight text-brand-deep sm:text-5xl">
             {aiMode
               ? "Talk about AI testing"
-              : "Talk to an expert — free QA audit"}
+              : supportSalesMode
+                ? "Talk about AI support & sales"
+                : "Talk to an expert — free QA audit"}
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted">
-            {aiMode
+            {supportSalesMode
+              ? "Tell us what your support inbox or sales pipeline looks like today — channels, volume, and tools. We reply within 24 hours with what to automate, what needs a person, and the right plan."
+              : aiMode
               ? "Share the AI surface (chatbot, RAG, agent), the stack, and the next release date. We will recommend an AI testing sprint or an AI add-on to your QA retainer — or tell you it is not a fit yet."
               : "Shopify store, game, desktop app, Cypress, Playwright — say it in your own words. We map the need to a package and reply within 24 hours."}
           </p>
@@ -127,7 +133,8 @@ export default async function ContactPage({
                   <li>
                     • Free audit — no retainer required to start the conversation
                   </li>
-                  <li>• Packages from $999 / $1,899 / $2,799 per month</li>
+                  <li>• QA plans from $499 / $999 / $1,899 / $2,799 per month</li>
+                  <li>• AI support & sales teams from $99 per month</li>
                   <li>• Serving startups and product teams worldwide</li>
                 </>
               )}

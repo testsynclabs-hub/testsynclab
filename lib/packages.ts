@@ -1,4 +1,4 @@
-export type PackageId = "basic" | "growth" | "scale" | "enterprise";
+export type PackageId = "starter" | "basic" | "growth" | "scale" | "enterprise";
 
 export type PackagePlan = {
   id: PackageId;
@@ -21,6 +21,29 @@ export const WEEKLY_QA_CAPACITY =
   "~40 QA hours / week · your region's calendar" as const;
 
 export const packages: PackagePlan[] = [
+  {
+    id: "starter",
+    name: "Starter",
+    priceLabel: "$499",
+    priceNote: "per month",
+    description:
+      "Part-time manual QA for small stores, MVPs, and early SaaS — the key journeys checked before every release.",
+    youWant:
+      "A real tester on your checkout, sign-up, and core flows — without a full-time budget.",
+    youGet: "Manual tests + clear bugs. ~20h/week. $499/mo.",
+    capacity: "~20 QA hours / week · your region's calendar",
+    notIncluded: "Automation, API suites, or performance testing",
+    ctaLabel: "Start with Starter",
+    ctaHref: "/contact?plan=starter&source=pricing-card",
+    features: [
+      "~20 QA hours every week",
+      "Manual testing of your key journeys",
+      "Shopify / web / mobile (positive + negative)",
+      "Clear bug reports with steps and screenshots",
+      "Weekly status summary",
+      "Upgrade to Basic any month",
+    ],
+  },
   {
     id: "basic",
     name: "Basic",
@@ -120,9 +143,9 @@ export const packages: PackagePlan[] = [
 
 export const pricingComparePoints = [
   {
-    title: "Same ~40 hours every week",
+    title: "Part-time or full-time",
     detail:
-      "Package price is not linked to hour caps. You choose depth of service; weekly capacity stays ~40 hours across Basic, Growth, and Scale.",
+      "Starter is ~20 hours a week for smaller products. Basic, Growth, and Scale all include ~40 hours a week — the price buys depth (API, automation, release gates), not more hours.",
   },
   {
     title: "Your region's calendar",

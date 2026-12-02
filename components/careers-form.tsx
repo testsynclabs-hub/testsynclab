@@ -364,7 +364,7 @@ export function CareersForm({ source = "become-a-tester" }: CareersFormProps) {
         <div className="grid gap-5 sm:grid-cols-2">
           <div>
             <label htmlFor="experience" className="mb-1.5 block text-sm font-semibold text-slate-700">
-              QA experience *
+              Relevant experience *
             </label>
             <select
               id="experience"
