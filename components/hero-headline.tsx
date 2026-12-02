@@ -3,10 +3,10 @@
 import { useEffect, useState } from "react";
 
 const rotatingWords = [
-  "shippable",
-  "stable",
-  "confident",
-  "release-ready",
+  "test",
+  "build",
+  "support",
+  "grow",
 ] as const;
 
 export function HeroHeadline() {
@@ -35,7 +35,7 @@ export function HeroHeadline() {
       id="hero-heading"
       className="animate-fade-up delay-100 mt-3 max-w-xl font-[family-name:var(--font-display)] text-[1.7rem] font-extrabold leading-[1.1] tracking-tight text-white sm:mt-4 sm:text-4xl lg:text-[2.75rem] xl:text-[3.15rem]"
     >
-      A remote QA team that keeps every release{" "}
+      One senior remote team to{" "}
       <span className="relative inline-grid align-baseline">
         {rotatingWords.map((word, wordIndex) => (
           <span
@@ -51,9 +51,10 @@ export function HeroHeadline() {
           </span>
         ))}
         <span className="invisible col-start-1 row-start-1 whitespace-nowrap">
-          release-ready
+          support
         </span>
-      </span>
+      </span>{" "}
+      your product
     </h1>
   );
 }

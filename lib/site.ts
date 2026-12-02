@@ -6,13 +6,13 @@ export const SITE_LINKEDIN =
   "https://www.linkedin.com/company/testsync-lab/" as const;
 
 export const SITE_TITLE =
-  "TestSync Lab | Remote QA Agency USA, UK, Europe & Worldwide from $999" as const;
+  "TestSync Lab | QA Testing, AI Chatbots & Development — USA, UK, Europe, UAE" as const;
 
 export const SITE_DESCRIPTION =
-  "Remote QA agency for SaaS teams in the USA, UK, Canada, Australia, and Europe. Monthly retainers from $999 for manual testing, API testing, Playwright automation, and AI QA — free audit, senior coverage without a full-time hire." as const;
+  "TestSync Lab tests, builds, and runs software for teams in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia: QA testing from $499/mo, AI chatbots and agents, websites and apps, and AI + human support and sales teams. Senior QA engineers, fixed prices, risk-free first week." as const;
 
 export const SITE_TAGLINE =
-  "Remote QA for US, UK, EU & global SaaS teams that ship every week." as const;
+  "One senior remote team to test, build, and run your product — with AI." as const;
 
 export const SITE_ALTERNATE_NAMES = [
   "TestSync Lab QA",
@@ -189,13 +189,18 @@ export const primaryNav: PrimaryNavItem[] = [
     children: [
       {
         href: "/services",
-        label: "All services",
-        description: "Manual, API, automation, and performance under one retainer.",
+        label: "Test — QA & testing",
+        description: "Manual, API, automation, and AI testing from $499/mo.",
+      },
+      {
+        href: "/ai-development",
+        label: "Build — AI chatbots & development",
+        description: "AI chatbots, agents, websites, and apps at fixed prices.",
       },
       {
         href: "/ai-support-sales",
-        label: "AI support & sales teams",
-        description: "AI chatbot + human agents for support and sales.",
+        label: "Run — AI support & sales teams",
+        description: "AI chat assistant plus human support and sales agents.",
       },
       {
         href: "/services/manual-testing",

@@ -15,6 +15,7 @@ import { ReviewsCarousel } from "@/components/reviews-carousel";
 import { StickyCta } from "@/components/sticky-cta";
 import { AiServiceBanner } from "@/components/ai-service-banner";
 import { SupportSalesBanner } from "@/components/support-sales-banner";
+import { Pillars } from "@/components/pillars";
 import { NeedChooser, QaPlainSpeak } from "@/components/client-guide";
 import { ExpertiseSwitcher } from "@/components/expertise-switcher";
 import { ServiceTiles } from "@/components/service-tiles";
@@ -103,29 +104,30 @@ export default function HomePage() {
             </p>
             <HeroHeadline />
             <p className="animate-fade-up delay-200 mt-3 max-w-xl text-base leading-relaxed text-slate-300 sm:mt-4 sm:text-lg lg:text-xl">
-              Senior testers (6+ years each) check your web, mobile,
-              ecommerce, and API releases before customers find the bugs. Plus
-              AI + human teams for customer support and sales. QA from
-              $499/mo, risk-free first week.
+              We <strong className="text-white">test</strong> software,{" "}
+              <strong className="text-white">build</strong> AI chatbots, agents,
+              websites and apps, and <strong className="text-white">run</strong>{" "}
+              AI + human support and sales teams. Senior QA engineers (6+ years
+              each) behind everything. Simple plans, fixed prices.
             </p>
             <div className="animate-fade-up delay-300 mt-6 flex w-full max-w-md flex-col gap-3 sm:mt-8 sm:max-w-none sm:flex-row sm:flex-wrap">
               <Link
-                href={auditHref("home-hero")}
+                href="/contact?plan=general&source=home-hero"
                 className="animate-cta-pulse inline-flex w-full items-center justify-center rounded-full bg-brand px-5 py-3.5 text-sm font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-brand-bright sm:w-auto sm:px-7 sm:py-3.5 sm:text-base"
               >
-                {FREE_QA_AUDIT_LABEL}
+                Free consultation
               </Link>
               <Link
-                href="/pricing"
+                href="#what-we-do"
                 className="inline-flex w-full items-center justify-center rounded-full border border-white/25 bg-white/5 px-5 py-3.5 text-sm font-bold text-white backdrop-blur transition-all duration-300 hover:-translate-y-1 hover:border-white/40 hover:bg-white/10 sm:w-auto sm:px-7 sm:py-3.5 sm:text-base"
               >
-                See Packages
+                See all services
               </Link>
             </div>
 
             <div className="animate-fade-up delay-300 mt-5 flex flex-wrap items-center gap-x-3 gap-y-2 sm:mt-6">
               <span className="text-xs font-semibold text-slate-200 sm:text-sm">
-                24h audit reply · Month-to-month · NDA-ready
+                QA from $499/mo · Chatbots from $99/mo · Risk-free first week
               </span>
               <span className="hidden h-4 w-px bg-white/20 sm:block" aria-hidden />
               <Link
@@ -158,6 +160,32 @@ export default function HomePage() {
 
         <div className="relative mx-auto mt-auto w-full max-w-6xl px-5 pb-10 pt-10 sm:px-8 sm:pb-14 sm:pt-14">
           <TrustSignals />
+        </div>
+      </section>
+
+      <section
+        id="what-we-do"
+        className="border-t border-line bg-white py-14 sm:py-20"
+        aria-labelledby="what-we-do-heading"
+      >
+        <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
+          <Reveal>
+            <div className="mx-auto max-w-2xl text-center">
+              <h2
+                id="what-we-do-heading"
+                className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
+              >
+                Test. Build. Run.
+              </h2>
+              <p className="mt-4 text-lg leading-relaxed text-muted">
+                One remote team for whatever your product needs — pick one, or
+                combine them and save 10%.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal className="mt-12">
+            <Pillars />
+          </Reveal>
         </div>
       </section>
 

@@ -38,6 +38,7 @@ export const productNeedOptions = [
   { id: "ai", label: "AI chatbot / LLM feature" },
   { id: "support", label: "Customer support (AI chatbot + human agent)" },
   { id: "sales", label: "Sales & lead generation" },
+  { id: "build", label: "Build: AI chatbot, AI agent, website, or app" },
 ] as const;
 
 export const toolOptions = [
@@ -146,6 +147,15 @@ export const clientNeeds: ClientNeed[] = [
     cta: "Talk to us",
   },
   {
+    id: "build",
+    title: "Build something (AI or software)",
+    plain:
+      "An AI chatbot, an AI agent that saves your team time, a website, or a web/mobile app — built and tested.",
+    fit: "Fixed price after a short call. Chatbots from $499, websites from $799, apps from $2,999.",
+    plan: "build",
+    cta: "Talk to us",
+  },
+  {
     id: "not-sure",
     title: "Not sure — I will describe it",
     plain: "You tell us the product in your words. No QA vocabulary required.",
@@ -164,6 +174,7 @@ const PLAN_PICK: Record<string, string> = {
   ai: "Talk about AI testing",
   "support-desk": "Support Desk — $899/mo",
   "sales-team": "Sales Assistant — $999/mo",
+  build: "Fixed-price build",
 };
 
 export function explainNeed(id: string): ClientNeed {
