@@ -36,6 +36,8 @@ export const productNeedOptions = [
   { id: "api", label: "API / backend" },
   { id: "automation", label: "Automation (Cypress, Playwright, Selenium)" },
   { id: "ai", label: "AI chatbot / LLM feature" },
+  { id: "support", label: "Customer support (AI chatbot + human agent)" },
+  { id: "sales", label: "Sales & lead generation" },
 ] as const;
 
 export const toolOptions = [
@@ -126,6 +128,24 @@ export const clientNeeds: ClientNeed[] = [
     cta: "Talk to an expert",
   },
   {
+    id: "support",
+    title: "Customer support (AI + human)",
+    plain:
+      "Customers get fast, correct answers 24/7 — and a real person for refunds, complaints, and tricky cases.",
+    fit: "AI Chat Assistant from $99/mo, or a dedicated Support Desk agent at $899/mo.",
+    plan: "support-desk",
+    cta: "Talk to us",
+  },
+  {
+    id: "sales",
+    title: "Sales & lead generation",
+    plain:
+      "The right leads get personal outreach and follow-ups, and booked calls land on your calendar.",
+    fit: "Sales Assistant at $999/mo — research, outreach, follow-ups, and booked meetings.",
+    plan: "sales-team",
+    cta: "Talk to us",
+  },
+  {
     id: "not-sure",
     title: "Not sure — I will describe it",
     plain: "You tell us the product in your words. No QA vocabulary required.",
@@ -142,6 +162,8 @@ const PLAN_PICK: Record<string, string> = {
   audit: "Talk to an expert",
   enterprise: "Talk to an expert",
   ai: "Talk about AI testing",
+  "support-desk": "Support Desk — $899/mo",
+  "sales-team": "Sales Assistant — $999/mo",
 };
 
 export function explainNeed(id: string): ClientNeed {

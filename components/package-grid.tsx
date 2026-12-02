@@ -6,11 +6,13 @@ export function PackageGrid({
 }: {
   showEnterprise?: boolean;
 }) {
-  const plans = showEnterprise
-    ? packages
-    : packages.filter((plan) => plan.id !== "enterprise");
+  const plans = packages.filter((plan) => plan.id !== "enterprise");
+  const enterprise = showEnterprise
+    ? packages.find((plan) => plan.id === "enterprise")
+    : undefined;
 
   return (
+    <div>
     <ul className="grid gap-5 lg:grid-cols-2 xl:grid-cols-4">
       {plans.map((plan) => (
         <li key={plan.id} className="h-full">
@@ -82,5 +84,27 @@ export function PackageGrid({
         </li>
       ))}
     </ul>
+    {enterprise ? (
+      <aside className="mt-5 flex flex-col items-start justify-between gap-5 rounded-2xl border border-line bg-white p-6 shadow-sm sm:flex-row sm:items-center sm:p-7">
+        <div>
+          <p className="text-xs font-bold uppercase tracking-[0.16em] text-brand">
+            {enterprise.name} · {enterprise.priceLabel}
+          </p>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted">
+            {enterprise.description}
+          </p>
+        </div>
+        <Link
+          href={enterprise.ctaHref}
+          className="inline-flex shrink-0 items-center justify-center rounded-xl border border-brand/30 bg-brand-soft/50 px-5 py-3 text-sm font-bold text-brand-deep transition hover:bg-brand-soft"
+        >
+          {enterprise.ctaLabel}
+        </Link>
+      </aside>
+    ) : null}
+    <p className="mt-5 text-center text-sm font-semibold text-brand-deep">
+      Risk-free first week on every plan — if it is not useful, you do not pay for it. Month-to-month after that.
+    </p>
+    </div>
   );
 }

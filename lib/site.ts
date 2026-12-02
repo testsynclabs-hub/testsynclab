@@ -193,6 +193,11 @@ export const primaryNav: PrimaryNavItem[] = [
         description: "Manual, API, automation, and performance under one retainer.",
       },
       {
+        href: "/ai-support-sales",
+        label: "AI support & sales teams",
+        description: "AI chatbot + human agents for support and sales.",
+      },
+      {
         href: "/services/manual-testing",
         label: "Manual testing",
         description: "Exploratory and regression coverage before every release.",

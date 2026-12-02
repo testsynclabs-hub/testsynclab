@@ -6,6 +6,7 @@ import { SITE_EMAIL, SITE_LINKEDIN, SITE_NAME } from "@/lib/site";
 /** Top 10 shown first; remainder behind “Show more”. */
 const serviceLinks = [
   { href: "/services", label: "All services" },
+  { href: "/ai-support-sales", label: "AI support & sales teams" },
   { href: "/saas-testing-services", label: "SaaS testing" },
   { href: "/manual-testing-services", label: "Manual testing services" },
   { href: "/automation-testing-services", label: "Automation testing" },

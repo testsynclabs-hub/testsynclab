@@ -14,6 +14,7 @@ import { Reveal } from "@/components/reveal";
 import { ReviewsCarousel } from "@/components/reviews-carousel";
 import { StickyCta } from "@/components/sticky-cta";
 import { AiServiceBanner } from "@/components/ai-service-banner";
+import { SupportSalesBanner } from "@/components/support-sales-banner";
 import { NeedChooser, QaPlainSpeak } from "@/components/client-guide";
 import { ExpertiseSwitcher } from "@/components/expertise-switcher";
 import { ServiceTiles } from "@/components/service-tiles";
@@ -45,6 +46,8 @@ export const metadata: Metadata = {
     "QA services Toronto",
     "Playwright testing company",
     "software testing services",
+    "AI customer support outsourcing",
+    "QA services UAE",
   ],
   alternates: {
     canonical: "/",
@@ -100,9 +103,10 @@ export default function HomePage() {
             </p>
             <HeroHeadline />
             <p className="animate-fade-up delay-200 mt-3 max-w-xl text-base leading-relaxed text-slate-300 sm:mt-4 sm:text-lg lg:text-xl">
-              {SITE_NAME} is a remote QA lab — we test ecommerce, web, mobile,
-              desktop, games, APIs, and automation (Cypress, Playwright,
-              Selenium). Monthly from $999. You do not need to know QA words.
+              Senior testers (6+ years each) check your web, mobile,
+              ecommerce, and API releases before customers find the bugs. Plus
+              AI + human teams for customer support and sales. QA from
+              $499/mo, risk-free first week.
             </p>
             <div className="animate-fade-up delay-300 mt-6 flex w-full max-w-md flex-col gap-3 sm:mt-8 sm:max-w-none sm:flex-row sm:flex-wrap">
               <Link
@@ -136,6 +140,13 @@ export default function HomePage() {
                 className="text-xs font-medium text-sky-300 transition hover:text-sky-200 sm:text-sm"
               >
                 View all services →
+              </Link>
+              <span className="hidden h-4 w-px bg-white/20 sm:block" aria-hidden />
+              <Link
+                href="/ai-support-sales"
+                className="text-xs font-bold text-sky-200 transition hover:text-white sm:text-sm"
+              >
+                New: AI support & sales teams →
               </Link>
             </div>
           </div>
@@ -228,11 +239,11 @@ export default function HomePage() {
                 id="need-heading"
                 className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
               >
-                What do you need tested?
+                What do you need help with?
               </h2>
               <p className="mt-4 text-lg text-muted">
-                Shopify store, game, desktop app, Cypress suite — pick the
-                closest match. Each card says what you want done and what you
+                Shopify store, SaaS app, Cypress suite, support inbox, or sales
+                pipeline — pick the closest match. Each card says what you want done and what you
                 get. We reply in 24 hours.
               </p>
             </div>
@@ -460,6 +471,9 @@ export default function HomePage() {
           <Reveal className="mt-12">
             <AiServiceBanner source="home-services" />
           </Reveal>
+          <Reveal className="mt-6">
+            <SupportSalesBanner source="home-services" />
+          </Reveal>
         </div>
       </section>
 
@@ -511,8 +525,8 @@ export default function HomePage() {
                 Monthly Packages
               </h2>
               <p className="mt-4 text-lg leading-relaxed text-muted">
-                $999 · $1,899 · $2,799 — ~40 QA hours every week on each plan.
-                Price buys depth, not a thinner clock.
+                Part-time from $499, full-time from $999. Risk-free first
+                week, month-to-month — no long contracts.
               </p>
             </div>
           </Reveal>

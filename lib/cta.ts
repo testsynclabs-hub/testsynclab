@@ -5,6 +5,7 @@ export const AI_CONSULT_PLAN = "ai" as const;
 
 export const PLAN_LABELS: Record<string, string> = {
   audit: "Free QA Audit",
+  starter: "Starter",
   basic: "Basic",
   growth: "Growth",
   scale: "Scale",
@@ -14,6 +15,10 @@ export const PLAN_LABELS: Record<string, string> = {
   "ai-qa-retainer": "AI + QA retainer add-on",
   "ai-sprint": "AI Feature Sprint (build + test)",
   "ai-pod": "AI + QA pod",
+  "support-bot": "AI Chat Assistant",
+  "support-desk": "Support Desk (AI + human agent)",
+  "sales-team": "Sales Assistant (AI + human)",
+  "support-sales-custom": "AI support & sales team",
 };
 
 export function planDisplayName(plan: string) {
