@@ -52,7 +52,9 @@ export function leadAlertText(fields: {
     "🔔 New TestSync Lab lead",
     `Plan: ${fields.plan}`,
     fields.need ? `Need: ${fields.need}` : "",
-    fields.company ? `Company: ${fields.company}` : "",
+    fields.company
+      ? `Company: ${fields.company.replace(/https?:\/\/\S+|www\.\S+/gi, "[link]").replace(/[\r\n]+/g, " ").slice(0, 80)}`
+      : "",
     fields.source ? `Source: ${fields.source}` : "",
     "Full details in Gmail — reply fast!",
   ];

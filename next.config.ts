@@ -21,6 +21,13 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   compress: true,
   reactStrictMode: true,
+  experimental: {
+    serverActions: {
+      // CVs (max 3.5 MB) are uploaded through a server action and inspected there.
+      // Vercel functions accept ~4.5 MB bodies; 4 MB leaves room for multipart overhead.
+      bodySizeLimit: "4mb",
+    },
+  },
   images: {
     formats: ["image/avif", "image/webp"],
   },

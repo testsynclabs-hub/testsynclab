@@ -6,6 +6,8 @@ import type { ContactState } from "@/lib/contact-state";
 import {
   clampText,
   clientKey,
+  safeFirstName,
+  singleLine,
   escapeHtml,
   isValidEmail,
   rateLimit,
@@ -224,7 +226,7 @@ async function sendViaBrevo(options: {
 
 /** Short, plan-aware "we got it" email to the person who filled the form. Best-effort; OFF unless LEAD_AUTO_REPLY=true (personal replies preferred). */
 function confirmationCopy(fields: LeadFields) {
-  const first = fields.name.split(/\s+/)[0] || "there";
+  const first = safeFirstName(fields.name);
   const plan = fields.plan;
   let next =
     "A TestSync Lab specialist will reply within 24 hours on business days with a short plan, the right package, and a price.";
@@ -301,8 +303,9 @@ export async function submitContact(
   formData: FormData,
 ): Promise<ContactState> {
   if (!(await assertTrustedOrigin())) {
+    // Not "delivery": the browser must not retry through another channel.
     return {
-      status: "delivery",
+      status: "rate_limited",
       message: "This form can only be submitted from testsynclab.com.",
     };
   }
@@ -320,12 +323,12 @@ export async function submitContact(
     };
   }
 
-  const name = clampText(asString(formData.get("name")), 120);
+  const name = singleLine(asString(formData.get("name")), 120);
   const email = clampText(asString(formData.get("email")), 254);
-  const company = clampText(asString(formData.get("company")), 160);
-  const website = clampText(asString(formData.get("website")), 300);
-  const role = clampText(asString(formData.get("role")), 120);
-  const releaseDate = clampText(asString(formData.get("releaseDate")), 80);
+  const company = singleLine(asString(formData.get("company")), 160);
+  const website = singleLine(asString(formData.get("website")), 300);
+  const role = singleLine(asString(formData.get("role")), 120);
+  const releaseDate = singleLine(asString(formData.get("releaseDate")), 80);
   const message = clampText(asString(formData.get("message")), 5000);
   const plan = sanitizePlan(asString(formData.get("plan")) || "audit");
   const source = sanitizeSource(asString(formData.get("source")));

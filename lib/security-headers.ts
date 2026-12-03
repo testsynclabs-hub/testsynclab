@@ -27,12 +27,13 @@ export const securityHeaders = [
       "img-src 'self' data: blob: https:",
       "font-src 'self' data:",
       "style-src 'self' 'unsafe-inline'",
-      // Next.js + GA/Ads need inline; unsafe-eval kept for GTM bootstrap on this marketing site.
-      "script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net",
+      // Next.js + GA/Ads need inline scripts. No 'unsafe-eval': gtag.js does not use eval.
+      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.googleadservices.com https://googleads.g.doubleclick.net",
       "connect-src 'self' https://formsubmit.co https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.google.com https://www.googleadservices.com https://googleads.g.doubleclick.net",
       "frame-src 'self' https://www.googletagmanager.com",
       "worker-src 'self' blob:",
       "manifest-src 'self'",
+      "media-src 'self'",
       "upgrade-insecure-requests",
     ].join("; "),
   },

@@ -11,6 +11,8 @@ import {
 import {
   clampText,
   clientKey,
+  cvContentType,
+  singleLine,
   escapeHtml,
   isValidEmail,
   looksLikeAllowedCv,
@@ -270,8 +272,9 @@ export async function submitCareer(
   formData: FormData,
 ): Promise<CareerState> {
   if (!(await assertTrustedOrigin())) {
+    // Not "delivery": the browser must not retry through another channel.
     return {
-      status: "delivery",
+      status: "validation",
       message: "This form can only be submitted from testsynclab.com.",
     };
   }
@@ -282,19 +285,19 @@ export async function submitCareer(
   const limited = rateLimit(await clientKey("career"), 6, 60 * 60 * 1000);
   if (!limited.ok) {
     return {
-      status: "delivery",
+      status: "validation",
       message: "Too many submissions from this network. Please try again later.",
     };
   }
 
-  const name = clampText(asString(formData.get("name")), 120);
+  const name = singleLine(asString(formData.get("name")), 120);
   const email = clampText(asString(formData.get("email")), 254);
-  const phone = clampText(asString(formData.get("phone")), 40);
-  const location = clampText(asString(formData.get("location")), 160);
-  const experience = clampText(asString(formData.get("experience")), 160);
+  const phone = singleLine(asString(formData.get("phone")), 40);
+  const location = singleLine(asString(formData.get("location")), 160);
+  const experience = singleLine(asString(formData.get("experience")), 160);
   const skills = clampText(asString(formData.get("skills")), 500);
-  const linkedin = clampText(asString(formData.get("linkedin")), 300);
-  const interest = clampText(
+  const linkedin = singleLine(asString(formData.get("linkedin")), 300);
+  const interest = singleLine(
     asString(formData.get("interest")) || "join-team",
     40,
   );
@@ -320,7 +323,7 @@ export async function submitCareer(
   if (!isAllowedCv(cv)) {
     return {
       status: "validation",
-      message: "CV must be PDF or Word (.doc/.docx) and under 10 MB.",
+      message: "CV must be PDF or Word (.doc/.docx) and under 3.5 MB.",
     };
   }
 
@@ -328,18 +331,22 @@ export async function submitCareer(
     | { filename: string; content: Buffer; contentType: string }
     | undefined;
 
+  // Always inspect the bytes (also for large files that are sent by the browser
+  // fallback): wrong file type, PDF scripts/launch actions, or Word macros are rejected.
+  const buffer = Buffer.from(await cv.arrayBuffer());
+  if (!looksLikeAllowedCv(buffer, cv.name)) {
+    return {
+      status: "validation",
+      message:
+        "This CV could not be accepted. Please upload a plain PDF or Word file without macros, scripts or embedded files.",
+    };
+  }
+
   if (cv.size <= CV_SERVER_SAFE_BYTES) {
-    const buffer = Buffer.from(await cv.arrayBuffer());
-    if (!looksLikeAllowedCv(buffer, cv.name)) {
-      return {
-        status: "validation",
-        message: "CV file content does not look like a PDF or Word document.",
-      };
-    }
     attachment = {
       filename: cv.name.replace(/[^\w.\- ()[\]]+/g, "_").slice(0, 120),
       content: buffer,
-      contentType: cv.type || "application/octet-stream",
+      contentType: cvContentType(cv.name),
     };
   }
 
