@@ -1,16 +1,28 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { pageGraph } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import { FreeQaAuditCta } from "@/components/free-qa-audit-cta";
 import { SITE_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Privacy Policy",
-  description: `Privacy Policy for ${SITE_NAME}.`,
+  description: `How ${SITE_NAME} collects, uses, and protects personal data from our website, contact forms, QA engagements, and email outreach.`,
   alternates: { canonical: "/privacy" },
-};
+});
 
 export default function PrivacyPage() {
   return (
     <main className="mx-auto max-w-3xl flex-1 px-5 py-16 sm:px-8 sm:py-20">
+      <JsonLd
+        data={pageGraph({
+          path: "/privacy",
+          name: "Privacy Policy",
+          description: String(metadata.description ?? ""),
+          type: "WebPage",
+          crumbs: [{ name: "Privacy Policy", path: "/privacy" }],
+        })}
+      />
       <h1 className="font-[family-name:var(--font-display)] text-4xl font-extrabold text-brand-deep">
         Privacy Policy
       </h1>

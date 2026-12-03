@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "generate:blog-covers": "tsx scripts/generate-blog-covers.ts"
+    "generate:blog-covers": "tsx scripts/generate-blog-covers.ts",
+    "indexnow": "node scripts/indexnow.mjs"
   },
   "dependencies": {
     "@next/third-parties": "^16.3.5",

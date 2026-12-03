@@ -17,7 +17,7 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "SQA retainers for SaaS — process + release testing.",
     eyebrow: "SQA",
     h1: "Software quality assurance (SQA) for SaaS teams that ship weekly",
-    title: "Software Quality Assurance SQA Services | Remote Retainers from $449",
+    title: "Software Quality Assurance (SQA) Services | Retainers from $449",
     description:
       "Software quality assurance (SQA) for US and global SaaS teams. Monthly SQA retainers from $449 cover process, manual QA, API checks, and Playwright — free audit.",
     keywords: [
@@ -460,7 +460,7 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "Playwright, Cypress, Selenium — CI-ready suites.",
     eyebrow: "Test automation",
     h1: "Automation testing services for SaaS CI/CD",
-    title: "Automation Testing Services | Playwright Cypress Selenium from $449+",
+    title: "Automation Testing Services | Playwright, Cypress & Selenium",
     description:
       "Automation testing services for SaaS: Playwright, Cypress, or Selenium suites wired into CI. Pair with senior manual QA on retainers — USA, UK, Canada, worldwide.",
     keywords: [

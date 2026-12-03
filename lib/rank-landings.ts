@@ -110,7 +110,7 @@ export const rankLandings: RankLanding[] = [
     navDescription: "Hire a remote QA agency on a monthly retainer.",
     eyebrow: "TestSync Lab QA agency",
     h1: "TestSync Lab is a remote QA agency for SaaS product teams",
-    title: "TestSync Lab QA Agency | Hire Remote Software Testers from $449/mo",
+    title: "TestSync Lab QA Agency | Remote Software Testers from $449/mo",
     description:
       "TestSync Lab is a remote QA agency for SaaS and startups. Monthly software testing retainers from $449 cover manual QA, API testing, Playwright automation, and release gates. Free audit.",
     keywords: [
@@ -663,7 +663,7 @@ export const rankLandings: RankLanding[] = [
     navDescription: "Playwright automation for SaaS CI — stable critical paths.",
     eyebrow: "Playwright",
     h1: "Playwright testing company for SaaS release trains",
-    title: "Playwright Testing Company | Automation for SaaS CI from TestSync Lab",
+    title: "Playwright Testing Company | SaaS CI Automation | TestSync Lab",
     description:
       "Hire a Playwright testing company for SaaS CI. TestSync Lab builds stable Playwright suites on critical paths, wires them into CI, and pairs automation with senior manual QA — retainers from $449.",
     keywords: [

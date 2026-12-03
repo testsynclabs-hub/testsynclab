@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { MarketLanding, marketJsonLd } from "@/components/market-landing";
 import { getRankLanding } from "@/lib/rank-landings";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
-import { fitTitle, fitDescription } from "@/lib/seo";
+import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
+import { fitTitle, fitDescription, withSocial } from "@/lib/seo";
 
 const landing = getRankLanding("qa-agency")!;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: { absolute: fitTitle(landing.title) },
   description: fitDescription(landing.description),
   keywords: [...landing.keywords],
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     description: landing.description,
     url: landing.path,
   },
-};
+}, { eyebrow: landing.eyebrow });
 
 export default function QaAgencyPage() {
   const jsonLd = marketJsonLd({
@@ -35,6 +35,7 @@ export default function QaAgencyPage() {
     description: landing.description,
     mainEntity: {
       "@type": "Organization",
+      "@id": ORG_ID,
       name: SITE_NAME,
       url: SITE_URL,
       description: landing.description,

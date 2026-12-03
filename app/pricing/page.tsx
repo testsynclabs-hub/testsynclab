@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { pageGraph } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { AiPackageGrid } from "@/components/ai-package-grid";
 import { FreeQaAuditCta } from "@/components/free-qa-audit-cta";
@@ -9,10 +12,10 @@ import { pricingComparePoints } from "@/lib/packages";
 import { packageNeedMap } from "@/lib/client-guide";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Pricing: QA, AI & Support Plans from $449",
   description:
-    "QA testing pricing: Starter $449 (~15h/week), Basic $999, Growth $1,899, Scale $2,799 (~40h/week each). Risk-free first week, month-to-month. AI support & sales teams from $99/mo.",
+    "QA pricing: Starter $449 (~15h/week), Basic $999, Growth $1,899, Scale $2,799 (~40h/week). Risk-free first week, month-to-month. AI support from $99/mo.",
   keywords: [
     "QA testing pricing",
     "QA retainer pricing",
@@ -28,7 +31,7 @@ export const metadata: Metadata = {
       "Starter from $449/mo. Basic, Growth, and Scale each include ~40 QA hours/week. Risk-free first week, month-to-month.",
     url: `${SITE_URL}/pricing`,
   },
-};
+});
 
 const pricingOfferJsonLd = {
   "@context": "https://schema.org",
@@ -89,6 +92,15 @@ const pricingOfferJsonLd = {
 export default function PricingPage() {
   return (
     <main className="flex-1">
+      <JsonLd
+        data={pageGraph({
+          path: "/pricing",
+          name: "TestSync Lab pricing",
+          description: String(metadata.description ?? ""),
+          type: "WebPage",
+          crumbs: [{ name: "Pricing", path: "/pricing" }],
+        })}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(pricingOfferJsonLd) }}

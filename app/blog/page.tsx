@@ -1,15 +1,18 @@
 import type { Metadata } from "next";
+import { ogImageUrl, withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { BlogCoverImage } from "@/components/blog-cover-image";
 import { FreeQaAuditCta } from "@/components/free-qa-audit-cta";
 import { blogPosts } from "@/lib/blog";
 import { auditHref } from "@/lib/cta";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { getBlogCover, hasBlogCover } from "@/lib/blog-covers";
+import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
+import { breadcrumbNode, webPageNode } from "@/lib/structured-data";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Blog: QA, AI Chatbots & Outsourcing Guides",
   description:
-    "SEO-ready playbooks for product teams — free QA audits, Playwright, retainers vs hiring, and practical AI features. Every article leads to a next step.",
+    "Practical QA and AI guides for product teams: free QA audits, Playwright, regression testing, QA retainers vs hiring, and AI chatbot testing.",
   keywords: [
     "QA blog",
     "software testing articles",
@@ -18,22 +21,46 @@ export const metadata: Metadata = {
     "QA retainer",
   ],
   alternates: { canonical: "/blog" },
-};
+});
 
 const blogJsonLd = {
   "@context": "https://schema.org",
-  "@type": "Blog",
-  name: `${SITE_NAME} Blog`,
-  url: `${SITE_URL}/blog`,
-  description: metadata.description,
-  blogPost: blogPosts.map((post) => ({
-    "@type": "BlogPosting",
-    headline: post.title,
-    url: `${SITE_URL}/blog/${post.slug}`,
-    datePublished: post.date,
-    description: post.description,
-    image: `${SITE_URL}/images/blog/${post.slug}.jpg`,
-  })),
+  "@graph": [
+    {
+      ...webPageNode({
+        path: "/blog",
+        name: `${SITE_NAME} Blog`,
+        description: String(metadata.description ?? ""),
+        type: "CollectionPage",
+      }),
+      mainEntity: { "@id": `${SITE_URL}/blog#blog` },
+    },
+    breadcrumbNode([{ name: "Blog", path: "/blog" }]),
+    {
+      "@type": "Blog",
+      "@id": `${SITE_URL}/blog#blog`,
+      name: `${SITE_NAME} Blog`,
+      url: `${SITE_URL}/blog`,
+      description: metadata.description,
+      inLanguage: "en-US",
+      publisher: { "@id": ORG_ID },
+      blogPost: blogPosts.map((post) => ({
+        "@type": "BlogPosting",
+        "@id": `${SITE_URL}/blog/${post.slug}#article`,
+        headline: post.title,
+        url: `${SITE_URL}/blog/${post.slug}`,
+        datePublished: post.date,
+        dateModified: post.date,
+        description: post.description,
+        image: `${SITE_URL}${
+          hasBlogCover(post.slug)
+            ? getBlogCover(post.slug).src
+            : ogImageUrl(post.title, post.tags[0] ?? "Blog")
+        }`,
+        author: { "@id": ORG_ID },
+      })),
+    },
+  ],
 };
 
 export default function BlogPage() {

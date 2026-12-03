@@ -18,6 +18,8 @@ export function middleware(request: NextRequest) {
   if (
     path.startsWith("/_next/static") ||
     path.startsWith("/_next/image") ||
+    path === "/og" ||
+    path.startsWith("/opengraph-image") ||
     path.includes(".")
   ) {
     return response;

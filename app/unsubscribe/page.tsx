@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { SITE_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Unsubscribe",
   description: `Opt out of ${SITE_NAME} outreach emails.`,
   alternates: { canonical: "/unsubscribe" },
   robots: { index: false, follow: false },
-};
+});
 
 export default function UnsubscribePage() {
   const mailto = `mailto:${SITE_EMAIL}?subject=${encodeURIComponent("Unsubscribe / stop")}&body=${encodeURIComponent("Please remove me from TestSync Lab outreach emails.")}`;

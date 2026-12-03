@@ -3,27 +3,33 @@ import { notFound } from "next/navigation";
 import { MarketLanding, marketJsonLd } from "@/components/market-landing";
 import {
   getMarket,
+  hreflangClusterPaths,
   marketLanguageAlternates,
 } from "@/lib/markets";
+import { fitDescription, fitTitle, withSocial } from "@/lib/seo";
 
 export function marketPageMetadata(slug: string): Metadata {
   const market = getMarket(slug);
   if (!market) return {};
-  return {
-    title: { absolute: market.title },
-    description: market.description,
-    keywords: [...market.keywords],
-    alternates: {
-      canonical: market.path,
-      languages: { ...marketLanguageAlternates },
+  const inCluster = hreflangClusterPaths.has(market.path);
+  return withSocial(
+    {
+      title: { absolute: fitTitle(market.title) },
+      description: fitDescription(market.description),
+      keywords: [...market.keywords],
+      alternates: {
+        canonical: market.path,
+        ...(inCluster ? { languages: { ...marketLanguageAlternates } } : {}),
+      },
+      openGraph: {
+        title: market.title,
+        description: market.description,
+        url: market.path,
+        locale: market.ogLocale,
+      },
     },
-    openGraph: {
-      title: market.title,
-      description: market.description,
-      url: market.path,
-      locale: market.ogLocale,
-    },
-  };
+    { eyebrow: market.eyebrow },
+  );
 }
 
 export function MarketSeoPage({

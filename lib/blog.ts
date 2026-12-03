@@ -1,4 +1,5 @@
-import { getBlogCover } from "@/lib/blog-covers";
+import { getBlogCover, hasBlogCover } from "@/lib/blog-covers";
+import { ogImageUrl } from "@/lib/seo";
 import { cityBlogPosts } from "@/lib/blog-city-posts";
 import { geoBlogPosts } from "@/lib/blog-geo-posts";
 import { growthBlogPosts } from "@/lib/blog-growth-posts";
@@ -7,7 +8,8 @@ import { qaKeywordBlogPosts } from "@/lib/blog-qa-keyword-posts";
 import { seoBlogPosts } from "@/lib/blog-seo-posts";
 import { servicesBlogPosts } from "@/lib/blog-services-posts";
 import { testingBlogPosts } from "@/lib/blog-testing-posts";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
+import { breadcrumbNode } from "@/lib/structured-data";
 
 export type BlogSection = {
   heading: string;
@@ -838,29 +840,50 @@ export function getRelatedPosts(slug: string, limit = 3) {
 }
 
 export function blogPostingJsonLd(post: BlogPost, url: string) {
-  const cover = getBlogCover(post.slug).src;
+  const ownCover = hasBlogCover(post.slug);
+  const cover = ownCover
+    ? `${SITE_URL}${getBlogCover(post.slug).src}`
+    : `${SITE_URL}${ogImageUrl(post.title, post.tags[0] ?? "Blog")}`;
+  const wordCount = post.sections
+    .flatMap((section) => [section.heading, ...section.paragraphs])
+    .join(" ")
+    .split(/\s+/)
+    .filter(Boolean).length;
+  const minutes = Number.parseInt(post.readingTime, 10);
   return {
     "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    headline: post.title,
-    description: post.description,
-    datePublished: post.date,
-    dateModified: post.date,
-    keywords: post.keywords.join(", "),
-    image: [`${SITE_URL}${cover}`],
-    author: {
-      "@type": "Organization",
-      name: SITE_NAME,
-    },
-    publisher: {
-      "@type": "Organization",
-      name: SITE_NAME,
-      logo: {
-        "@type": "ImageObject",
-        url: `${SITE_URL}/brand/logo-icon-1024.png`,
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": `${url}#article`,
+        headline: post.title,
+        description: post.description,
+        datePublished: post.date,
+        dateModified: post.date,
+        keywords: post.keywords.join(", "),
+        articleSection: post.tags[0] ?? "QA",
+        about: post.tags.map((tag) => ({ "@type": "Thing", name: tag })),
+        wordCount,
+        ...(Number.isFinite(minutes) ? { timeRequired: `PT${minutes}M` } : {}),
+        inLanguage: "en-US",
+        image: {
+          "@type": "ImageObject",
+          url: cover,
+          width: ownCover ? 1280 : 1200,
+          height: ownCover ? 720 : 630,
+        },
+        thumbnailUrl: cover,
+        author: { "@type": "Organization", "@id": ORG_ID, name: SITE_NAME, url: SITE_URL },
+        publisher: { "@id": ORG_ID },
+        isPartOf: { "@type": "Blog", "@id": `${SITE_URL}/blog#blog`, name: `${SITE_NAME} Blog`, url: `${SITE_URL}/blog` },
+        mainEntityOfPage: { "@type": "WebPage", "@id": url },
+        url,
       },
-    },
-    mainEntityOfPage: url,
-    url,
+      breadcrumbNode([
+        { name: "Blog", path: "/blog" },
+        { name: post.title, path: url },
+      ]),
+    ],
   };
 }
+

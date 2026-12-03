@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { pageGraph } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { AiServiceBanner } from "@/components/ai-service-banner";
 import { Pillars } from "@/components/pillars";
@@ -9,10 +12,10 @@ import { capabilityAreas } from "@/lib/home-content";
 import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
 import { services } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Services: QA, AI Chatbots & Support Teams",
   description:
-    "All TestSync Lab services: software testing & QA (manual, API, Playwright, performance), AI chatbots, AI agents and app development, and AI + human customer support and sales teams. Starter plans from $449.",
+    "QA and software testing (manual, API, Playwright, performance), AI chatbots and app development, plus AI + human support and sales teams. Plans from $449.",
   keywords: [
     "software testing services",
     "QA services",
@@ -25,11 +28,20 @@ export const metadata: Metadata = {
     "AI/ML engineer hiring",
   ],
   alternates: { canonical: "/services" },
-};
+});
 
 export default function ServicesPage() {
   return (
     <main className="flex-1">
+      <JsonLd
+        data={pageGraph({
+          path: "/services",
+          name: "TestSync Lab services",
+          description: String(metadata.description ?? ""),
+          type: "CollectionPage",
+          crumbs: [{ name: "Services", path: "/services" }],
+        })}
+      />
       <section className="relative overflow-hidden border-b border-line py-16 sm:py-20">
         <div className="pointer-events-none absolute inset-0" aria-hidden="true">
           <div className="absolute inset-0 bg-gradient-to-br from-white via-sky-50 to-blue-100" />

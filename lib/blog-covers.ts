@@ -444,6 +444,11 @@ export const blogCovers: Record<
   },
 };
 
+/** True when the post has its own editorial cover (not the shared fallback). */
+export function hasBlogCover(slug: string): boolean {
+  return Boolean(blogCovers[slug]);
+}
+
 export function getBlogCover(slug: string) {
   return (
     blogCovers[slug] ?? {

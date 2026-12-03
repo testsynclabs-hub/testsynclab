@@ -42,7 +42,7 @@
       ]
     },
     {
-      "source": "/((?!_next/static|_next/image|favicon.ico|.*\\..*).*)",
+      "source": "/((?!_next/static|_next/image|favicon.ico|og$|opengraph-image|.*\\..*).*)",
       "headers": [
         {
           "key": "Cache-Control",

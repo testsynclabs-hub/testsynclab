@@ -592,7 +592,7 @@ export const growthLandings: GrowthLanding[] = [
   {
     slug: "ai-automation-agency",
     path: "/ai-automation-agency",
-    title: "AI Automation Agency | AI Agents & Workflow Automation from $1,499 | TestSync Lab",
+    title: "AI Automation Agency | AI Agents & Workflows from $1,499",
     description:
       "AI automation for small and mid-size businesses: AI agents that read emails, sort tickets, update your CRM, and write reports. Zapier, Make, n8n, OpenAI, Claude. Fixed prices, QA-tested.",
     keywords: [
@@ -715,7 +715,7 @@ export const growthLandings: GrowthLanding[] = [
   {
     slug: "qa-services-saudi-arabia",
     path: "/qa-services-saudi-arabia",
-    title: "QA Testing, AI Chatbots & Support Teams in Saudi Arabia (Riyadh, Jeddah) | TestSync Lab",
+    title: "QA, AI Chatbots & Support Teams in Saudi Arabia | TestSync Lab",
     description:
       "Remote QA testing, AI chatbot and app development, and customer support teams for businesses in Riyadh, Jeddah, and across Saudi Arabia. Overlapping working hours and starter plans from $449.",
     keywords: [

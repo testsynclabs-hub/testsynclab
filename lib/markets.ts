@@ -1865,15 +1865,25 @@ export function cityMarkets() {
   return markets.filter((market) => market.tier === "city");
 }
 
+/**
+ * One reciprocal hreflang cluster: the homepage (generic English / x-default) plus the
+ * country pages that are regional variants of the same offer. Every member page emits
+ * this exact map (including itself) so Google can trust it. City pages and /qa-services-europe
+ * are NOT members (no valid single region code / not an equivalent variant) and emit none.
+ */
 export const marketLanguageAlternates = {
+  en: "/",
   "en-US": "/qa-services-usa",
   "en-CA": "/qa-services-canada",
   "en-GB": "/qa-services-uk",
   "en-AU": "/qa-services-australia",
-  "en-EU": "/qa-services-europe",
   "en-DE": "/qa-services-germany",
-  "x-default": "/qa-services-usa",
+  "x-default": "/",
 } as const;
+
+export const hreflangClusterPaths: ReadonlySet<string> = new Set(
+  Object.values(marketLanguageAlternates),
+);
 
 export const outsourcedQa = {
   path: "/outsourced-qa",
@@ -1883,7 +1893,7 @@ export const outsourcedQa = {
   h1: "Outsourced QA that product teams can actually run with",
   title: "Outsourced QA for Startups | Monthly Testing Retainers from $449",
   description:
-    "Outsource software QA without losing visibility. TestSync Lab monthly retainers cover manual testing, API validation, and Playwright automation for US, UK, Canadian, Australian, and European product teams from $449.",
+    "Outsource software QA without losing visibility. Monthly retainers for manual testing, API validation, and Playwright automation for US, UK, and EU teams from $449.",
   keywords: [
     "outsourced QA",
     "outsource software testing",

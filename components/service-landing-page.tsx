@@ -3,11 +3,12 @@ import Link from "next/link";
 import { FreeQaAuditCta } from "@/components/free-qa-audit-cta";
 import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
 import type { ServiceLanding } from "@/lib/service-landings";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { brandTitle, withSocial } from "@/lib/seo";
+import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export function serviceLandingMetadata(landing: ServiceLanding): Metadata {
-  return {
-    title: landing.metaTitle,
+  return withSocial({
+    title: { absolute: brandTitle(landing.metaTitle) },
     description: landing.metaDescription,
     keywords: landing.keywords,
     alternates: { canonical: landing.path },
@@ -16,7 +17,7 @@ export function serviceLandingMetadata(landing: ServiceLanding): Metadata {
       description: landing.metaDescription,
       url: `${SITE_URL}${landing.path}`,
     },
-  };
+  }, { eyebrow: landing.eyebrow });
 }
 
 export function ServiceLandingPage({ landing }: { landing: ServiceLanding }) {
@@ -29,6 +30,7 @@ export function ServiceLandingPage({ landing }: { landing: ServiceLanding }) {
         description: landing.metaDescription,
         provider: {
           "@type": "Organization",
+          "@id": ORG_ID,
           name: SITE_NAME,
           url: SITE_URL,
         },

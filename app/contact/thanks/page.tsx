@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
+import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { GoogleAdsLeadConversion } from "@/components/google-ads";
 import { ThanksLeadTracker } from "@/components/thanks-lead-tracker";
 import { SITE_EMAIL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Request received",
   description: "We received your TestSync Lab request.",
   robots: { index: false, follow: false },
   alternates: { canonical: "/contact/thanks" },
-};
+});
 
 type ThanksSearch = {
   plan?: string;

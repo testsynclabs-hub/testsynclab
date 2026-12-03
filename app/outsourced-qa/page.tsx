@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { withSocial } from "@/lib/seo";
 import { MarketLanding, marketJsonLd } from "@/components/market-landing";
 import { outsourcedQa } from "@/lib/markets";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: { absolute: outsourcedQa.title },
   description: outsourcedQa.description,
   keywords: [...outsourcedQa.keywords],
@@ -12,7 +13,7 @@ export const metadata: Metadata = {
     description: outsourcedQa.description,
     url: outsourcedQa.path,
   },
-};
+});
 
 export default function OutsourcedQaPage() {
   const jsonLd = marketJsonLd({

@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { pageGraph } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import { AuditSamplePreview } from "@/components/case-studies";
 import { BookingCta } from "@/components/booking-cta";
 import { ContactForm } from "@/components/contact-form";
@@ -29,20 +32,20 @@ export async function generateMetadata({
   const plan = params.plan || "audit";
 
   if (isAiInquiry(plan)) {
-    return {
+    return withSocial({
       title: "Talk about AI testing",
       description:
         "Scope chatbot, RAG, or LLM product QA with TestSync Lab — golden sets, jailbreak checks, and release gates.",
       alternates: { canonical: "/contact" },
-    };
+    });
   }
 
-  return {
+  return withSocial({
     title: "Contact Us | Free Consultation",
     description:
       "Book a free consultation with TestSync Lab: QA testing, AI chatbots, development, support and sales teams. Starter plans from $449/mo.",
     alternates: { canonical: "/contact" },
-  };
+  });
 }
 
 export default async function ContactPage({
@@ -63,6 +66,15 @@ export default async function ContactPage({
 
   return (
     <main className="flex-1">
+      <JsonLd
+        data={pageGraph({
+          path: "/contact",
+          name: "Contact TestSync Lab",
+          description: "Book a free consultation with TestSync Lab: QA testing, AI chatbots, development, support and sales teams. Starter plans from $449/mo.",
+          type: "ContactPage",
+          crumbs: [{ name: "Contact", path: "/contact" }],
+        })}
+      />
       <section className="border-b border-line bg-gradient-to-br from-white via-sky-50 to-blue-100 py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand">

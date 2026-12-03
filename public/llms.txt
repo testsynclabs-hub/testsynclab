@@ -1,6 +1,6 @@
 # TestSync Lab
 
-> Remote QA agency for SaaS product teams. Monthly retainers from $999 USD for manual testing, API testing, Playwright automation, performance spot checks, and optional AI product QA. Primary markets: United States, then United Kingdom, Canada, Australia, Europe (including Germany). Also serves Pakistan, India, and worldwide.
+> TestSync Lab is a remote team that tests, builds, and runs software for product teams. Test: QA retainers from $449/mo (Starter ~15h/week) and Basic $999 / Growth $1,899 / Scale $2,799 (~40h/week), plus a fixed-price 1-Week QA Release Check ($449) and AI/chatbot testing. Build: AI chatbots, agents, websites, and apps at fixed prices. Run: AI + human customer support and sales teams from $99/mo. Based in Lahore, Pakistan; serves the United States first, then the UK, Canada, Australia, Europe, UAE, Saudi Arabia, and worldwide.
 
 ## Site
 - Homepage: https://www.testsynclab.com/
@@ -10,6 +10,26 @@
 - Contact / free QA audit: https://www.testsynclab.com/contact
 - Blog: https://www.testsynclab.com/blog
 - FAQ: https://www.testsynclab.com/faq
+- About: https://www.testsynclab.com/about
+- 1-Week QA Release Check ($449 fixed): https://www.testsynclab.com/qa-release-check
+- Careers / become a tester: https://www.testsynclab.com/become-a-tester
+
+## Core QA services
+- Manual testing: https://www.testsynclab.com/services/manual-testing
+- API testing: https://www.testsynclab.com/services/api-testing
+- Playwright automation: https://www.testsynclab.com/services/playwright-automation
+- Performance testing: https://www.testsynclab.com/services/performance-testing
+
+## Build and Run (AI, development, remote teams)
+- AI chatbots & development: https://www.testsynclab.com/ai-development
+- AI chatbot development: https://www.testsynclab.com/ai-chatbot-development
+- AI automation agency: https://www.testsynclab.com/ai-automation-agency
+- Hire AI/ML engineers: https://www.testsynclab.com/hire-ai-ml-engineers
+- AI support & sales teams: https://www.testsynclab.com/ai-support-sales
+- Hire remote agents: https://www.testsynclab.com/hire-remote-agents
+- Customer support outsourcing: https://www.testsynclab.com/customer-support-outsourcing
+- Shopify customer support outsourcing: https://www.testsynclab.com/shopify-customer-support-outsourcing
+- Appointment setting services: https://www.testsynclab.com/appointment-setting-services
 
 ## Markets (high priority)
 - USA: https://www.testsynclab.com/qa-services-usa
@@ -36,6 +56,9 @@
 - Manchester: https://www.testsynclab.com/qa-services-manchester
 - Berlin: https://www.testsynclab.com/qa-services-berlin
 - Amsterdam: https://www.testsynclab.com/qa-services-amsterdam
+- UAE: https://www.testsynclab.com/qa-services-uae
+- Saudi Arabia: https://www.testsynclab.com/qa-services-saudi-arabia
+- Lahore (local QA agency): https://www.testsynclab.com/qa-agency-lahore
 
 ## Commercial landings
 - Outsourced QA: https://www.testsynclab.com/outsourced-qa
@@ -91,12 +114,22 @@
 - Software testing company: https://www.testsynclab.com/software-testing-company
 
 ## Offer
-- Basic $999/mo · Growth $1,899/mo · Scale $2,799/mo · Enterprise custom
+- QA Starter $449/mo (~15h/week) · Basic $999/mo · Growth $1,899/mo · Scale $2,799/mo · Enterprise custom
+- 1-Week QA Release Check: $449 fixed price
+- AI chat assistant from $99/mo; live chat, support, and lead-generation teams from $449/mo
 - ~40 QA hours/week on Basic, Growth, and Scale
 - Free QA audit with ~24h business-day reply
-- Month-to-month, English reporting, Slack/Jira/GitHub
+- Risk-free first week, month-to-month, English reporting, Slack/Jira/GitHub
 - AI testing (chatbots, RAG, LLM evals) scoped separately from classic retainers
 
 ## Contact
 - Email: info@testsynclab.com
 - LinkedIn: https://www.linkedin.com/company/testsync-lab/
+
+## Policies
+- Privacy: https://www.testsynclab.com/privacy
+- Terms: https://www.testsynclab.com/terms
+- Cookies: https://www.testsynclab.com/cookies
+
+## Machine-readable
+- Sitemap: https://www.testsynclab.com/sitemap.xml

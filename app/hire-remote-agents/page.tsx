@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { pageGraph } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
 import { allRoles, ROLES_PATH, roleFaqs, roleGroups, roleHref } from "@/lib/roles";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Hire Remote Agents: Support, Sales & MIS",
   description:
     "Hire trained remote agents by role: support, CSM, collections, SDRs, appointment setters, MIS, VAs, QA testers and developers. From $449/mo, month-to-month.",
@@ -21,7 +24,7 @@ export const metadata: Metadata = {
       "Support, CSM, collections, SDR, marketing, MIS, QA, and developers — part-time from $449/mo.",
     url: `${SITE_URL}${ROLES_PATH}`,
   },
-};
+});
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -29,7 +32,7 @@ const jsonLd = {
     {
       "@type": "Service",
       name: "Remote agents by role",
-      provider: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+      provider: { "@type": "Organization", "@id": ORG_ID, name: SITE_NAME, url: SITE_URL },
       url: `${SITE_URL}${ROLES_PATH}`,
       hasOfferCatalog: {
         "@type": "OfferCatalog",
@@ -57,6 +60,15 @@ const jsonLd = {
 export default function HireRemoteAgentsPage() {
   return (
     <main className="flex-1">
+      <JsonLd
+        data={pageGraph({
+          path: "/hire-remote-agents",
+          name: "Hire remote agents",
+          description: String(metadata.description ?? ""),
+          type: "WebPage",
+          crumbs: [{ name: "Hire remote agents", path: "/hire-remote-agents" }],
+        })}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
