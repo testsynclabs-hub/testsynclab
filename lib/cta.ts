@@ -14,6 +14,7 @@ export const AI_CONSULT_PLAN = "ai" as const;
 
 export const PLAN_LABELS: Record<string, string> = {
   audit: "Free QA Audit",
+  "release-check": "1-Week QA Release Check ($449 fixed)",
   starter: "Starter",
   basic: "Basic",
   growth: "Growth",

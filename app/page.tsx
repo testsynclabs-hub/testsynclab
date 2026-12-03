@@ -140,10 +140,10 @@ export default function HomePage() {
               </Link>
               <span className="hidden h-4 w-px bg-white/20 sm:block" aria-hidden />
               <Link
-                href="/services"
+                href="/qa-release-check"
                 className="text-xs font-medium text-sky-300 transition hover:text-sky-200 sm:text-sm"
               >
-                View all services →
+                1-week QA check, $449 fixed →
               </Link>
               <span className="hidden h-4 w-px bg-white/20 sm:block" aria-hidden />
               <Link
