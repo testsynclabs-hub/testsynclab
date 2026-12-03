@@ -11,6 +11,7 @@
 - Blog: https://www.testsynclab.com/blog
 - FAQ: https://www.testsynclab.com/faq
 - About: https://www.testsynclab.com/about
+- Portfolio (anonymized QA case studies): https://www.testsynclab.com/portfolio
 - 1-Week QA Release Check ($449 fixed): https://www.testsynclab.com/qa-release-check
 - Careers / become a tester: https://www.testsynclab.com/become-a-tester
 

@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/lib/blog";
 import { getBlogCover, hasBlogCover } from "@/lib/blog-covers";
+import { caseStudies } from "@/lib/case-studies";
 import { SITE_URL } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -8,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const highPriority = new Set([
     "/blog",
+    "/portfolio",
     "/contact",
     "/pricing",
     "/ai",
@@ -199,6 +201,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/qa-agency-lahore",
     "/pricing",
     "/about",
+    "/portfolio",
     "/contact",
     "/become-a-tester",
     "/blog",
@@ -243,5 +246,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       : entry,
   );
 
-  return [...withBlogDate, ...posts];
+  const portfolioPieces = caseStudies.map((item) => ({
+    url: `${SITE_URL}/portfolio/${item.id}`,
+    lastModified,
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+  }));
+
+  return [...withBlogDate, ...portfolioPieces, ...posts];
 }
