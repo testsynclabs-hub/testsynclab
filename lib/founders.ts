@@ -15,8 +15,8 @@ export const founders: Founder[] = [];
 
 export const trustSignals = [
   {
-    title: "24h audit reply",
-    detail: "Business-day response with a practical risk map — not a sales deck.",
+    title: "Reply within 24h",
+    detail: "A clear plan and fixed price within one business day — not a sales deck.",
   },
   {
     title: "Month-to-month",
