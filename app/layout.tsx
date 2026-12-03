@@ -42,17 +42,6 @@ export const metadata: Metadata = {
   publisher: SITE_NAME,
   applicationName: SITE_NAME,
   category: "technology",
-  alternates: {
-    canonical: "/",
-    languages: {
-      en: "/",
-      "en-US": "/qa-services-usa",
-      "en-GB": "/qa-services-uk",
-      "en-CA": "/qa-services-canada",
-      "en-AU": "/qa-services-australia",
-      "x-default": "/",
-    },
-  },
   icons: {
     icon: [
       { url: "/icon.png", type: "image/png", sizes: "32x32" },

@@ -55,3 +55,22 @@ Outbound angle: “We QA the AI feature you already shipped.”
 - USD packages, follow-the-sun positioning (no fake local office)
 - Free audit 3-step + sticky mobile CTA
 - Sitemap includes the new money pages
+
+## Technical SEO pass (Dec 2026)
+- Every page now ships its own Open Graph + Twitter card (title, description, URL, site name) and a
+  title-specific share image from `/og?title=…` — LinkedIn/WhatsApp/X previews no longer show the
+  homepage title or a blank image. Helper: `withSocial()` in `lib/seo.ts` (wrap any new page's metadata).
+- hreflang is one reciprocal cluster (home + US/CA/UK/AU/DE pages). City pages no longer emit
+  broken hreflang; root layout no longer leaks `canonical: "/"`.
+- JSON-LD: one Organization/WebSite graph (`#organization`, `#website` ids); WebPage + BreadcrumbList on
+  every indexable page; BlogPosting graph with breadcrumb, word count, reading time; Blog index as
+  CollectionPage. New pages: use `pageGraph()` from `lib/structured-data.ts` with `<JsonLd />`.
+- Sitemap: real blog dates, blog cover images, blog index lastmod = newest post.
+- robots.txt: explicit allow for Google, Bing, OpenAI, Anthropic, Perplexity, Apple, DuckDuckGo, LinkedIn.
+- IndexNow: key file in `public/`, `npm run indexnow` (or `npm run indexnow -- /pricing /blog`), and a
+  GitHub Action that pings Bing/Yandex ~4 min after every content push to `main`.
+- 7 blog posts still use the shared fallback cover (their share cards use a generated title image):
+  ai-chatbot-cost-2026, ai-chatbot-vs-live-chat-agents-shopify, ai-lead-generation-vs-outsourced-sdr,
+  hire-ai-engineer-vs-agency, outsourced-customer-support-chat-email-phone-cost,
+  outsourcing-to-pakistan-for-uae-saudi-businesses, why-ai-chatbots-need-qa-testing.
+  Add `public/images/blog/{slug}.jpg` (1280×720) + an entry in `lib/blog-covers.ts` for each.

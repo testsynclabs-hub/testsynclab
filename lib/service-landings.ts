@@ -174,7 +174,7 @@ export const serviceLandings: ServiceLanding[] = [
     slug: "performance-testing",
     path: "/services/performance-testing",
     title: "Performance Testing Services",
-    metaTitle: "Performance Testing Services | Load & p95 QA",
+    metaTitle: "Performance Testing for SaaS Releases | p95 Release Gates",
     metaDescription:
       "Performance and load testing services for SaaS: spot checks, p95 budgets, and release gates. Remote QA retainers — free audit available.",
     keywords: [

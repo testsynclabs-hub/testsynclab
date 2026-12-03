@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { pageGraph } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { AiPackageGrid } from "@/components/ai-package-grid";
 import { Reveal } from "@/components/reveal";
@@ -12,9 +15,9 @@ import {
 } from "@/lib/ai";
 import { AI_CONSULT_LABEL, aiHref, auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
 import { faqs } from "@/lib/faq";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "AI Testing for Chatbots, RAG & LLM Products",
   description:
     "AI testing for chatbots, copilots, RAG, and LLM products. Hallucination checks, prompt regression, and release gates — scoped separately from monthly QA retainers.",
@@ -36,7 +39,7 @@ export const metadata: Metadata = {
       "Chatbot, RAG, and LLM QA — golden sets, jailbreak checks, and release gates from a QA lab.",
     url: `${SITE_URL}/ai`,
   },
-};
+});
 
 const aiFaqs = faqs.filter((item) => item.category === "AI");
 
@@ -46,6 +49,7 @@ const aiJsonLd = {
   name: "AI testing for chatbots and LLM products",
   provider: {
     "@type": "Organization",
+    "@id": ORG_ID,
     name: SITE_NAME,
     url: SITE_URL,
   },
@@ -83,6 +87,15 @@ const aiFaqJsonLd = {
 export default function AiPage() {
   return (
     <main className="flex-1">
+      <JsonLd
+        data={pageGraph({
+          path: "/ai",
+          name: "AI testing services",
+          description: String(metadata.description ?? ""),
+          type: "WebPage",
+          crumbs: [{ name: "AI testing", path: "/ai" }],
+        })}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(aiJsonLd) }}

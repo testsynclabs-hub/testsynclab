@@ -42,7 +42,7 @@ const nextConfig: NextConfig = {
       },
       {
         // Page HTML + RSC payloads — revalidate on every request.
-        source: "/:path((?!_next/static|_next/image|.*\\..*).*)",
+        source: "/:path((?!_next/static|_next/image|og$|opengraph-image|.*\\..*).*)",
         headers: htmlCacheHeaders,
       },
       {

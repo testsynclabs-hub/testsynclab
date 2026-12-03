@@ -2,6 +2,10 @@
 export const SITE_URL = "https://www.testsynclab.com" as const;
 export const SITE_NAME = "TestSync Lab" as const;
 export const SITE_EMAIL = "info@testsynclab.com" as const;
+/** Stable JSON-LD node ids so every page's schema links to one Organization / WebSite. */
+export const ORG_ID = "https://www.testsynclab.com/#organization" as const;
+export const WEBSITE_ID = "https://www.testsynclab.com/#website" as const;
+export const SITE_LOGO = "https://www.testsynclab.com/brand/logo-icon-1024.png" as const;
 export const SITE_LINKEDIN =
   "https://www.linkedin.com/company/testsync-lab/" as const;
 
@@ -529,13 +533,22 @@ export const team = [
 export const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": ["Organization", "ProfessionalService"],
+  "@id": ORG_ID,
   name: SITE_NAME,
   legalName: SITE_NAME,
   alternateName: ["TestSync", "Test Sync Lab", ...SITE_ALTERNATE_NAMES],
   slogan: SITE_TAGLINE,
   url: SITE_URL,
-  logo: `${SITE_URL}/brand/logo-icon-1024.png`,
-  image: `${SITE_URL}/opengraph-image`,
+  logo: {
+    "@type": "ImageObject",
+    "@id": `${SITE_URL}/#logo`,
+    url: SITE_LOGO,
+    contentUrl: SITE_LOGO,
+    width: 1024,
+    height: 1024,
+    caption: SITE_NAME,
+  },
+  image: { "@id": `${SITE_URL}/#logo` },
   description: SITE_DESCRIPTION,
   email: SITE_EMAIL,
   brand: {
@@ -660,16 +673,11 @@ export const organizationJsonLd = {
 export const websiteJsonLd = {
   "@context": "https://schema.org",
   "@type": "WebSite",
+  "@id": WEBSITE_ID,
   name: SITE_NAME,
+  alternateName: [...SITE_ALTERNATE_NAMES],
   url: SITE_URL,
   description: SITE_DESCRIPTION,
-  publisher: {
-    "@type": "Organization",
-    name: SITE_NAME,
-    logo: {
-      "@type": "ImageObject",
-      url: `${SITE_URL}/brand/logo-icon-1024.png`,
-    },
-  },
+  publisher: { "@id": ORG_ID },
   inLanguage: "en-US",
 } as const;

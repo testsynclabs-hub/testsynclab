@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { pageGraph } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
 import {
   SUPPORT_SALES_PATH,
   supportSalesCustom,
@@ -16,10 +19,10 @@ import {
   supportSalesWhyUs,
 } from "@/lib/support-sales";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "AI Customer Support & Sales Teams from $449",
   description:
-    "AI chat assistants, outsourced customer support agents, and AI-powered sales assistants for teams in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia. From $99/mo, month-to-month.",
+    "AI chat assistants, outsourced customer support agents, and AI-powered sales assistants for teams in the USA, UK, Europe, and the Gulf. From $99/mo, month-to-month.",
   keywords: [
     "AI customer support outsourcing",
     "AI chatbot for website",
@@ -38,13 +41,13 @@ export const metadata: Metadata = {
       "AI handles the repetitive work, trained people own the customer. AI chat assistant, support desk, and sales assistant plans.",
     url: `${SITE_URL}${SUPPORT_SALES_PATH}`,
   },
-};
+});
 
 const serviceJsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "AI customer support and sales teams",
-  provider: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+  provider: { "@type": "Organization", "@id": ORG_ID, name: SITE_NAME, url: SITE_URL },
   areaServed: [
     "United States",
     "United Kingdom",
@@ -160,6 +163,15 @@ function PlanGroup({
 export default function SupportSalesPage() {
   return (
     <main className="flex-1">
+      <JsonLd
+        data={pageGraph({
+          path: "/ai-support-sales",
+          name: "AI support & sales teams",
+          description: String(metadata.description ?? ""),
+          type: "WebPage",
+          crumbs: [{ name: "AI support & sales", path: "/ai-support-sales" }],
+        })}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}

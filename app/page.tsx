@@ -1,5 +1,8 @@
 import Link from "next/link";
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { webPageNode } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import { CapabilityExplorer } from "@/components/capability-explorer";
 import {
   AuditSamplePreview,
@@ -34,9 +37,15 @@ import { auditHref, consultHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
 import { clientNeeds, needContactHref } from "@/lib/client-guide";
 import { faqs } from "@/lib/faq";
 import { SITE_EMAIL, SITE_NAME, SITE_TITLE } from "@/lib/site";
-import { cityMarkets, countryMarkets, outsourcedQa, qaAgency } from "@/lib/markets";
+import {
+  cityMarkets,
+  countryMarkets,
+  marketLanguageAlternates,
+  outsourcedQa,
+  qaAgency,
+} from "@/lib/markets";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: { absolute: SITE_TITLE },
   description:
     "QA testing, AI chatbots, websites & apps, and remote support and sales teams for the USA, UK, Europe, UAE & Saudi. Starter plans from $449/mo.",
@@ -54,19 +63,13 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: "/",
-    languages: {
-      en: "/",
-      "en-US": "/qa-services-usa",
-      "en-GB": "/qa-services-uk",
-      "en-CA": "/qa-services-canada",
-      "x-default": "/",
-    },
+    languages: { ...marketLanguageAlternates },
   },
   openGraph: {
     locale: "en_US",
-    alternateLocale: ["en_GB", "en_CA"],
+    alternateLocale: ["en_GB", "en_CA", "en_AU"],
   },
-};
+}, { image: "/opengraph-image" });
 
 const homeFaqJsonLd = {
   "@context": "https://schema.org",
@@ -84,6 +87,17 @@ const homeFaqJsonLd = {
 export default function HomePage() {
   return (
     <main className="flex-1 pb-24 md:pb-0">
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          ...webPageNode({
+            path: "/",
+            name: SITE_TITLE,
+            description: String(metadata.description ?? ""),
+            withBreadcrumb: false,
+          }),
+        }}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(homeFaqJsonLd) }}

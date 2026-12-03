@@ -2,11 +2,11 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { Reveal } from "@/components/reveal";
 import type { GrowthLanding } from "@/lib/growth-landings";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
-import { fitDescription, fitTitle } from "@/lib/seo";
+import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
+import { fitDescription, fitTitle, withSocial } from "@/lib/seo";
 
 export function serviceSeoMetadata(landing: GrowthLanding): Metadata {
-  return {
+  return withSocial({
     title: { absolute: fitTitle(landing.title) },
     description: fitDescription(landing.description),
     keywords: [...landing.keywords],
@@ -16,7 +16,7 @@ export function serviceSeoMetadata(landing: GrowthLanding): Metadata {
       description: landing.description,
       url: landing.path,
     },
-  };
+  }, { eyebrow: landing.eyebrow });
 }
 
 function jsonLd(landing: GrowthLanding) {
@@ -28,7 +28,7 @@ function jsonLd(landing: GrowthLanding) {
         "@type": "Service",
         name: landing.serviceName,
         serviceType: landing.serviceType,
-        provider: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+        provider: { "@type": "Organization", "@id": ORG_ID, name: SITE_NAME, url: SITE_URL },
         areaServed: landing.areaServed.map((name) => ({ "@type": "Country", name })),
         description: landing.description,
         url,

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/lib/blog";
+import { getBlogCover, hasBlogCover } from "@/lib/blog-covers";
 import { SITE_URL } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -227,7 +228,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     lastModified: new Date(post.date),
     changeFrequency: "monthly" as const,
     priority: 0.75,
+    ...(hasBlogCover(post.slug)
+      ? { images: [`${SITE_URL}${getBlogCover(post.slug).src}`] }
+      : {}),
   }));
 
-  return [...staticRoutes, ...posts];
+  const newestPost = blogPosts.reduce<Date | null>((latest, post) => {
+    const date = new Date(post.date);
+    return !latest || date > latest ? date : latest;
+  }, null);
+  const withBlogDate = staticRoutes.map((entry) =>
+    entry.url === `${SITE_URL}/blog` && newestPost
+      ? { ...entry, lastModified: newestPost }
+      : entry,
+  );
+
+  return [...withBlogDate, ...posts];
 }

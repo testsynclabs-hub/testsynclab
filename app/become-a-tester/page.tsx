@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { pageGraph } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { CareersForm } from "@/components/careers-form";
 import { CAREERS_PATH, hiringProcessSteps } from "@/lib/careers";
@@ -6,10 +9,10 @@ import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
 
 export const maxDuration = 30;
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "Careers: QA Testers, Support & Sales Agents",
   description:
-    `Apply to join ${SITE_NAME} as a QA tester, customer support agent, or sales assistant. Short form + CV. Process: Apply → Initial call → Final interview → Selected or rejected.`,
+    `Apply to join ${SITE_NAME} as a remote QA tester, customer support agent, or sales assistant. Short form + CV, then an initial call and a final interview.`,
   alternates: { canonical: CAREERS_PATH },
   openGraph: {
     title: `Become a Tester | ${SITE_NAME}`,
@@ -17,11 +20,20 @@ export const metadata: Metadata = {
       "Apply with a short form and CV. Clear hiring steps from apply to selected or rejected.",
     url: CAREERS_PATH,
   },
-};
+});
 
 export default function BecomeATesterPage() {
   return (
     <main className="flex-1">
+      <JsonLd
+        data={pageGraph({
+          path: "/become-a-tester",
+          name: "Careers at TestSync Lab",
+          description: String(metadata.description ?? ""),
+          type: "WebPage",
+          crumbs: [{ name: "Careers", path: "/become-a-tester" }],
+        })}
+      />
       <section className="border-b border-line bg-gradient-to-br from-white via-sky-50 to-blue-100 py-14 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand">

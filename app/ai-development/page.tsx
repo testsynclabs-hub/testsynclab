@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { pageGraph } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
 import {
   BUILD_PATH,
   buildHref,
@@ -11,10 +14,10 @@ import {
   engineerPlans,
 } from "@/lib/offer";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "AI Chatbot, Website & App Development",
   description:
-    "AI chatbots, AI agents, automations, websites, and web/mobile apps — built and QA-tested by one team. Fixed prices from $449 for clients in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia.",
+    "AI chatbots, AI agents, automations, websites, and web/mobile apps, built and QA-tested by one team. Fixed prices from $449 for the USA, UK, Europe, and the Gulf.",
   keywords: [
     "AI chatbot development",
     "AI agent development",
@@ -32,13 +35,13 @@ export const metadata: Metadata = {
       "AI chatbots, agents, websites, and apps — fixed prices, QA-tested before launch.",
     url: `${SITE_URL}${BUILD_PATH}`,
   },
-};
+});
 
 const serviceJsonLd = {
   "@context": "https://schema.org",
   "@type": "Service",
   name: "AI chatbot and software development",
-  provider: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+  provider: { "@type": "Organization", "@id": ORG_ID, name: SITE_NAME, url: SITE_URL },
   areaServed: [
     "United States",
     "United Kingdom",
@@ -65,6 +68,15 @@ const serviceJsonLd = {
 export default function AiDevelopmentPage() {
   return (
     <main className="flex-1">
+      <JsonLd
+        data={pageGraph({
+          path: "/ai-development",
+          name: "AI chatbots & software development",
+          description: String(metadata.description ?? ""),
+          type: "WebPage",
+          crumbs: [{ name: "AI development", path: "/ai-development" }],
+        })}
+      />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}

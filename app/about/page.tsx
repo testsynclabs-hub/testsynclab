@@ -1,4 +1,7 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { pageGraph } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
 import { TrustSignalsLight } from "@/components/founders";
@@ -11,7 +14,7 @@ import {
 } from "@/lib/cta";
 import { futureRoadmap, SITE_LINKEDIN, SITE_NAME, SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "About TestSync Lab | QA, AI & Development Team",
   description:
     "About TestSync Lab — one remote team to test, build, and run your product: QA testing, AI chatbots and development, and AI + human support and sales teams.",
@@ -28,29 +31,20 @@ export const metadata: Metadata = {
       "One remote team to test, build, and run your product — QA, AI chatbots, development, support and sales.",
     url: "/about",
   },
-};
+});
 
-const aboutJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "AboutPage",
-  name: `About ${SITE_NAME}`,
-  url: `${SITE_URL}/about`,
-  description:
-    "TestSync Lab is a remote team for QA testing, AI and software development, and AI-assisted support and sales.",
-  mainEntity: {
-    "@type": "Organization",
-    name: SITE_NAME,
-    url: SITE_URL,
-    sameAs: [SITE_LINKEDIN],
-  },
-};
 
 export default function AboutPage() {
   return (
     <main className="flex-1">
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(aboutJsonLd) }}
+      <JsonLd
+        data={pageGraph({
+          path: "/about",
+          name: "About TestSync Lab",
+          description: String(metadata.description ?? ""),
+          type: "AboutPage",
+          crumbs: [{ name: "About", path: "/about" }],
+        })}
       />
       <section className="border-b border-line bg-gradient-to-br from-white via-sky-50 to-blue-100 py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">

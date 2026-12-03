@@ -4,7 +4,8 @@ import { Reveal } from "@/components/reveal";
 import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
 import type { MarketFaq } from "@/lib/markets";
 import { marketNavChildren } from "@/lib/markets";
-import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { breadcrumbNode, webPageNode } from "@/lib/structured-data";
+import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
 
 type Highlight = { title: string; detail: string };
 
@@ -28,16 +29,19 @@ export function marketJsonLd(options: {
   faqs: readonly MarketFaq[];
 }) {
   const pageUrl = `${SITE_URL}${options.path}`;
+  const placeType = (name: string) =>
+    /^(worldwide|europe|european union|global)$/i.test(name) ? "Place" : "Country";
   const served = Array.isArray(options.areaServedName)
-    ? options.areaServedName.map((name) => ({ "@type": "Country", name }))
-    : { "@type": "Country", name: options.areaServedName };
+    ? options.areaServedName.map((name) => ({ "@type": placeType(name), name }))
+    : { "@type": placeType(options.areaServedName), name: options.areaServedName };
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Service",
+        "@id": `${pageUrl}#service`,
         name: options.serviceName,
-        provider: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+        provider: { "@type": "Organization", "@id": ORG_ID, name: SITE_NAME, url: SITE_URL },
         areaServed: served,
         serviceType: "Software quality assurance",
         description: options.description,
@@ -49,23 +53,12 @@ export function marketJsonLd(options: {
           highPrice: "2799",
         },
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          {
-            "@type": "ListItem",
-            position: 1,
-            name: "Home",
-            item: SITE_URL,
-          },
-          {
-            "@type": "ListItem",
-            position: 2,
-            name: options.serviceName,
-            item: pageUrl,
-          },
-        ],
-      },
+      webPageNode({
+        path: options.path,
+        name: options.serviceName,
+        description: options.description,
+      }),
+      breadcrumbNode([{ name: options.serviceName, path: options.path }]),
       {
         "@type": "FAQPage",
         mainEntity: options.faqs.map((item) => ({

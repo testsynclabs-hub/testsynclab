@@ -1,10 +1,16 @@
 import type { Metadata } from "next";
-import { brandTitle, fitDescription } from "@/lib/seo";
+import {
+  brandTitle,
+  fitDescription,
+  OG_IMAGE_SIZE,
+  ogImageUrl,
+  withSocial,
+} from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BlogCoverImage } from "@/components/blog-cover-image";
 import { FreeQaAuditCta } from "@/components/free-qa-audit-cta";
-import { getBlogCover } from "@/lib/blog-covers";
+import { getBlogCover, hasBlogCover } from "@/lib/blog-covers";
 import { auditHref, consultHref } from "@/lib/cta";
 import {
   blogPostingJsonLd,
@@ -32,8 +38,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!post) return {};
   const path = `/blog/${post.slug}`;
   const cover = getBlogCover(post.slug);
-  const imageUrl = `${SITE_URL}${cover.src}`;
-  return {
+  const ownCover = hasBlogCover(post.slug);
+  // Posts without their own editorial cover share a generic JPG; give their share
+  // card a unique, title-specific image instead.
+  const imageUrl = ownCover
+    ? `${SITE_URL}${cover.src}`
+    : `${SITE_URL}${ogImageUrl(post.title, post.tags[0] ?? "Blog")}`;
+  const imageSize = ownCover ? { width: 1280, height: 720 } : OG_IMAGE_SIZE;
+  return withSocial({
     title: { absolute: brandTitle(post.title) },
     description: fitDescription(post.description),
     keywords: post.keywords,
@@ -44,9 +56,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: post.description,
       url: path,
       publishedTime: post.date,
-      authors: [SITE_NAME],
+      modifiedTime: post.date,
+      section: post.tags[0],
+      authors: [SITE_URL],
       tags: post.tags,
-      images: [{ url: imageUrl, width: 1200, height: 630, alt: post.title }],
+      images: [{ url: imageUrl, ...imageSize, alt: post.title }],
     },
     twitter: {
       card: "summary_large_image",
@@ -54,7 +68,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: post.description,
       images: [imageUrl],
     },
-  };
+  });
 }
 
 export default async function BlogPostPage({ params }: Props) {

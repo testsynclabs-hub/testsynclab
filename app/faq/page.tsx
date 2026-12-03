@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
+import { JsonLd } from "@/components/json-ld";
+import { breadcrumbNode } from "@/lib/structured-data";
+import { withSocial } from "@/lib/seo";
 import { FaqCta, FaqList } from "@/components/faq-list";
 import { faqs } from "@/lib/faq";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withSocial({
   title: "FAQ: Pricing, Services & How We Work",
   description:
     "Answers about TestSync Lab pricing, retainers, free QA audits, AI testing for chatbots and LLM products, and how remote collaboration works.",
   alternates: { canonical: "/faq" },
-};
+});
 
 const faqJsonLd = {
   "@context": "https://schema.org",
@@ -28,6 +31,7 @@ const faqJsonLd = {
 export default function FaqPage() {
   return (
     <main className="flex-1">
+      <JsonLd data={{ "@context": "https://schema.org", ...breadcrumbNode([{ name: "FAQ", path: "/faq" }]) }} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
