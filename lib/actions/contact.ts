@@ -41,7 +41,7 @@ function leadText(fields: LeadFields) {
     `Company: ${fields.company || "—"}`,
     `Website: ${fields.website || "—"}`,
     `Role: ${fields.role || "—"}`,
-    `Next release: ${fields.releaseDate || "—"}`,
+    `Start by: ${fields.releaseDate || "—"}`,
     `Plan: ${fields.plan}`,
     `Need: ${fields.need || "—"}`,
     `Tool: ${fields.tool || "—"}`,
@@ -68,7 +68,7 @@ function leadHtml(fields: LeadFields) {
         ${row("Company", fields.company || "—")}
         ${row("Website", fields.website || "—")}
         ${row("Role", fields.role || "—")}
-        ${row("Next release", fields.releaseDate || "—")}
+        ${row("Start by", fields.releaseDate || "—")}
         ${row("Plan", fields.plan)}
         ${row("Need", fields.need || "—")}
         ${row("Tool", fields.tool || "—")}

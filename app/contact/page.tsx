@@ -90,7 +90,7 @@ export default async function ContactPage({
               ? "Tell us what your support inbox or sales pipeline looks like today — channels, volume, and tools. We reply within 24 hours with what to automate, what needs a person, and the right plan."
               : aiMode
               ? "Share the AI surface (chatbot, RAG, agent), the stack, and the next release date. We will recommend an AI testing sprint or an AI add-on to your QA retainer — or tell you it is not a fit yet."
-              : "Shopify store, game, desktop app, Cypress, Playwright — say it in your own words. We map the need to a package and reply within 24 hours."}
+              : "Testing, an AI chatbot, a website or app, or support, sales and back-office agents — say it in your own words. We map the need to a plan and reply within 24 hours."}
           </p>
           <BookingCta
             source="contact-hero"

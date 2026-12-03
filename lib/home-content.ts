@@ -24,27 +24,27 @@ export const coverageStats = [
 export const engagementSteps = [
   {
     step: "01",
-    title: "Discover & audit",
+    title: "Free call & simple plan",
     detail:
-      "We map product risk, release gates, and the thinnest useful test plan for your next sprint.",
+      "You tell us what you need in plain words. We reply with a plan, a fixed price, and a start date.",
   },
   {
     step: "02",
-    title: "Embed into your cadence",
+    title: "Set up in your tools",
     detail:
-      "Daily/weekly cycles plug into Slack, Jira, and CI — same channels your engineers already live in.",
+      "We work inside your Slack, Jira, helpdesk, CRM, or repo — no new tools to learn, no long contract.",
   },
   {
     step: "03",
-    title: "Execute & report",
+    title: "Deliver & report weekly",
     detail:
-      "Structured findings, reproducible steps, severity, and evidence — ready for triage the same day.",
+      "Bugs, builds, tickets, or booked calls — with a short weekly report you can read in two minutes.",
   },
   {
     step: "04",
-    title: "Improve every release",
+    title: "Improve every month",
     detail:
-      "Regression memory, automation growth, and tighter gates so quality compounds month over month.",
+      "More automation, better scripts, smarter AI — so you get more done each month for the same price.",
   },
 ] as const;
 
@@ -244,23 +244,23 @@ export const productDomains = [
 
 export const engagementModels = [
   {
-    title: "Monthly retainer",
+    title: "Monthly plans",
     detail:
-      "Basic, Growth, or Scale — ~40 QA hours every week, month-to-month. The default for teams that ship weekly.",
-    href: "/pricing",
-    cta: "See packages",
+      "QA, support, sales, or a dedicated agent by role — part-time from $449/month, month-to-month.",
+    href: "/hire-remote-agents",
+    cta: "See roles & plans",
   },
   {
-    title: "AI testing sprint",
+    title: "Fixed-price projects",
     detail:
-      "Scoped QA for chatbots, RAG, and LLM features — golden set, jailbreak checks, then optional add-on.",
-    href: "/ai",
-    cta: "AI testing lane",
+      "AI chatbots, AI agents, websites, and app MVPs — one clear price and a delivery date, QA included.",
+    href: "/ai-development",
+    cta: "See what we build",
   },
   {
-    title: "Enterprise pod",
+    title: "Dedicated team",
     detail:
-      "Multi-app coverage, custom SLAs, extra capacity. Scoped after the free audit — no surprise line items.",
+      "Several roles working as one team — QA, developers, support, and sales. Custom scope, 10% team discount.",
     href: "/contact?plan=enterprise&source=home-engagement",
     cta: "Talk scope",
   },
