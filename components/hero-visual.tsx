@@ -3,12 +3,13 @@
 import { useEffect, useState } from "react";
 
 const contexts = [
-  "web apps",
-  "mobile builds",
-  "API contracts",
-  "checkout flows",
-  "release trains",
-  "CI gates",
+  "web & mobile testing",
+  "AI chatbots",
+  "websites & apps",
+  "support desks",
+  "sales outreach",
+  "MIS & reporting",
+  "collections",
 ] as const;
 
 export function HeroVisual() {
@@ -50,7 +51,7 @@ export function HeroVisual() {
             {contexts.map((item, itemIndex) => (
               <span
                 key={item}
-                className={`col-start-1 row-start-1 transition-all duration-300 ${
+                className={`col-start-1 row-start-1 whitespace-nowrap transition-all duration-300 ${
                   itemIndex === index
                     ? "translate-y-0 opacity-100"
                     : "pointer-events-none translate-y-3 opacity-0"
@@ -61,7 +62,7 @@ export function HeroVisual() {
               </span>
             ))}
             <span className="invisible col-start-1 row-start-1 whitespace-nowrap">
-              checkout flows
+              web & mobile testing
             </span>
           </span>
         </div>

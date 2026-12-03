@@ -392,8 +392,7 @@ export default function HomePage() {
                 How we run with your team
               </h2>
               <p className="mt-4 text-lg text-muted">
-                From first audit to compounding release quality — transparent
-                every step.
+                Simple from the first call — and transparent every week.
               </p>
             </div>
           </Reveal>
@@ -553,11 +552,11 @@ export default function HomePage() {
                 id="models-heading"
                 className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
               >
-                Engagement models
+                Three ways to work with us
               </h2>
               <p className="mt-4 text-lg text-muted">
-                Three ways to buy — retainers, an AI sprint, or an enterprise
-                pod. No ownership-model theater.
+                Monthly plans, fixed-price projects, or a dedicated team. No
+                long contracts.
               </p>
             </div>
           </Reveal>

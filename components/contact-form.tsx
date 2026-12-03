@@ -286,13 +286,13 @@ export function ContactForm({
               htmlFor="releaseDate"
               className="mb-1.5 block text-sm font-semibold text-slate-700"
             >
-              Next release date
+              When do you need to start?
             </label>
             <input
               id="releaseDate"
               name="releaseDate"
               type="text"
-              placeholder="e.g. Oct 3 or this sprint"
+              placeholder="e.g. next week, Jan 10, or ASAP"
               className={inputClassName}
             />
           </div>
@@ -367,7 +367,7 @@ export function ContactForm({
             placeholder={
               aiMode
                 ? "Chatbot / RAG / agent, stack, and failure modes that worry you..."
-                : "Shopify discount code, iOS onboarding, a Windows installer, a game crash, or Cypress login — say it in your words."
+                : "e.g. test our app before launch, build a WhatsApp chatbot, 2 support agents for our Shopify store, or a CSM for US hours — say it in your own words."
             }
             className={`${inputClassName} resize-y`}
           />
