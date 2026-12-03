@@ -1,6 +1,7 @@
 "use server";
 
 import nodemailer from "nodemailer";
+import { leadAlertText, sendWhatsAppAlert } from "@/lib/whatsapp-alert";
 import type { ContactState } from "@/lib/contact-state";
 import {
   clampText,
@@ -366,6 +367,11 @@ export async function submitContact(
     );
   }
 
+  // WhatsApp alert runs alongside email delivery (best-effort, never blocks success).
+  const leadAlert = sendWhatsAppAlert(
+    leadAlertText({ plan, need, source, company }),
+  ).catch(() => undefined);
+
   const attempts = [
     { name: "smtp", send: sendViaSmtp },
     { name: "resend", send: sendViaResend },
@@ -381,6 +387,7 @@ export async function submitContact(
           to: leadMailTargets().all,
         });
         await sendConfirmation(fields);
+        await leadAlert;
         return { status: "success" };
       }
     } catch (error) {
@@ -388,6 +395,7 @@ export async function submitContact(
     }
   }
 
+  await leadAlert;
   console.error("Lead NOT emailed", {
     name,
     email,
