@@ -7,7 +7,7 @@ import { allRoles, ROLES_PATH, roleFaqs, roleGroups, roleHref } from "@/lib/role
 export const metadata: Metadata = {
   title: "Hire Remote Agents: Support, Sales & MIS",
   description:
-    "Hire trained remote agents by role: customer support, phone support, customer success managers (CSM), collections & accounts receivable, SDRs, appointment setters, marketing assistants, MIS executives, virtual assistants, QA testers, and developers. Part-time from $449/mo, month-to-month.",
+    "Hire trained remote agents by role: support, CSM, collections, SDRs, appointment setters, MIS, VAs, QA testers and developers. From $449/mo, month-to-month.",
   keywords: [
     ...allRoles.map((role) => role.searchName),
     "hire remote agents",

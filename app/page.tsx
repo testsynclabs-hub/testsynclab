@@ -33,12 +33,13 @@ import {
 import { auditHref, consultHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
 import { clientNeeds, needContactHref } from "@/lib/client-guide";
 import { faqs } from "@/lib/faq";
-import { SITE_EMAIL, SITE_NAME, SITE_TITLE, SITE_DESCRIPTION } from "@/lib/site";
+import { SITE_EMAIL, SITE_NAME, SITE_TITLE } from "@/lib/site";
 import { cityMarkets, countryMarkets, outsourcedQa, qaAgency } from "@/lib/markets";
 
 export const metadata: Metadata = {
   title: { absolute: SITE_TITLE },
-  description: SITE_DESCRIPTION,
+  description:
+    "QA testing, AI chatbots, websites & apps, and remote support and sales teams for the USA, UK, Europe, UAE & Saudi. Starter plans from $449/mo.",
   keywords: [
     "remote QA agency USA",
     "QA services UK",
