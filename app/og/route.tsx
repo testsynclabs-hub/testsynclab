@@ -8,8 +8,19 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
  */
 const size = { width: 1200, height: 630 };
 
+/**
+ * Strict allow-list: letters, digits, spaces and plain punctuation only.
+ * No markup-significant characters (< > & " ' ` = { } \\) ever reach the
+ * image renderer, so request input cannot inject SVG/HTML into Satori output.
+ */
+const UNSAFE = /[^A-Za-z0-9 .,:;!?()$%+#@/|·–—-]/g;
+
 function clean(value: string | null, max: number, fallback: string): string {
-  const text = (value ?? "").replace(/\s+/g, " ").trim();
+  const text = (value ?? "")
+    .normalize("NFKC")
+    .replace(/\s+/g, " ")
+    .replace(UNSAFE, "")
+    .trim();
   if (!text) return fallback;
   return text.length > max ? `${text.slice(0, max - 1).trimEnd()}…` : text;
 }
