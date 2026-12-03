@@ -148,6 +148,97 @@ const plan = {
 
 export const growthLandings: GrowthLanding[] = [
   {
+    slug: "qa-release-check",
+    path: "/qa-release-check",
+    title: "1-Week QA Release Check — $449 Fixed | TestSync Lab",
+    description:
+      "One week of senior QA on your web or mobile app before release: real devices, a prioritized bug report with screen recordings, and a walkthrough call. $449 fixed price.",
+    keywords: [
+      "QA release check",
+      "pre-release testing service",
+      "one week QA audit",
+      "app testing before launch",
+      "fixed price software testing",
+      "UAT testing service",
+    ],
+    eyebrow: "Fixed-price QA",
+    h1: "1-Week QA Release Check — $449 fixed",
+    intro:
+      "Before your next release, our senior testers spend one week on your web or mobile app. You get a prioritized bug report with steps, screenshots, and screen recordings — and a 20-minute walkthrough. No contract, no monthly commitment.",
+    highlightsHeading: "What you get in one week",
+    highlights: [
+      {
+        title: "Day 1: your top journeys mapped",
+        detail: "Sign-up, login, checkout, payments, and the 5 flows your users depend on most — agreed with you on a short call.",
+      },
+      {
+        title: "Days 2–4: tested on real devices",
+        detail: "iPhone, Android, and desktop browsers. Edge cases included: slow networks, back buttons, coupons, time zones, and form validation.",
+      },
+      {
+        title: "Day 5: report and walkthrough",
+        detail: "Every bug logged in your Jira, Linear, or a shared sheet — with steps to reproduce, severity, and a video. Then a 20-minute call to go through it.",
+      },
+      {
+        title: "Only what a real user would do",
+        detail: "We test through the app like your customers do, on staging or production with your permission. No security scans or load tests unless agreed in writing.",
+      },
+      {
+        title: "Risk-free first week",
+        detail: "If the report isn't useful, tell us. Month-to-month afterwards, never a lock-in.",
+      },
+      {
+        title: "NDA on day one",
+        detail: "Least-privilege test accounts, your data stays in your tools, and access is removed when we finish.",
+      },
+    ],
+    plans: [
+      {
+        name: "1-Week Release Check",
+        price: "$449",
+        note: "fixed",
+        detail: "One app or website, 5 key journeys, real devices, bug report with videos, walkthrough call.",
+        href: c("release-check", "release-check"),
+      },
+      {
+        name: "Monthly QA after that",
+        price: "$999",
+        note: "/mo",
+        detail: "Keep the same testers on every release — regression checks and new features.",
+        href: c("basic", "release-check"),
+      },
+    ],
+    faqs: [
+      {
+        question: "What does a bug report look like?",
+        answer:
+          "Each issue has a short title, the device and browser, numbered steps to reproduce, expected vs actual result, severity (critical, major, minor), and a screenshot or screen recording.",
+      },
+      {
+        question: "Do you need access to our code?",
+        answer: "No. We test the app the way your users do. A staging link and test accounts are enough.",
+      },
+      {
+        question: "Can you test both iOS and Android?",
+        answer: "Yes. Send a TestFlight or Play Console internal test link, or a production build.",
+      },
+      {
+        question: "What happens after the week?",
+        answer: "Nothing, unless you want more. Many teams keep us on a monthly plan to check every release.",
+      },
+    ],
+    related: [
+      { href: "/mobile-app-testing", label: "Mobile app testing" },
+      { href: "/uat-testing-services", label: "UAT testing" },
+      { href: "/pricing", label: "All QA plans" },
+    ],
+    cta: { href: c("release-check", "release-check-hero"), label: "Book a release check" },
+    closing: "Tell us what you are shipping and when. We reply within one business day with a start date.",
+    serviceName: "1-Week QA Release Check",
+    serviceType: "Software testing",
+    areaServed: GLOBAL,
+  },
+  {
     slug: "ai-chatbot-development",
     path: "/ai-chatbot-development",
     title: "AI Chatbot Development Company | Custom Chatbots from $449 | TestSync Lab",
