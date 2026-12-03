@@ -87,7 +87,11 @@ export function ContactForm({
         return { ...result, redirectTo: href };
       }
 
-      // Fallback only if server mail is not configured / fails.
+      // Fallback only if server mail is not configured / fails — never when the
+      // server rejected the request (validation, rate limit, foreign origin).
+      if (result.status !== "delivery") {
+        return result;
+      }
       try {
         if (await sendLeadFromBrowser(fields)) {
           return { status: "success", redirectTo: href };

@@ -145,18 +145,18 @@ export function CareersForm({ source = "become-a-tester" }: CareersFormProps) {
       }
 
       if (!cv) {
-        setFileError("Please attach your CV (PDF or Word, up to 10 MB).");
+        setFileError("Please attach your CV (PDF or Word, up to 3.5 MB).");
         return {
           status: "validation",
-          message: "Please attach your CV (PDF or Word, up to 10 MB).",
+          message: "Please attach your CV (PDF or Word, up to 3.5 MB).",
           values: nextValues,
         };
       }
       if (!isAllowedCvFile(cv) || cv.size > CV_MAX_BYTES) {
-        setFileError("CV must be PDF or Word (.doc/.docx) and under 10 MB.");
+        setFileError("CV must be PDF or Word (.doc/.docx) and under 3.5 MB.");
         return {
           status: "validation",
-          message: "CV must be PDF or Word (.doc/.docx) and under 10 MB.",
+          message: "CV must be PDF or Word (.doc/.docx) and under 3.5 MB.",
           values: nextValues,
         };
       }
@@ -193,6 +193,11 @@ export function CareersForm({ source = "become-a-tester" }: CareersFormProps) {
       // FormSubmit AJAX often returns success while dropping the file.
       try {
         const serverResult = await submitCareer(_prev, serverData);
+        // Server rejected the request (bad CV, rate limit, foreign origin):
+        // do not route around it through the browser fallback.
+        if (serverResult.status === "validation") {
+          return { ...serverResult, values: nextValues };
+        }
         if (serverResult.status === "success" && serverResult.cvAttached) {
           trackCareerSubmit({ source: fields.source });
           return { ...serverResult, values: nextValues };
@@ -481,7 +486,7 @@ export function CareersForm({ source = "become-a-tester" }: CareersFormProps) {
                 setFileError(
                   file.size === 0
                     ? "That file looks empty. Choose a real PDF or Word CV."
-                    : "CV must be PDF or Word (.doc/.docx) and under 10 MB.",
+                    : "CV must be PDF or Word (.doc/.docx) and under 3.5 MB.",
                 );
                 event.target.value = "";
                 setCvFile(null);

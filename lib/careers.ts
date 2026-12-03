@@ -1,6 +1,7 @@
 export const CAREERS_PATH = "/become-a-tester" as const;
 
-export const CV_MAX_BYTES = 10 * 1024 * 1024; // 10 MB
+/** Every CV is checked on the server, so the cap stays under the 4 MB server-action body limit. */
+export const CV_MAX_BYTES = 3.5 * 1024 * 1024; // 3.5 MB
 /** Prefer smaller uploads for reliable email delivery through serverless limits. */
 export const CV_SERVER_SAFE_BYTES = 3.5 * 1024 * 1024;
 
