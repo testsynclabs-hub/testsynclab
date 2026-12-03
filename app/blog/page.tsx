@@ -7,7 +7,7 @@ import { auditHref } from "@/lib/cta";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "QA Blog",
+  title: "Blog: QA, AI Chatbots & Outsourcing Guides",
   description:
     "SEO-ready playbooks for product teams — free QA audits, Playwright, retainers vs hiring, and practical AI features. Every article leads to a next step.",
   keywords: [

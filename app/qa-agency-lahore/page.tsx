@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import { MarketLanding, marketJsonLd } from "@/components/market-landing";
 import { getRankLanding } from "@/lib/rank-landings";
 import { SITE_EMAIL, SITE_NAME, SITE_URL } from "@/lib/site";
+import { fitTitle, fitDescription } from "@/lib/seo";
 
 const landing = getRankLanding("qa-agency-lahore")!;
 
 export const metadata: Metadata = {
-  title: { absolute: landing.title },
-  description: landing.description,
+  title: { absolute: fitTitle(landing.title) },
+  description: fitDescription(landing.description),
   keywords: [...landing.keywords],
   alternates: { canonical: landing.path },
   openGraph: {

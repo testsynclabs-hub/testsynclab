@@ -38,9 +38,9 @@ export async function generateMetadata({
   }
 
   return {
-    title: "Book a Free QA Audit",
+    title: "Contact Us | Free Consultation",
     description:
-      "Request a free software QA audit from TestSync Lab. Manual, API, and automation retainers from $449/mo for product teams worldwide.",
+      "Book a free consultation with TestSync Lab: QA testing, AI chatbots, development, support and sales teams. Starter plans from $449/mo.",
     alternates: { canonical: "/contact" },
   };
 }

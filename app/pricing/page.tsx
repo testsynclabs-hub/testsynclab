@@ -10,7 +10,7 @@ import { packageNeedMap } from "@/lib/client-guide";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "QA Testing Pricing | Monthly Plans from $449",
+  title: "Pricing: QA, AI & Support Plans from $449",
   description:
     "QA testing pricing: Starter $449 (~15h/week), Basic $999, Growth $1,899, Scale $2,799 (~40h/week each). Risk-free first week, month-to-month. AI support & sales teams from $99/mo.",
   keywords: [

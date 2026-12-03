@@ -12,7 +12,7 @@ import {
 } from "@/lib/offer";
 
 export const metadata: Metadata = {
-  title: "AI Chatbot & Software Development | AI Agents, Websites & Apps",
+  title: "AI Chatbot, Website & App Development",
   description:
     "AI chatbots, AI agents, automations, websites, and web/mobile apps — built and QA-tested by one team. Fixed prices from $449 for clients in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia.",
   keywords: [

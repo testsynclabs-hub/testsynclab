@@ -7,7 +7,7 @@ import { SITE_EMAIL, SITE_NAME } from "@/lib/site";
 export const maxDuration = 30;
 
 export const metadata: Metadata = {
-  title: "Careers | QA Testers, Support Agents & Sales Assistants",
+  title: "Careers: QA Testers, Support & Sales Agents",
   description:
     `Apply to join ${SITE_NAME} as a QA tester, customer support agent, or sales assistant. Short form + CV. Process: Apply → Initial call → Final interview → Selected or rejected.`,
   alternates: { canonical: CAREERS_PATH },

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { brandTitle, fitDescription } from "@/lib/seo";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { BlogCoverImage } from "@/components/blog-cover-image";
@@ -33,8 +34,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const cover = getBlogCover(post.slug);
   const imageUrl = `${SITE_URL}${cover.src}`;
   return {
-    title: post.title,
-    description: post.description,
+    title: { absolute: brandTitle(post.title) },
+    description: fitDescription(post.description),
     keywords: post.keywords,
     alternates: { canonical: path },
     openGraph: {

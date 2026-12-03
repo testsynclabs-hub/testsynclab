@@ -17,7 +17,7 @@ import {
 } from "@/lib/support-sales";
 
 export const metadata: Metadata = {
-  title: "AI Customer Support & Sales Teams | AI Chatbot + Human Agents",
+  title: "AI Customer Support & Sales Teams from $449",
   description:
     "AI chat assistants, outsourced customer support agents, and AI-powered sales assistants for teams in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia. From $99/mo, month-to-month.",
   keywords: [
