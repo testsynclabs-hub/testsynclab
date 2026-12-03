@@ -5,7 +5,7 @@ import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { allRoles, ROLES_PATH, roleFaqs, roleGroups, roleHref } from "@/lib/roles";
 
 export const metadata: Metadata = {
-  title: "Hire Remote Agents by Role | Support, CSM, Collections, SDR, MIS from $449/mo",
+  title: "Hire Remote Agents: Support, Sales & MIS",
   description:
     "Hire trained remote agents by role: customer support, phone support, customer success managers (CSM), collections & accounts receivable, SDRs, appointment setters, marketing assistants, MIS executives, virtual assistants, QA testers, and developers. Part-time from $449/mo, month-to-month.",
   keywords: [

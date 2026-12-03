@@ -6,7 +6,7 @@ export const SITE_LINKEDIN =
   "https://www.linkedin.com/company/testsync-lab/" as const;
 
 export const SITE_TITLE =
-  "TestSync Lab | QA Testing, AI Chatbots & Development — USA, UK, Europe, UAE" as const;
+  "TestSync Lab | QA, AI Chatbots & Remote Teams from $449" as const;
 
 export const SITE_DESCRIPTION =
   "TestSync Lab tests, builds, and runs software for teams in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia: QA testing from $449/mo, AI chatbots and agents, websites and apps, and AI + human support and sales teams. Senior QA engineers, fixed prices, risk-free first week." as const;

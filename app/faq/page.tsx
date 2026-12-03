@@ -4,7 +4,7 @@ import { faqs } from "@/lib/faq";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "FAQ",
+  title: "FAQ: Pricing, Services & How We Work",
   description:
     "Answers about TestSync Lab pricing, retainers, free QA audits, AI testing for chatbots and LLM products, and how remote collaboration works.",
   alternates: { canonical: "/faq" },

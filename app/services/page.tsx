@@ -10,7 +10,7 @@ import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
 import { services } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Services | QA Testing, AI Chatbot Development & Support Teams",
+  title: "Services: QA, AI Chatbots & Support Teams",
   description:
     "All TestSync Lab services: software testing & QA (manual, API, Playwright, performance), AI chatbots, AI agents and app development, and AI + human customer support and sales teams. Starter plans from $449.",
   keywords: [

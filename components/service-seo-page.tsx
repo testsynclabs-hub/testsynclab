@@ -3,11 +3,12 @@ import type { Metadata } from "next";
 import { Reveal } from "@/components/reveal";
 import type { GrowthLanding } from "@/lib/growth-landings";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { fitDescription, fitTitle } from "@/lib/seo";
 
 export function serviceSeoMetadata(landing: GrowthLanding): Metadata {
   return {
-    title: { absolute: landing.title },
-    description: landing.description,
+    title: { absolute: fitTitle(landing.title) },
+    description: fitDescription(landing.description),
     keywords: [...landing.keywords],
     alternates: { canonical: landing.path },
     openGraph: {
