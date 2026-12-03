@@ -35,7 +35,9 @@ export const OG_IMAGE_SIZE = { width: 1200, height: 630 } as const;
 
 /** Headline used on the generated share image: the title without " | brand" style suffixes. */
 export function ogHeadline(title: string): string {
-  const head = title.split(" | ")[0]?.trim() || title.trim();
+  const head = (title.split(" | ")[0]?.trim() || title.trim())
+    .replace(/&/g, "and")
+    .replace(/[<>"'`=\\{}]/g, "");
   return head.length > 110 ? `${head.slice(0, 107).trimEnd()}…` : head;
 }
 
