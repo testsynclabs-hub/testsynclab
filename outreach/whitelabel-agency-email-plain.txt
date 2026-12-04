@@ -20,7 +20,7 @@ TestSync Lab is a remote QA team. We work white-label with software houses and p
 
 One line: you keep the client — we handle QA under your delivery.
 
-Retainers from $999/mo. NDA-friendly. No deck required.
+First client release QA'd free so you can judge the report. Overflow QA from $999/mo after that. NDA-friendly. No deck required.
 
 If this would help on a current client build or retainer, just reply “interested” and I’ll share a short intro.
 
@@ -28,7 +28,7 @@ Best,
 TestSync Lab
 TestSync Lab · info@testsynclab.com
 https://www.testsynclab.com
-White-label QA retainers from $999/mo
+Test · Build · Run — white-label QA from $999/mo
 
 ---
 Privacy: https://www.testsynclab.com/privacy

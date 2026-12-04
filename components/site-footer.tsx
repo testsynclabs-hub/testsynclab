@@ -55,6 +55,7 @@ const companyLinks = [
   { href: "/about", label: "About" },
   { href: "/portfolio", label: "Portfolio" },
   { href: "/blog", label: "Blog" },
+  { href: "/tools", label: "Free tools" },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "Contact" },
   { href: "/become-a-tester", label: "Careers / Join us" },
