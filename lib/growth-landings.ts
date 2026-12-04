@@ -228,7 +228,7 @@ export const growthLandings: GrowthLanding[] = [
       },
     ],
     related: [
-      { href: "/sample-bug-report", label: "See a sample bug report" },
+      { href: "/sample-bug-report", label: "See our sample work" },
       { href: "/mobile-app-testing", label: "Mobile app testing" },
       { href: "/uat-testing-services", label: "UAT testing" },
       { href: "/pricing", label: "All QA plans" },
