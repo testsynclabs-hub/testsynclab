@@ -185,7 +185,7 @@ export const growthLandings: GrowthLanding[] = [
       },
       {
         title: "Risk-free first week",
-        detail: "If the report isn't useful, tell us. Month-to-month afterwards, never a lock-in.",
+        detail: "Pay only if the report is useful. Month-to-month afterwards, never a lock-in.",
       },
       {
         title: "NDA on day one",
@@ -212,7 +212,7 @@ export const growthLandings: GrowthLanding[] = [
       {
         question: "What does a bug report look like?",
         answer:
-          "Each issue has a short title, the device and browser, numbered steps to reproduce, expected vs actual result, severity (critical, major, minor), and a screenshot or screen recording.",
+          "Each issue has a short title, the device and browser, numbered steps to reproduce, expected vs actual result, severity (critical, major, minor), and a screenshot or screen recording. See a sample at testsynclab.com/sample-bug-report.",
       },
       {
         question: "Do you need access to our code?",
@@ -228,6 +228,7 @@ export const growthLandings: GrowthLanding[] = [
       },
     ],
     related: [
+      { href: "/sample-bug-report", label: "See a sample bug report" },
       { href: "/mobile-app-testing", label: "Mobile app testing" },
       { href: "/uat-testing-services", label: "UAT testing" },
       { href: "/pricing", label: "All QA plans" },
