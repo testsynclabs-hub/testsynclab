@@ -279,8 +279,8 @@ export async function submitCareer(
     };
   }
 
-  const honeypot = asString(formData.get("company_website"));
-  if (honeypot) return { status: "success" };
+  // Spam trap filled: still deliver (tagged) so an autofilled real applicant is never lost.
+  const suspected = Boolean(asString(formData.get("tsl_trap_field")));
 
   const limited = rateLimit(await clientKey("career"), 6, 60 * 60 * 1000);
   if (!limited.ok) {
@@ -364,7 +364,7 @@ export async function submitCareer(
     cvName: cv.name.slice(0, 120),
   };
 
-  const subject = `[TestSync Lab] New tester applied: ${name} (${interest})`;
+  const subject = `${suspected ? "[Possible spam] " : ""}[TestSync Lab] New tester applied: ${name} (${interest})`;
   const text = careerText(fields);
   const html = careerHtml(fields);
 

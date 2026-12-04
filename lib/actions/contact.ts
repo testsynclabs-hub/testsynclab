@@ -310,10 +310,8 @@ export async function submitContact(
     };
   }
 
-  const honeypot = asString(formData.get("company_website"));
-  if (honeypot) {
-    return { status: "success" };
-  }
+  // Spam trap filled: still deliver (tagged) so an autofilled real lead is never lost.
+  const suspected = Boolean(asString(formData.get("tsl_trap_field")));
 
   const limited = rateLimit(await clientKey("contact"), 8, 60 * 60 * 1000);
   if (!limited.ok) {
@@ -352,7 +350,7 @@ export async function submitContact(
     tool,
     message,
   };
-  const subject = `New lead (${plan}): ${name}${company ? ` @ ${company}` : ""}`;
+  const subject = `${suspected ? "[Possible spam] " : ""}New lead (${plan}): ${name}${company ? ` @ ${company}` : ""}`;
   const text = leadText(fields);
   const html = leadHtml(fields);
 
@@ -389,7 +387,7 @@ export async function submitContact(
           email,
           to: leadMailTargets().all,
         });
-        await sendConfirmation(fields);
+        if (!suspected) await sendConfirmation(fields);
         await leadAlert;
         return { status: "success" };
       }
