@@ -50,13 +50,6 @@ export function ContactForm({
   const needHint = explainNeed(selectedNeed);
   const [state, formAction, pending] = useActionState<ContactState, FormData>(
     async (prev, formData) => {
-      if (asString(formData.get("company_website"))) {
-        return {
-          status: "success",
-          redirectTo: thanksUrl(plan, source || "direct"),
-        };
-      }
-
       const fields = {
         name: asString(formData.get("name")),
         email: asString(formData.get("email")),
@@ -145,14 +138,19 @@ export function ContactForm({
     >
       <input type="hidden" name="plan" value={plan} />
       <input type="hidden" name="source" value={source} />
-      <div className="absolute -left-[9999px]" aria-hidden="true">
-        <label htmlFor="company_website">Company website</label>
+      {/* Spam trap. Name/label deliberately match nothing browsers autofill
+          (mobile autofill filled the old "company_website" trap and dropped real leads). */}
+      <div className="absolute -left-[9999px] h-0 w-0 overflow-hidden" aria-hidden="true">
+        <label htmlFor="tsl_trap_field">Leave this field empty</label>
         <input
-          id="company_website"
-          name="company_website"
+          id="tsl_trap_field"
+          name="tsl_trap_field"
           type="text"
           tabIndex={-1}
-          autoComplete="off"
+          autoComplete="new-password"
+          data-1p-ignore
+          data-lpignore="true"
+          defaultValue=""
         />
       </div>
 
