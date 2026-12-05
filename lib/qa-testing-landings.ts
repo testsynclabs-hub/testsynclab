@@ -878,72 +878,164 @@ export const qaTestingLandings: RankLanding[] = [
     serviceName: "Continuous testing services",
   },
   {
-    slug: "accessibility-testing-services",
-    path: "/accessibility-testing-services",
-    navLabel: "Accessibility testing services",
-    navDescription: "Practical a11y checks — keyboard, labels, contrast.",
-    eyebrow: "Accessibility QA",
-    h1: "Accessibility testing services for practical SaaS a11y",
-    title: "Accessibility Testing Services | a11y QA Checks | TestSync Lab",
+    slug: "security-testing-services",
+    path: "/security-testing-services",
+    navLabel: "Security testing services",
+    navDescription: "OWASP Top 10 checks for web apps, APIs and stores.",
+    eyebrow: "Security testing",
+    h1: "Security testing for web apps, APIs and online stores",
+    title: "Security Testing Services | OWASP Web & API Testing | TestSync Lab",
     description:
-      "Accessibility testing services for SaaS — practical a11y QA for keyboard, labels, contrast, and critical journeys. Scoped in retainers or audits. Free consult.",
+      "Web and API security testing against the OWASP Top 10: login, access control, data exposure and common vulnerabilities. Clear findings and fixes. Formal pen tests scoped on request.",
     keywords: [
-      "accessibility testing services",
-      "a11y testing services",
-      "WCAG testing services",
-      "accessibility QA",
-      "hire accessibility testers",
+      "security testing services",
+      "web application security testing",
+      "API security testing",
+      "OWASP top 10 testing",
+      "vulnerability assessment",
+      "penetration testing services",
     ],
     intro:
-      "Accessibility testing services catch keyboard traps, missing labels, and contrast issues before customers (and auditors) do. TestSync Lab offers practical a11y QA — not theater PDFs — scoped inside retainers or focused audits for US and global SaaS teams. We are honest: deep legal WCAG certification programs are scoped separately from Basic.",
+      "Before attackers or a customer\u2019s security review find a weakness, we look for it. We test your web app, store or API against the OWASP Top 10 and the most common real-world issues: broken login and sessions, users seeing other users\u2019 data, injection, exposed secrets and outdated components. You get a clear list of what we found, how serious each issue is and how to fix it, and we retest after your fixes.",
     highlights: [
       {
-        title: "Practical a11y on money paths",
+        title: "OWASP-based checks",
         detail:
-          "Keyboard, focus, labels, contrast spot checks on journeys that matter.",
+          "Authentication, sessions, access control, input handling, security headers and data exposure, tested by hand with standard tools such as Burp Suite and OWASP ZAP.",
       },
       {
-        title: "Actionable fixes",
+        title: "APIs included",
         detail:
-          "Defects engineers can implement — not abstract audit theater.",
+          "REST and GraphQL endpoints tested for broken object-level authorisation, missing rate limits and leaking data, following the OWASP API Top 10.",
       },
       {
-        title: "Pairs with functional QA",
+        title: "Findings developers can act on",
         detail:
-          "a11y sits beside functional/E2E in the same product understanding.",
+          "Each issue comes with steps to reproduce, impact, severity and a suggested fix. We retest once your fixes are in.",
       },
     ],
     pains: [
       {
-        title: "Accessibility left to the end",
+        title: "One user can see another\u2019s data",
         detail:
-          "Late a11y findings slip launches. Bake checks into the retainer cadence.",
+          "Changing an ID in a URL or API call is still one of the most common serious flaws. We check every role and object we can reach.",
       },
       {
-        title: "Auto-scanner only",
+        title: "Security questionnaires from customers",
         detail:
-          "Tools help; human keyboard/journeys still catch real blockers.",
+          "Bigger customers ask what testing you do. A recent, documented security test gives you a straight answer.",
       },
       {
-        title: "Overclaiming certification",
+        title: "Fast releases, no security check",
         detail:
-          "We do not sell fake “fully WCAG certified” stamps. We sell useful finding quality.",
+          "Add security checks to your normal QA cycle so new features don\u2019t quietly open new holes.",
       },
     ],
     faqs: [
       {
-        question: "Full WCAG audit certification?",
+        question: "Is this a full penetration test?",
         answer:
-          "Ask on the audit form. Default offer is practical a11y QA inside product testing; formal audit programs are scoped as custom/Enterprise.",
+          "Our standard offer is hands-on security testing of your web app or API against OWASP. If you need a formal, certified penetration test for compliance (for example SOC 2, ISO 27001 or PCI DSS), tell us and we\u2019ll scope it separately.",
       },
       {
-        question: "Included in Basic?",
+        question: "Do you test production?",
         answer:
-          "Light a11y spot checks can sit in exploratory work. Deeper a11y passes are scoped explicitly.",
+          "We prefer a staging copy of your app. We only test systems you own, with written permission and an agreed scope, test window and contact person.",
       },
+      {
+        question: "What does it cost?",
+        answer:
+          "It depends on the size of the app and the number of roles and endpoints. Send us the scope at /contact and we\u2019ll reply with a fixed quote.",
+      },
+      {
+        question: "Can you also do functional and accessibility testing?",
+        answer:
+          "Yes. Many clients combine security, functional QA and accessibility testing in one plan, starting from $449/mo.",
+      },
+    ],
+    areaServedName: [...NA],
+    serviceName: "Security testing services",
+  },
+  {
+    slug: "accessibility-testing-services",
+    path: "/accessibility-testing-services",
+    navLabel: "Accessibility testing services",
+    navDescription: "WCAG 2.2 AA audits with real screen readers and keyboards.",
+    eyebrow: "Accessibility testing",
+    h1: "Accessibility testing for online stores and web apps",
+    title: "Accessibility Testing Services | WCAG 2.2 AA Audits | TestSync Lab",
+    description:
+      "Accessibility testing by real testers using screen readers and keyboards. WCAG 2.2 AA audits for e-commerce and SaaS, with clear fixes for developers. Free short report to start.",
+    keywords: [
+      "accessibility testing services",
+      "WCAG 2.2 audit",
+      "website accessibility audit",
+      "ecommerce accessibility testing",
+      "ADA website accessibility testing",
+      "screen reader testing",
+      "a11y testing services",
+    ],
+    intro:
+      "Can someone who uses a screen reader or only a keyboard find a product, add it to the bag and check out on your site? We test that by hand with NVDA and VoiceOver against WCAG 2.2 AA, then give your developers a prioritised list of what to fix and how. It helps you meet the ADA (US), the Equality Act (UK), the DDA (Australia) and the AODA (Canada), and it usually makes the site easier for everyone.",
+    highlights: [
+      {
+        title: "Real assistive technology",
+        detail:
+          "Manual testing with NVDA, VoiceOver (macOS and iOS) and keyboard-only, not just an automated scanner.",
+      },
+      {
+        title: "The pages that make money",
+        detail:
+          "Home, navigation and search, product, bag, checkout, sign-in and account: the journeys where barriers cost sales.",
+      },
+      {
+        title: "Fixes your developers can use",
+        detail:
+          "Every issue has where it is, who it affects, the WCAG reference, a severity and a suggested fix. We can retest or make the fixes too.",
+      },
+    ],
+    pains: [
+      {
+        title: "\u201cAdd to bag\u201d you can\u2019t reach",
+        detail:
+          "Custom buttons that a keyboard can\u2019t focus or a screen reader can\u2019t announce stop purchases. We find these first.",
+      },
+      {
+        title: "Overlays don\u2019t fix the code",
+        detail:
+          "Accessibility widgets can\u2019t add missing labels or keyboard support to your components. An independent manual check shows what\u2019s really there.",
+      },
+      {
+        title: "Forms and checkout",
+        detail:
+          "Labels not linked to fields, errors that aren\u2019t announced and blocked autofill make checkout hard for many shoppers.",
+      },
+    ],
+    faqs: [
       {
         question: "How do we start?",
-        answer: "/contact — mention accessibility goals up front.",
+        answer:
+          "Run our free accessibility checker at /tools/accessibility-checker for an instant score, then ask for a free manual review of your homepage and one key journey at /contact. No commitment.",
+      },
+      {
+        question: "What does a full audit cost?",
+        answer:
+          "A one-off audit of up to 10 pages or flows, with a full report and one retest after your fixes, starts at $699. Ongoing accessibility checks on each release fit our QA plans from $449/mo.",
+      },
+      {
+        question: "Which standard do you test against?",
+        answer:
+          "WCAG 2.2 Level AA, the standard behind most accessibility laws and settlements. We note which success criterion each issue fails.",
+      },
+      {
+        question: "Can you fix the issues as well?",
+        answer:
+          "Yes. Our developers can implement the fixes on most stacks, including Shopify themes, React and Next.js, and we retest afterwards.",
+      },
+      {
+        question: "Do you certify that a site is \u201cfully compliant\u201d?",
+        answer:
+          "No honest tester can promise that. We give you an accurate picture of where you stand and a clear plan to close the gaps.",
       },
     ],
     areaServedName: [...NA],

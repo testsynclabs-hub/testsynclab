@@ -11,6 +11,23 @@ export type ToolInfo = {
 
 export const tools: ToolInfo[] = [
   {
+    slug: "accessibility-checker",
+    path: "/tools/accessibility-checker",
+    name: "Accessibility checker (WCAG)",
+    title: "Free Website Accessibility Checker — WCAG 2.2 AA Test",
+    description:
+      "Free website accessibility checker. Test any page for WCAG 2.2 AA problems: missing alt text, unlabeled buttons and form fields, blocked zoom, headings and more, with fixes.",
+    h1: "Free website accessibility checker",
+    intro: "Enter a page address. In a few seconds you’ll get an accessibility score, the WCAG 2.2 problems we found and how to fix each one.",
+    faqs: [
+      { question: "Is the accessibility checker free?", answer: "Yes. No sign-up. You can run a few checks per minute." },
+      { question: "What does it check?", answer: "Page language and title, blocked pinch-to-zoom, images without alt text, links and buttons with no accessible name, form fields without labels, autofill on personal-data fields, headings, skip link, main landmark, embedded frames, keyboard order (tabindex), vague link text and duplicate IDs. It also tells you if the site uses an accessibility overlay widget." },
+      { question: "Does a good score mean my site is accessible?", answer: "No. Automated checks catch roughly a third of accessibility issues. Keyboard traps, focus order, what a screen reader actually announces and problems in checkout need a person to test. We offer a free manual review of your homepage and one key journey." },
+      { question: "Which laws does this relate to?", answer: "WCAG 2.2 AA is the standard behind the ADA in the US, the Equality Act in the UK, the DDA in Australia, the AODA in Canada and the European Accessibility Act. This tool is a quick check, not legal advice." },
+      { question: "Can you fix the issues for us?", answer: "Yes. A full audit of up to 10 pages with a report and a retest starts at $699, and our developers can make the fixes on Shopify, React, Next.js and most other stacks." },
+    ],
+  },
+  {
     slug: "website-check",
     path: "/tools/website-check",
     name: "Website quick-check",
