@@ -878,6 +878,85 @@ export const qaTestingLandings: RankLanding[] = [
     serviceName: "Continuous testing services",
   },
   {
+    slug: "security-testing-services",
+    path: "/security-testing-services",
+    navLabel: "Security testing services",
+    navDescription: "OWASP Top 10 checks for web apps, APIs and stores.",
+    eyebrow: "Security testing",
+    h1: "Security testing for web apps, APIs and online stores",
+    title: "Security Testing Services | OWASP Web & API Testing | TestSync Lab",
+    description:
+      "Web and API security testing against the OWASP Top 10: login, access control, data exposure and common vulnerabilities. Clear findings and fixes. Formal pen tests scoped on request.",
+    keywords: [
+      "security testing services",
+      "web application security testing",
+      "API security testing",
+      "OWASP top 10 testing",
+      "vulnerability assessment",
+      "penetration testing services",
+    ],
+    intro:
+      "Before attackers or a customer\u2019s security review find a weakness, we look for it. We test your web app, store or API against the OWASP Top 10 and the most common real-world issues: broken login and sessions, users seeing other users\u2019 data, injection, exposed secrets and outdated components. You get a clear list of what we found, how serious each issue is and how to fix it, and we retest after your fixes.",
+    highlights: [
+      {
+        title: "OWASP-based checks",
+        detail:
+          "Authentication, sessions, access control, input handling, security headers and data exposure, tested by hand with standard tools such as Burp Suite and OWASP ZAP.",
+      },
+      {
+        title: "APIs included",
+        detail:
+          "REST and GraphQL endpoints tested for broken object-level authorisation, missing rate limits and leaking data, following the OWASP API Top 10.",
+      },
+      {
+        title: "Findings developers can act on",
+        detail:
+          "Each issue comes with steps to reproduce, impact, severity and a suggested fix. We retest once your fixes are in.",
+      },
+    ],
+    pains: [
+      {
+        title: "One user can see another\u2019s data",
+        detail:
+          "Changing an ID in a URL or API call is still one of the most common serious flaws. We check every role and object we can reach.",
+      },
+      {
+        title: "Security questionnaires from customers",
+        detail:
+          "Bigger customers ask what testing you do. A recent, documented security test gives you a straight answer.",
+      },
+      {
+        title: "Fast releases, no security check",
+        detail:
+          "Add security checks to your normal QA cycle so new features don\u2019t quietly open new holes.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is this a full penetration test?",
+        answer:
+          "Our standard offer is hands-on security testing of your web app or API against OWASP. If you need a formal, certified penetration test for compliance (for example SOC 2, ISO 27001 or PCI DSS), tell us and we\u2019ll scope it separately.",
+      },
+      {
+        question: "Do you test production?",
+        answer:
+          "We prefer a staging copy of your app. We only test systems you own, with written permission and an agreed scope, test window and contact person.",
+      },
+      {
+        question: "What does it cost?",
+        answer:
+          "It depends on the size of the app and the number of roles and endpoints. Send us the scope at /contact and we\u2019ll reply with a fixed quote.",
+      },
+      {
+        question: "Can you also do functional and accessibility testing?",
+        answer:
+          "Yes. Many clients combine security, functional QA and accessibility testing in one plan, starting from $449/mo.",
+      },
+    ],
+    areaServedName: [...NA],
+    serviceName: "Security testing services",
+  },
+  {
     slug: "accessibility-testing-services",
     path: "/accessibility-testing-services",
     navLabel: "Accessibility testing services",
