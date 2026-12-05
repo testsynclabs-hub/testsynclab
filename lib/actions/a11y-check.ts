@@ -127,7 +127,7 @@ export async function checkAccessibility(rawInput: string): Promise<A11yCheckRes
 
   const findings: A11yFinding[] = [];
   const add = (f: Omit<A11yFinding, "status" | "examples"> & { status?: A11yStatus; examples?: string[] }) =>
-    findings.push({ status: "fail", examples: [], ...f });
+    findings.push({ status: "fail", ...f, examples: [...new Set(f.examples ?? [])] });
 
   // 1. Language
   const htmlTag = body.match(/<html\b[^>]*>/i)?.[0] || "";
