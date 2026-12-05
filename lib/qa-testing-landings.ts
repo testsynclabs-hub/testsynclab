@@ -1015,7 +1015,7 @@ export const qaTestingLandings: RankLanding[] = [
       {
         question: "How do we start?",
         answer:
-          "Ask for a free short report on your homepage and one key journey at /contact. It shows the kind of findings and fixes you\u2019ll get, with no commitment.",
+          "Run our free accessibility checker at /tools/accessibility-checker for an instant score, then ask for a free manual review of your homepage and one key journey at /contact. No commitment.",
       },
       {
         question: "What does a full audit cost?",
