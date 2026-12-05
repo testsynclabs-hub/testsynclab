@@ -14,9 +14,9 @@ export const tools: ToolInfo[] = [
     slug: "accessibility-checker",
     path: "/tools/accessibility-checker",
     name: "Accessibility checker (WCAG)",
-    title: "Free Website Accessibility Checker — WCAG 2.2 AA Test",
+    title: "Free ADA & WCAG Website Accessibility Checker (2.2 AA)",
     description:
-      "Free website accessibility checker. Test any page for WCAG 2.2 AA problems: missing alt text, unlabeled buttons and form fields, blocked zoom, headings and more, with fixes.",
+      "Free ADA compliance and website accessibility checker. Test any page for WCAG 2.2 AA problems: missing alt text, unlabeled buttons and form fields, blocked zoom, headings and more, with fixes.",
     h1: "Free website accessibility checker",
     intro: "Enter a page address. In a few seconds you’ll get an accessibility score, the WCAG 2.2 problems we found and how to fix each one.",
     faqs: [

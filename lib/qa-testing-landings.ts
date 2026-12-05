@@ -878,6 +878,238 @@ export const qaTestingLandings: RankLanding[] = [
     serviceName: "Continuous testing services",
   },
   {
+    slug: "ada-compliance-website-testing",
+    path: "/ada-compliance-website-testing",
+    navLabel: "ADA compliance website testing",
+    navDescription: "Manual ADA / WCAG 2.2 AA testing for your website.",
+    eyebrow: "ADA website compliance",
+    h1: "ADA compliance website testing and audits",
+    title: "ADA Compliance Website Testing & Audit | WCAG 2.2 AA | TestSync Lab",
+    description:
+      "ADA compliance website testing by real testers with screen readers and keyboards. Find what blocks disabled users, get a WCAG 2.2 AA audit with fixes. Free check to start.",
+    keywords: [
+      "ada compliance website testing",
+      "ada compliance website audit",
+      "check ada compliance website",
+      "ada website compliance checker",
+      "ada compliance website checklist",
+      "ada website accessibility audit",
+    ],
+    intro:
+      "Most ADA website lawsuits in the US point to the same few problems: images without alt text, buttons and links a screen reader can\u2019t name, forms without labels and checkouts you can\u2019t finish with a keyboard. We test your site for those problems by hand, against WCAG 2.2 AA (the standard courts and the Department of Justice refer to), and give you a prioritised list of fixes. Start with our free checker for an instant score, then let a person check what a tool can\u2019t.",
+    highlights: [
+      {
+        title: "Tested like a real user",
+        detail:
+          "NVDA and VoiceOver screen readers, keyboard only, 200% zoom and mobile, on the pages where customers buy, book or sign up.",
+      },
+      {
+        title: "Clear WCAG 2.2 AA report",
+        detail:
+          "Every issue with the page, who it affects, the WCAG success criterion, severity and a fix your developer can apply.",
+      },
+      {
+        title: "Fixes and a retest",
+        detail:
+          "We can fix the code ourselves on Shopify, WordPress, React and most stacks, then retest so you have a record of the work.",
+      },
+    ],
+    pains: [
+      {
+        title: "Demand letters and lawsuits",
+        detail:
+          "Thousands of US businesses receive ADA website claims each year, most of them small and mid-size online stores.",
+      },
+      {
+        title: "Widgets that don\u2019t fix the code",
+        detail:
+          "Overlay plugins can\u2019t add missing labels or keyboard support. Sites using them are still sued.",
+      },
+      {
+        title: "Lost customers",
+        detail:
+          "About 1 in 4 US adults has a disability. If they can\u2019t check out, they buy somewhere else.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How do I check if my website is ADA compliant?",
+        answer:
+          "Run our free accessibility checker at /tools/accessibility-checker for an instant score on one page. An automated tool finds roughly a third of issues, so follow it with a manual check using a screen reader and keyboard on your main journeys.",
+      },
+      {
+        question: "What does an ADA website audit cost?",
+        answer:
+          "Our one-off audit of up to 10 pages or flows, with a full report and one retest, starts at $699. Larger sites are quoted on the number of templates.",
+      },
+      {
+        question: "Which standard is used for ADA website compliance?",
+        answer:
+          "The ADA doesn\u2019t list technical rules for websites, but courts and the Department of Justice use WCAG (now 2.2) Level AA as the benchmark. We test against WCAG 2.2 AA.",
+      },
+      {
+        question: "Can you guarantee we won\u2019t be sued?",
+        answer:
+          "No one can honestly promise that. Fixing the issues we find and keeping a record of testing puts you in a much stronger position. For legal questions, speak to a lawyer.",
+      },
+    ],
+    areaServedName: [...NA],
+    serviceName: "ADA compliance website testing",
+  },
+  {
+    slug: "website-accessibility-audit",
+    path: "/website-accessibility-audit",
+    navLabel: "Website accessibility audit",
+    navDescription: "WCAG 2.2 AA audit with report, fixes and retest.",
+    eyebrow: "WCAG audit",
+    h1: "Website accessibility audit (WCAG 2.2 AA)",
+    title: "Website Accessibility Audit & WCAG Audit Services | From $699 | TestSync Lab",
+    description:
+      "Manual website accessibility audit against WCAG 2.2 AA. Screen reader and keyboard testing, a prioritised report with fixes, and a retest. One-off audits from $699.",
+    keywords: [
+      "website accessibility audit",
+      "wcag audit",
+      "wcag audit services",
+      "website accessibility audit cost",
+      "accessibility audit services",
+      "wcag 2.2 audit",
+    ],
+    intro:
+      "A website accessibility audit tells you exactly which parts of your site block people with disabilities and how to fix them. We audit your key templates and journeys by hand with NVDA, VoiceOver and keyboard only, check them against every WCAG 2.2 Level AA success criterion that applies, and hand your team a report they can work through. When the fixes are in, we retest.",
+    highlights: [
+      {
+        title: "What we audit",
+        detail:
+          "Home, navigation, search, listing and product pages, basket, checkout, sign-in, account, forms and key content pages, on desktop and mobile.",
+      },
+      {
+        title: "What you get",
+        detail:
+          "An executive summary, a full issue list with WCAG references, severity, screenshots and fixes, and a short call to walk your developers through it.",
+      },
+      {
+        title: "Transparent price",
+        detail:
+          "One-off audits of up to 10 pages or flows start at $699, including one retest. Ongoing checks on every release fit our plans from $449/mo.",
+      },
+    ],
+    pains: [
+      {
+        title: "Scanner reports nobody can act on",
+        detail:
+          "Hundreds of automated warnings with no priorities. We tell you what matters first and why.",
+      },
+      {
+        title: "Audits that sit in a drawer",
+        detail:
+          "We write fixes developers can copy, and we can make the fixes too.",
+      },
+      {
+        title: "No proof of effort",
+        detail:
+          "A dated audit and retest record shows customers, partners and regulators you take accessibility seriously.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How much does a website accessibility audit cost?",
+        answer:
+          "From $699 for up to 10 pages or flows with one retest. Most online stores fit in that. Bigger sites are priced on the number of unique templates, not every URL.",
+      },
+      {
+        question: "How long does a WCAG audit take?",
+        answer:
+          "Usually 3 to 5 business days for a 10-page audit, plus the retest after your fixes.",
+      },
+      {
+        question: "Is an automated scan enough?",
+        answer:
+          "No. Automated tools catch roughly a third of WCAG failures. Try our free checker at /tools/accessibility-checker, then let us test what tools can\u2019t, like keyboard traps and screen reader announcements.",
+      },
+      {
+        question: "Do you provide a VPAT or accessibility statement?",
+        answer:
+          "We can draft an accessibility statement from the audit results, and help complete a VPAT/ACR for B2B buyers who ask for one.",
+      },
+    ],
+    areaServedName: [...NA],
+    serviceName: "Website accessibility audit",
+  },
+  {
+    slug: "web-application-security-testing",
+    path: "/web-application-security-testing",
+    navLabel: "Web application security testing",
+    navDescription: "OWASP Top 10 testing for web apps and APIs.",
+    eyebrow: "Web app security",
+    h1: "Web application security testing",
+    title: "Web Application Security Testing Services | OWASP Top 10 | TestSync Lab",
+    description:
+      "Web application security testing against the OWASP Top 10: login, access control, injection, data exposure and APIs. Manual testing with Burp Suite and OWASP ZAP, clear fixes and a retest.",
+    keywords: [
+      "web application security testing",
+      "web application security testing services",
+      "web application penetration testing services",
+      "owasp web application security testing",
+      "website security testing",
+      "affordable penetration testing for startups",
+    ],
+    intro:
+      "Web application security testing finds the holes attackers use before they do. We test your web app and its APIs by hand against the OWASP Top 10 and OWASP API Top 10: broken login and sessions, one user reaching another user\u2019s data, injection, misconfiguration, exposed secrets and vulnerable components. You get a report with steps to reproduce, impact, severity and fixes, and a retest once you\u2019ve patched.",
+    highlights: [
+      {
+        title: "Manual, not just a scanner",
+        detail:
+          "Burp Suite and OWASP ZAP plus hands-on testing of your roles and business logic, which scanners miss.",
+      },
+      {
+        title: "Built for startups and SMBs",
+        detail:
+          "Fixed quotes sized to your app, tested on staging, scheduled around your releases.",
+      },
+      {
+        title: "Fits your QA cycle",
+        detail:
+          "Combine security checks with functional and accessibility testing so every release is covered.",
+      },
+    ],
+    pains: [
+      {
+        title: "Enterprise pen tests are out of budget",
+        detail:
+          "Many startups need real security testing without a five-figure engagement. We scope to what you actually have.",
+      },
+      {
+        title: "Customers ask for proof",
+        detail:
+          "Security questionnaires ask when you were last tested. A dated report and retest answers that.",
+      },
+      {
+        title: "Access-control bugs",
+        detail:
+          "Changing an ID in a URL or API call to see someone else\u2019s data is still one of the most common serious flaws.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What\u2019s the difference between security testing and a penetration test?",
+        answer:
+          "Our web application security testing is a hands-on assessment against OWASP. A formal, certified penetration test for compliance (SOC 2, ISO 27001, PCI DSS) has extra requirements; tell us if you need one and we\u2019ll scope it separately.",
+      },
+      {
+        question: "How much does it cost?",
+        answer:
+          "It depends on the number of roles, pages and API endpoints. Send the scope at /contact for a fixed quote. Ongoing security checks can be added to our QA plans from $449/mo.",
+      },
+      {
+        question: "Will testing break our site?",
+        answer:
+          "We test a staging copy wherever possible, with written permission, an agreed scope and test window, and a named contact on your side.",
+      },
+    ],
+    areaServedName: [...NA],
+    serviceName: "Web application security testing",
+  },
+  {
     slug: "security-testing-services",
     path: "/security-testing-services",
     navLabel: "Security testing services",
