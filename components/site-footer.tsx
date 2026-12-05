@@ -12,6 +12,7 @@ const serviceLinks = [
   { href: "/ai-chatbot-development", label: "AI chatbot development" },
   { href: "/hire-ai-ml-engineers", label: "Hire AI/ML engineers" },
   { href: "/customer-support-outsourcing", label: "Customer support outsourcing" },
+  { href: "/accessibility-testing-services", label: "Accessibility testing (WCAG)" },
   { href: "/pricing", label: "QA pricing" },
   { href: "/ai", label: "AI & chatbot testing" },
   { href: "/manual-testing-services", label: "Manual testing services" },
