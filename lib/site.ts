@@ -373,34 +373,14 @@ export const primaryNav: PrimaryNavItem[] = [
         description: "Remote retainers for United States product teams.",
       },
       {
-        href: "/qa-services-new-york",
-        label: "QA for New York",
-        description: "NYC / EST overnight verification retainers.",
-      },
-      {
-        href: "/qa-services-san-francisco",
-        label: "QA for San Francisco",
-        description: "Bay Area / PST follow-the-sun QA.",
-      },
-      {
         href: "/qa-services-canada",
         label: "QA for Canadian teams",
         description: "USD packages and ET/PT-friendly handoffs.",
       },
       {
-        href: "/qa-services-toronto",
-        label: "QA for Toronto",
-        description: "Toronto SaaS — ET handoffs, USD retainers.",
-      },
-      {
         href: "/qa-services-uk",
         label: "QA for UK teams",
         description: "USD retainers with UK-hour overlap.",
-      },
-      {
-        href: "/qa-services-london",
-        label: "QA for London",
-        description: "London SaaS — UK-hour overlap, USD retainers.",
       },
       {
         href: "/qa-services-australia",
