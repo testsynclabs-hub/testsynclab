@@ -31,6 +31,29 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  async redirects() {
+    // City pages had no search impressions; merged into their country page.
+    return [
+      { source: "/qa-services-new-york", destination: "/qa-services-usa", permanent: true },
+      { source: "/qa-services-san-francisco", destination: "/qa-services-usa", permanent: true },
+      { source: "/qa-services-austin", destination: "/qa-services-usa", permanent: true },
+      { source: "/qa-services-seattle", destination: "/qa-services-usa", permanent: true },
+      { source: "/qa-services-chicago", destination: "/qa-services-usa", permanent: true },
+      { source: "/qa-services-los-angeles", destination: "/qa-services-usa", permanent: true },
+      { source: "/qa-services-boston", destination: "/qa-services-usa", permanent: true },
+      { source: "/qa-services-dallas", destination: "/qa-services-usa", permanent: true },
+      { source: "/qa-services-denver", destination: "/qa-services-usa", permanent: true },
+      { source: "/qa-services-miami", destination: "/qa-services-usa", permanent: true },
+      { source: "/qa-services-toronto", destination: "/qa-services-canada", permanent: true },
+      { source: "/qa-services-vancouver", destination: "/qa-services-canada", permanent: true },
+      { source: "/qa-services-london", destination: "/qa-services-uk", permanent: true },
+      { source: "/qa-services-manchester", destination: "/qa-services-uk", permanent: true },
+      { source: "/qa-services-sydney", destination: "/qa-services-australia", permanent: true },
+      { source: "/qa-services-melbourne", destination: "/qa-services-australia", permanent: true },
+      { source: "/qa-services-berlin", destination: "/qa-services-germany", permanent: true },
+      { source: "/qa-services-amsterdam", destination: "/qa-services-europe", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {

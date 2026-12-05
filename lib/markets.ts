@@ -2044,34 +2044,14 @@ export const marketNavChildren = [
     description: "Remote retainers for United States product teams.",
   },
   {
-    href: "/qa-services-new-york",
-    label: "QA for New York",
-    description: "NYC / EST overnight verification.",
-  },
-  {
-    href: "/qa-services-san-francisco",
-    label: "QA for San Francisco",
-    description: "Bay Area / PST follow-the-sun QA.",
-  },
-  {
     href: "/qa-services-canada",
     label: "QA for Canadian teams",
     description: "USD packages and ET/PT-friendly handoffs.",
   },
   {
-    href: "/qa-services-toronto",
-    label: "QA for Toronto",
-    description: "Toronto SaaS — ET handoffs.",
-  },
-  {
     href: "/qa-services-uk",
     label: "QA for UK teams",
     description: "USD retainers with UK-hour overlap.",
-  },
-  {
-    href: "/qa-services-london",
-    label: "QA for London",
-    description: "London SaaS — UK-hour overlap.",
   },
   {
     href: "/qa-services-australia",
@@ -2087,76 +2067,6 @@ export const marketNavChildren = [
     href: "/qa-services-germany",
     label: "QA for German teams",
     description: "Remote QA for German SaaS — English delivery.",
-  },
-  {
-    href: "/qa-services-austin",
-    label: "QA for Austin",
-    description: "Remote QA for Austin product teams.",
-  },
-  {
-    href: "/qa-services-seattle",
-    label: "QA for Seattle",
-    description: "Remote QA for Seattle product teams.",
-  },
-  {
-    href: "/qa-services-chicago",
-    label: "QA for Chicago",
-    description: "Remote QA for Chicago product teams.",
-  },
-  {
-    href: "/qa-services-los-angeles",
-    label: "QA for Los Angeles",
-    description: "Remote QA for Los Angeles product teams.",
-  },
-  {
-    href: "/qa-services-boston",
-    label: "QA for Boston",
-    description: "Remote QA for Boston product teams.",
-  },
-  {
-    href: "/qa-services-dallas",
-    label: "QA for Dallas",
-    description: "Remote QA for Dallas product teams.",
-  },
-  {
-    href: "/qa-services-denver",
-    label: "QA for Denver",
-    description: "Remote QA for Denver product teams.",
-  },
-  {
-    href: "/qa-services-miami",
-    label: "QA for Miami",
-    description: "Remote QA for Miami product teams.",
-  },
-  {
-    href: "/qa-services-vancouver",
-    label: "QA for Vancouver",
-    description: "Remote QA for Vancouver product teams.",
-  },
-  {
-    href: "/qa-services-sydney",
-    label: "QA for Sydney",
-    description: "Remote QA for Sydney product teams.",
-  },
-  {
-    href: "/qa-services-melbourne",
-    label: "QA for Melbourne",
-    description: "Remote QA for Melbourne product teams.",
-  },
-  {
-    href: "/qa-services-manchester",
-    label: "QA for Manchester",
-    description: "Remote QA for Manchester product teams.",
-  },
-  {
-    href: "/qa-services-berlin",
-    label: "QA for Berlin",
-    description: "Remote QA for Berlin product teams.",
-  },
-  {
-    href: "/qa-services-amsterdam",
-    label: "QA for Amsterdam",
-    description: "Remote QA for Amsterdam product teams.",
   },
   {
     href: "/remote-qa-services",

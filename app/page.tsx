@@ -38,7 +38,6 @@ import { clientNeeds, needContactHref } from "@/lib/client-guide";
 import { faqs } from "@/lib/faq";
 import { SITE_EMAIL, SITE_NAME, SITE_TITLE } from "@/lib/site";
 import {
-  cityMarkets,
   countryMarkets,
   marketLanguageAlternates,
   outsourcedQa,
@@ -775,25 +774,6 @@ export default function HomePage() {
               </Reveal>
             </li>
           </ul>
-          <Reveal>
-            <div className="mt-12 rounded-2xl border border-line bg-white px-5 py-6 sm:px-8">
-              <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand">
-                Top cities — USA · UK · Canada
-              </p>
-              <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold">
-                {cityMarkets().map((city) => (
-                  <li key={city.path}>
-                    <Link
-                      href={city.path}
-                      className="text-brand hover:text-brand-deep"
-                    >
-                      {city.eyebrow} →
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </Reveal>
         </div>
       </section>
 

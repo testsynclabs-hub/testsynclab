@@ -34,7 +34,7 @@ export const cityBlogPosts: BlogPost[] = [
       {
         heading: "Austin ships on CT without endless hiring",
         paragraphs: [
-          "Austin SaaS teams often outgrow founder QA before a local hire lands. Hub: /qa-services-austin. National: /qa-services-usa.",
+          "Austin SaaS teams often outgrow founder QA before a local hire lands. Hub: /qa-services-usa. National: /qa-services-usa.",
         ],
       },
       {
@@ -61,7 +61,7 @@ export const cityBlogPosts: BlogPost[] = [
       {
         heading: "PNW release trains need overnight checks",
         paragraphs: [
-          "Seattle evening deploys can be verified before standup. Hub: /qa-services-seattle. Also see /qa-services-san-francisco for Bay Area.",
+          "Seattle evening deploys can be verified before standup. Hub: /qa-services-usa. Also see /qa-services-usa for Bay Area.",
         ],
       },
       {
@@ -87,7 +87,7 @@ export const cityBlogPosts: BlogPost[] = [
       {
         heading: "Midwest SaaS still ships weekly",
         paragraphs: [
-          "Chicago teams get the same lab as coastal buyers. Hub: /qa-services-chicago.",
+          "Chicago teams get the same lab as coastal buyers. Hub: /qa-services-usa.",
         ],
       },
       {
@@ -113,7 +113,7 @@ export const cityBlogPosts: BlogPost[] = [
       {
         heading: "LA teams need clear USD packages",
         paragraphs: [
-          "Hub: /qa-services-los-angeles. Compare /qa-services-san-francisco.",
+          "Hub: /qa-services-usa. Compare /qa-services-usa.",
         ],
       },
       {
@@ -139,7 +139,7 @@ export const cityBlogPosts: BlogPost[] = [
       {
         heading: "Boston talent is expensive — coverage need not wait",
         paragraphs: [
-          "Hub: /qa-services-boston. Nearby: /qa-services-new-york.",
+          "Hub: /qa-services-usa. Nearby: /qa-services-usa.",
         ],
       },
       {
@@ -166,7 +166,7 @@ export const cityBlogPosts: BlogPost[] = [
       {
         heading: "AEST buyers want overlap and clear USD pricing",
         paragraphs: [
-          "City hubs: /qa-services-sydney and /qa-services-melbourne. National: /qa-services-australia.",
+          "City hubs: /qa-services-australia and /qa-services-australia. National: /qa-services-australia.",
         ],
       },
       {
@@ -193,7 +193,7 @@ export const cityBlogPosts: BlogPost[] = [
       {
         heading: "EU hubs with English delivery",
         paragraphs: [
-          "City pages: /qa-services-berlin and /qa-services-amsterdam. Also /qa-services-germany and /qa-services-europe.",
+          "City pages: /qa-services-germany and /qa-services-europe. Also /qa-services-germany and /qa-services-europe.",
         ],
       },
       {
@@ -220,7 +220,7 @@ export const cityBlogPosts: BlogPost[] = [
       {
         heading: "City intent, same retainers",
         paragraphs: [
-          "Hubs: /qa-services-vancouver and /qa-services-manchester. Parents: /qa-services-canada and /qa-services-uk.",
+          "Hubs: /qa-services-canada and /qa-services-uk. Parents: /qa-services-canada and /qa-services-uk.",
         ],
       },
       {
