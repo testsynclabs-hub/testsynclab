@@ -17,7 +17,7 @@ import {
 import { assertTrustedOrigin } from "@/lib/request-guards";
 import { leadMailTargets, smtpPassword } from "@/lib/lead-inbox";
 import { SITE_NAME } from "@/lib/site";
-import { sanitizeNeed, sanitizeTool } from "@/lib/client-guide";
+import { sanitizeHeardFrom, sanitizeNeed, sanitizeTool } from "@/lib/client-guide";
 
 function asString(value: FormDataEntryValue | null) {
   return typeof value === "string" ? value.trim() : "";
@@ -34,6 +34,7 @@ type LeadFields = {
   source: string;
   need: string;
   tool: string;
+  heardFrom: string;
   message: string;
 };
 
@@ -49,6 +50,7 @@ function leadText(fields: LeadFields) {
     `Need: ${fields.need || "—"}`,
     `Tool: ${fields.tool || "—"}`,
     `Source: ${fields.source || "direct"}`,
+    `Heard about us: ${fields.heardFrom || "—"}`,
     "",
     fields.message,
   ].join("\n");
@@ -76,6 +78,7 @@ function leadHtml(fields: LeadFields) {
         ${row("Need", fields.need || "—")}
         ${row("Tool", fields.tool || "—")}
         ${row("Source", fields.source || "direct")}
+        ${row("Heard about us", fields.heardFrom || "—")}
       </table>
     </td></tr>
     <tr><td style="padding:16px 24px 24px">
@@ -332,6 +335,7 @@ export async function submitContact(
   const source = sanitizeSource(asString(formData.get("source")));
   const need = sanitizeNeed(asString(formData.get("need")));
   const tool = sanitizeTool(asString(formData.get("tool")));
+  const heardFrom = sanitizeHeardFrom(asString(formData.get("heardFrom")));
 
   if (!name || !email || !message || !isValidEmail(email)) {
     return { status: "validation" };
@@ -348,6 +352,7 @@ export async function submitContact(
     source,
     need,
     tool,
+    heardFrom,
     message,
   };
   const subject = `${suspected ? "[Possible spam] " : ""}New lead (${plan}): ${name}${company ? ` @ ${company}` : ""}`;
@@ -370,7 +375,7 @@ export async function submitContact(
 
   // WhatsApp alert runs alongside email delivery (best-effort, never blocks success).
   const leadAlert = sendWhatsAppAlert(
-    leadAlertText({ plan, need, source, company }),
+    leadAlertText({ plan, need, source: heardFrom ? `${source} (heard: ${heardFrom})` : source, company }),
   ).catch(() => undefined);
 
   const attempts = [

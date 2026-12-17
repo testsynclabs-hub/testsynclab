@@ -12,7 +12,7 @@ import type { ContactState } from "@/lib/contact-state";
 import { sendLeadFromBrowser } from "@/lib/send-lead-client";
 import { SITE_EMAIL } from "@/lib/site";
 import { readAdsAttribution } from "@/components/ads-utm";
-import { explainNeed, productNeedOptions, toolOptions } from "@/lib/client-guide";
+import { explainNeed, heardFromOptions, productNeedOptions, toolOptions } from "@/lib/client-guide";
 import { WantGet } from "@/components/client-guide";
 
 function asString(value: FormDataEntryValue | null) {
@@ -342,6 +342,27 @@ export function ContactForm({
               ))}
             </select>
           </div>
+        </div>
+
+        <div>
+          <label
+            htmlFor="heardFrom"
+            className="mb-1.5 block text-sm font-semibold text-slate-700"
+          >
+            How did you hear about us?
+          </label>
+          <select
+            id="heardFrom"
+            name="heardFrom"
+            defaultValue=""
+            className={inputClassName}
+          >
+            {heardFromOptions.map((option) => (
+              <option key={option.id} value={option.id}>
+                {option.label}
+              </option>
+            ))}
+          </select>
         </div>
 
         {!aiMode ? (
