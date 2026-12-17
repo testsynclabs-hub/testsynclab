@@ -1,6 +1,6 @@
 import { allRoles } from "@/lib/roles";
 export const FREE_QA_AUDIT_LABEL = "Free QA Audit" as const;
-export const FREE_CONSULT_LABEL = "Free Consultation" as const;
+export const FREE_CONSULT_LABEL = "Get a Free Quote" as const;
 
 /** General (all services) consultation — used by header and sticky CTAs. */
 export function consultHref(source?: string) {
