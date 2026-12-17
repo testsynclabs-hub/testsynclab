@@ -610,6 +610,108 @@ export const qaKeywordLandings: RankLanding[] = [
     serviceName: "Mobile app testing services",
   },
   {
+    slug: "app-launch-testing",
+    path: "/app-launch-testing",
+    navLabel: "App launch testing",
+    navDescription: "Fixed-price iOS & Android testing before you go live.",
+    eyebrow: "Pre-launch app QA",
+    h1: "Fixed-price app launch testing for iOS and Android",
+    title: "App Launch Testing | Fixed-Price iOS & Android QA",
+    description:
+      "Launching a mobile app? Two weeks of fixed-price testing on real iPhones and Android phones: sign-up, payments, subscriptions, notifications and languages, recorded bug reports, retest and NDA.",
+    keywords: [
+      "app launch testing",
+      "pre-launch app testing",
+      "mobile app testing before launch",
+      "fixed price app testing",
+      "app QA testing service",
+      "in-app purchase testing",
+      "subscription testing",
+      "hire app testers",
+      "iOS and Android app testing",
+    ],
+    intro:
+      "Your app is almost ready for the App Store and Google Play, and one bad first week of reviews is hard to undo. TestSync Lab runs a fixed-price launch test: our testers use your real builds (TestFlight and Play internal testing) on real phones, go through every journey a new user takes, and send you clear bug reports with screen recordings. You fix, we retest, and you launch with confidence. You know the full price before we start.",
+    highlights: [
+      {
+        title: "One fixed price, quoted in 24 hours",
+        detail:
+          "Tell us your platforms, main features and launch date. You get a fixed quote and a day-by-day plan, usually within 24 hours. No hourly surprises.",
+      },
+      {
+        title: "Real devices, real journeys",
+        detail:
+          "Sign-up and login, onboarding, push notifications, photo upload and sharing, in-app purchases and subscriptions in sandbox, deep links, offline and slow network, and app updates.",
+      },
+      {
+        title: "Every language you ship",
+        detail:
+          "We check translated screens for cut-off text, missing strings and layout breaks in each language you support, including right-to-left where needed.",
+      },
+      {
+        title: "Bug reports your developers can act on",
+        detail:
+          "Each bug has the device, OS version, steps, expected and actual result, severity and a screen recording. Shared in Jira, Trello, a sheet or whatever you use.",
+      },
+      {
+        title: "Retest after your fixes",
+        detail:
+          "When your team ships fixes, we retest every bug we raised and run a final smoke test on the release build before you submit to the stores.",
+      },
+      {
+        title: "NDA and milestone payments",
+        detail:
+          "We sign a mutual NDA before you share builds, and payment can be split into milestones tied to the work, so you never pay for testing you haven't seen.",
+      },
+    ],
+    pains: [
+      {
+        title: "Friends and family testing",
+        detail:
+          "They tap around for ten minutes. Real users hit the paywall, the restore-purchase button and the notification settings. We test those on purpose.",
+      },
+      {
+        title: "Payments that only work on the developer's phone",
+        detail:
+          "Subscriptions, free trials, renewals, cancellations and restore purchase fail in ways you only see on clean accounts and different stores. We use sandbox and test accounts to check each path.",
+      },
+      {
+        title: "Store rejection a week before launch",
+        detail:
+          "Crashes on older devices, broken sign-in with Apple, or missing account deletion get apps rejected. We check the common rejection reasons before you submit.",
+      },
+    ],
+    faqs: [
+      {
+        question: "How much does app launch testing cost?",
+        answer:
+          "It depends on platforms, number of features and how long you want us testing. A typical two-week launch test for one app on iOS and Android is a fixed price agreed up front, starting from $449 for smaller apps. Send your app details through the contact page and we reply with a fixed quote within 24 hours.",
+      },
+      {
+        question: "How many testers and devices do you use?",
+        answer:
+          "Usually two to three testers covering recent iPhones and a spread of Android phones (Samsung, Pixel and a budget device), plus older OS versions your users still run. We agree the device list with you before we start.",
+      },
+      {
+        question: "Can you test in-app purchases and subscriptions?",
+        answer:
+          "Yes. We test purchases, free trials, renewals, cancellations, restore purchase and paywall messaging with App Store and Google Play sandbox accounts, plus tools like RevenueCat if you use them.",
+      },
+      {
+        question: "Do you sign an NDA?",
+        answer:
+          "Yes, a mutual NDA before you share builds, test accounts or designs. We can also sign your own NDA.",
+      },
+      {
+        question: "How fast can you start?",
+        answer:
+          "Usually within two to three working days of agreeing the quote. Share a TestFlight invite and a Google Play internal testing link and we begin.",
+      },
+    ],
+    areaServedName: [...NA],
+    serviceName: "Fixed-price app launch testing",
+  },
+  {
     slug: "ai-qa-testing",
     path: "/ai-qa-testing",
     navLabel: "AI QA testing",
