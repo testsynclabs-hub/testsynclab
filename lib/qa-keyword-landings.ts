@@ -534,9 +534,9 @@ export const qaKeywordLandings: RankLanding[] = [
     navDescription: "iOS & Android QA on remote retainers.",
     eyebrow: "Mobile QA",
     h1: "Mobile app testing services for iOS and Android SaaS",
-    title: "Mobile App Testing Services | iOS & Android QA from $449",
+    title: "Mobile App Testing Services | Fixed-Price iOS & Android QA",
     description:
-      "Mobile app testing for iOS and Android. Remote QA retainers for functional, regression, and release testing — USA and global product teams from $449. Free audit.",
+      "Launching an app? Fixed-price iOS and Android testing on real devices: in-app purchases, subscriptions, notifications and languages, with recorded bug reports, retests and an NDA. Quote in 24h.",
     keywords: [
       "mobile app testing",
       "mobile app testing services",
@@ -545,10 +545,18 @@ export const qaKeywordLandings: RankLanding[] = [
       "mobile QA testing",
       "hire mobile app testers",
       "mobile application testing company",
+      "app launch testing",
+      "in-app purchase testing",
+      "fixed price app testing",
     ],
     intro:
       "Mobile app testing needs real device judgment — onboarding, permissions, payments, offline, and store-build risk. TestSync Lab runs remote mobile QA inside monthly retainers for US and global teams, alongside web/API coverage when your product spans both.",
     highlights: [
+      {
+        title: "Fixed-price launch testing",
+        detail:
+          "Two-week pre-launch test of your iOS and Android builds on real devices: sign-up, notifications, in-app purchases and subscriptions (sandbox), sharing and every language you support. One fixed price, quoted within 24 hours, with a retest after fixes and an NDA if you need one.",
+      },
       {
         title: "Functional + release mobile QA",
         detail:

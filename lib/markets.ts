@@ -109,13 +109,15 @@ export const markets: MarketPage[] = [
     tier: "country",
     eyebrow: "Canada",
     h1: "Remote QA services for Canadian product teams",
-    title: "QA Services for Canadian Startups | Remote Testing from $449",
+    title: "Hire QA Testers in Canada | Fixed QA Testing Quote in 24h",
     description:
-      "Hire a remote software QA partner for Canadian startups and SaaS teams. Monthly retainers from $449 USD for manual, API, and Playwright testing — Slack/Jira cadence and a free audit in 24 hours.",
+      "Hire remote QA testers for your Canadian or US app. Send your build and get a fixed-price testing quote within 24 hours: manual, mobile, API and Playwright. Monthly plans from $449 USD.",
     keywords: [
       "QA services Canada",
       "outsourced QA Canada",
       "hire QA testers Toronto",
+      "hire QA testing",
+      "QA testing quote",
       "software testing company Canada",
       "remote QA for Canadian startups",
       "Playwright testing Canada",
