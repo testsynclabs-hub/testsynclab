@@ -195,16 +195,17 @@ export function sanitizeNeed(value: string) {
 }
 
 export const heardFromOptions = [
-  { id: "", label: "Choose one (optional)" },
-  { id: "google", label: "Google search" },
+  { id: "", label: "Select (optional)" },
+  { id: "google", label: "Google" },
   { id: "linkedin", label: "LinkedIn" },
   { id: "upwork", label: "Upwork" },
-  { id: "our-email", label: "An email from TestSync Lab" },
-  { id: "referral", label: "Someone recommended you" },
-  { id: "ai-assistant", label: "ChatGPT or another AI assistant" },
-  { id: "directory", label: "Clutch, GoodFirms or another directory" },
-  { id: "social", label: "Facebook, Instagram, X or Reddit" },
-  { id: "other", label: "Somewhere else" },
+  { id: "our-email", label: "Email from us" },
+  { id: "referral", label: "Friend / referral" },
+  { id: "ai-assistant", label: "ChatGPT / AI" },
+  { id: "directory", label: "Clutch / directory" },
+  { id: "social", label: "Facebook / Instagram" },
+  { id: "youtube", label: "YouTube" },
+  { id: "other", label: "Other" },
 ] as const;
 
 const HEARD_FROM_IDS = new Set<string>(heardFromOptions.map((option) => option.id));
