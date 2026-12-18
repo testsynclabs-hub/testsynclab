@@ -352,7 +352,7 @@ export const rankLandings: RankLanding[] = [
       "TestSync Lab",
     ],
     intro:
-      "Hiring a full-time QA engineer in the US often means $90k–$130k+ fully loaded, plus months of recruiting. If you need coverage this month — not a headcount bet — TestSync Lab is how product teams hire QA capacity: clear monthly packages, ~40 focused hours every week, and engineer-ready bugs overnight. Start with a free audit; upgrade depth (manual → API/automation → release gates) without shrinking the clock.",
+      "Hiring a full-time QA engineer in the US means a median salary of $104,300 (BLS, May 2025) before benefits and tools, plus months of recruiting. If you need coverage this month — not a headcount bet — TestSync Lab is how product teams hire QA capacity: clear monthly packages, ~40 focused hours every week, and engineer-ready bugs overnight. Start with a free audit; upgrade depth (manual → API/automation → release gates) without shrinking the clock.",
     highlights: [
       {
         title: "Capacity this month, not next quarter",
@@ -446,7 +446,7 @@ export const rankLandings: RankLanding[] = [
       {
         title: "Honest cost framing",
         detail:
-          "US mid-level fully loaded often $90k–$130k+. Retainers start at $449/mo with published packages on /pricing — compare apples to apples.",
+          "US median QA salary was $104,300 in May 2025 (BLS), before benefits and tools. Retainers start at $449/mo with published packages on /pricing — compare apples to apples.",
       },
     ],
     pains: [

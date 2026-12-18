@@ -155,6 +155,42 @@ export const pricingComparePoints = [
   {
     title: "vs hiring full-time QA",
     detail:
-      "A mid-level US hire often lands $90k–$130k+ fully loaded before tools and ramp. A retainer starts coverage this month.",
+      "The median US salary for QA analysts and testers was $104,300 in May 2025, before benefits, tools, and months of recruiting. A retainer starts coverage this month.",
+    sourceLabel: "Source: US Bureau of Labor Statistics",
+    sourceHref:
+      "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm",
   },
 ] as const;
+
+/** Side-by-side view of the four monthly QA plans. true = included, false = not included, string = detail. */
+export const planComparisonColumns = ["Starter", "Basic", "Growth", "Scale"] as const;
+
+export const planComparisonRows: {
+  label: string;
+  values: [boolean | string, boolean | string, boolean | string, boolean | string];
+}[] = [
+  { label: "Price per month", values: ["$449", "$999", "$1,899", "$2,799"] },
+  { label: "QA hours per week", values: ["~15", "~40", "~40", "~40"] },
+  { label: "Manual testing of key journeys", values: [true, true, true, true] },
+  { label: "Bug reports with steps and screenshots", values: [true, true, true, true] },
+  { label: "Weekly status summary", values: [true, true, true, true] },
+  { label: "Exploratory and regression testing", values: [false, true, true, true] },
+  { label: "Email / Slack support window", values: [false, true, true, true] },
+  { label: "API / contract checks", values: [false, false, true, true] },
+  { label: "Playwright, Cypress, or Selenium automation", values: [false, false, true, true] },
+  { label: "Regression suite ready for CI", values: [false, false, true, true] },
+  { label: "Priority bug triage", values: [false, false, true, true] },
+  { label: "Performance spot checks (JMeter)", values: [false, false, false, true] },
+  { label: "Release-gate checklist and sign-off", values: [false, false, false, true] },
+  { label: "Named QA lead", values: [false, false, false, true] },
+  { label: "AI testing add-on", values: [false, "On request", "Optional", "Optional"] },
+];
+
+export const riskFreeWeek = {
+  heading: "What \"risk-free first week\" means",
+  points: [
+    "Week one is a normal working week on your product, on the plan you picked.",
+    "If it isn't useful, tell us at the end of the week and you don't pay for it.",
+    "If you stay, billing runs month to month. No annual contract, cancel any month.",
+  ],
+} as const;
