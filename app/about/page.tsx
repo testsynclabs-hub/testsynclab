@@ -5,7 +5,6 @@ import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
 import { TrustSignalsLight } from "@/components/founders";
-import { ReviewsCarousel } from "@/components/reviews-carousel";
 import { outcomePillars } from "@/lib/home-content";
 import {
   AI_CONSULT_LABEL,
@@ -202,8 +201,6 @@ export default function AboutPage() {
           </ul>
         </div>
       </section>
-
-      <ReviewsCarousel />
 
       <section className="border-t border-line bg-surface py-14">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
