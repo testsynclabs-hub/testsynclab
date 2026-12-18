@@ -8,7 +8,12 @@ import { FreeQaAuditCta } from "@/components/free-qa-audit-cta";
 import { PackageGrid } from "@/components/package-grid";
 import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
 import { aiPackagePolicy, aiPackages } from "@/lib/ai";
-import { pricingComparePoints } from "@/lib/packages";
+import {
+  planComparisonColumns,
+  planComparisonRows,
+  pricingComparePoints,
+  riskFreeWeek,
+} from "@/lib/packages";
 import { packageNeedMap } from "@/lib/client-guide";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -135,6 +140,93 @@ export default function PricingPage() {
       <section className="py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <PackageGrid />
+
+          <div className="mt-16" id="compare-plans">
+            <h2
+              id="compare-plans-heading"
+              className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep"
+            >
+              Compare the plans side by side
+            </h2>
+            <p className="mt-3 max-w-2xl text-muted">
+              Basic, Growth, and Scale all get about 40 hours a week. What changes
+              is the kind of work inside those hours.
+            </p>
+            <div className="mt-8 overflow-x-auto rounded-2xl border border-line bg-white">
+              <table
+                className="w-full min-w-[640px] text-left text-sm"
+                aria-labelledby="compare-plans-heading"
+              >
+                <thead>
+                  <tr className="border-b border-line bg-surface">
+                    <th scope="col" className="px-4 py-3 font-semibold text-slate-700">
+                      What you get
+                    </th>
+                    {planComparisonColumns.map((name) => (
+                      <th
+                        key={name}
+                        scope="col"
+                        className={`px-4 py-3 text-center font-bold ${
+                          name === "Growth" ? "text-brand" : "text-brand-deep"
+                        }`}
+                      >
+                        {name}
+                        {name === "Growth" ? (
+                          <span className="mt-0.5 block text-[11px] font-semibold uppercase tracking-wide text-brand">
+                            Most popular
+                          </span>
+                        ) : null}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-line">
+                  {planComparisonRows.map((row) => (
+                    <tr key={row.label}>
+                      <th scope="row" className="px-4 py-3 font-medium text-slate-800">
+                        {row.label}
+                      </th>
+                      {row.values.map((value, i) => (
+                        <td key={i} className="px-4 py-3 text-center">
+                          {value === true ? (
+                            <span className="font-bold text-emerald-600" aria-label="Included">
+                              ✓
+                            </span>
+                          ) : value === false ? (
+                            <span className="text-slate-300" aria-label="Not included">
+                              –
+                            </span>
+                          ) : (
+                            <span className="font-semibold text-slate-800">{value}</span>
+                          )}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="mt-10 rounded-2xl border border-brand/20 bg-brand-soft p-6">
+            <h3 className="font-[family-name:var(--font-display)] text-lg font-bold text-brand-deep">
+              {riskFreeWeek.heading}
+            </h3>
+            <ul className="mt-3 space-y-2 text-sm leading-relaxed text-slate-700">
+              {riskFreeWeek.points.map((point) => (
+                <li key={point} className="flex gap-2">
+                  <span className="text-brand" aria-hidden>
+                    ✓
+                  </span>
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-sm text-muted">
+              The free QA audit is separate. It&apos;s a short written review of
+              your product before you pick any plan, and it costs nothing.
+            </p>
+          </div>
           <p className="mt-10 text-center text-sm text-muted">
             Need more than one pod, a game/desktop scope, or a custom SLA?{" "}
             <Link
@@ -204,7 +296,7 @@ export default function PricingPage() {
           </h2>
           <p className="mt-3 max-w-2xl text-muted">
             Coverage this month — without a six-figure headcount bet or a long
-            lock-in. Clear weekly capacity, aligned to your region's calendar.
+            lock-in. Clear weekly capacity, aligned to your region&apos;s calendar.
           </p>
           <ul className="mt-10 grid gap-6 md:grid-cols-3">
             {pricingComparePoints.map((item) => (
@@ -218,6 +310,16 @@ export default function PricingPage() {
                 <p className="mt-2 text-sm leading-relaxed text-muted">
                   {item.detail}
                 </p>
+                {"sourceHref" in item ? (
+                  <a
+                    href={item.sourceHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 inline-flex text-xs font-semibold text-brand hover:text-brand-deep"
+                  >
+                    {item.sourceLabel} ↗
+                  </a>
+                ) : null}
               </li>
             ))}
           </ul>

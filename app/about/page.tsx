@@ -5,6 +5,7 @@ import { withSocial } from "@/lib/seo";
 import Link from "next/link";
 import { Reveal } from "@/components/reveal";
 import { TrustSignalsLight } from "@/components/founders";
+import { ReviewsCarousel } from "@/components/reviews-carousel";
 import { outcomePillars } from "@/lib/home-content";
 import {
   AI_CONSULT_LABEL,
@@ -104,6 +105,32 @@ export default function AboutPage() {
             </a>
           </div>
 
+          <div className="mt-14 grid gap-6 md:grid-cols-2">
+            <div className="rounded-2xl border border-line bg-white p-6">
+              <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-slate-900">
+                Where we work from
+              </h2>
+              <p className="mt-3 leading-relaxed text-muted">
+                Our team is based in Lahore, Pakistan (PKT, UTC+5) and works
+                fully remote. We don&apos;t claim an office in your country that
+                we don&apos;t have. We match your working calendar instead: your
+                weekends, your public holidays, your release days.
+              </p>
+            </div>
+            <div className="rounded-2xl border border-line bg-white p-6">
+              <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-slate-900">
+                What the time difference gets you
+              </h2>
+              <p className="mt-3 leading-relaxed text-muted">
+                For teams in the US and Canada, our morning is your night. You
+                push a build at the end of your day, we test it while you sleep,
+                and you wake up to bug reports with steps, severity, and
+                screenshots. Teams in the UK, Europe, and the Gulf get several
+                hours of live overlap for calls and quick questions.
+              </p>
+            </div>
+          </div>
+
           <div className="mt-14">
             <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-slate-900">
               How we engage
@@ -175,6 +202,8 @@ export default function AboutPage() {
           </ul>
         </div>
       </section>
+
+      <ReviewsCarousel />
 
       <section className="border-t border-line bg-surface py-14">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
