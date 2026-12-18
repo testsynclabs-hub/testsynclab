@@ -12,15 +12,9 @@ export type Review = {
  * Homepage social proof — only real client feedback.
  * Do not invent personal names or fictional companies for SEO/social proof.
  */
-export const reviews: Review[] = [
-  {
-    id: "exception-works",
-    company: "Exception Works",
-    rating: 4.5,
-    industry: "SaaS",
-    quote:
-      "We needed someone to own regression and release checks without slowing the sprint. TestSync Lab plugged in quickly, reported clearly, and caught issues our smoke tests kept missing. Communication is sharp and the monthly scope stays predictable — solid 4.5 so far.",
-    name: "Product Lead",
-    role: "Exception Works",
-  },
-];
+/**
+ * Add a review here only after a real client has given it and agreed to publish it
+ * (name, role and company). The Exception Works entry was removed on 18 Dec 2026:
+ * it was not from a real engagement.
+ */
+export const reviews: Review[] = [];

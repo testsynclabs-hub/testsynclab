@@ -11,7 +11,6 @@ import { HeroVisual } from "@/components/hero-visual";
 import { Reveal } from "@/components/reveal";
 import { StickyCta } from "@/components/sticky-cta";
 import { Pillars } from "@/components/pillars";
-import { ReviewsCarousel } from "@/components/reviews-carousel";
 import { StarterPlans } from "@/components/starter-plans";
 import { auditSteps } from "@/lib/home-content";
 import { auditHref, consultHref } from "@/lib/cta";
@@ -212,8 +211,6 @@ export default function HomePage() {
       </section>
 
       <AuditSamplePreview source="home-audit-sample" />
-
-      <ReviewsCarousel />
 
       <section
         className="border-t border-line bg-white py-14 sm:py-20"
