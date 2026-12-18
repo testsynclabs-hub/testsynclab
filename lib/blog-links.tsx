@@ -67,6 +67,8 @@ const BLOG_PATH_LINKS: { path: string; label: string }[] = [
   { path: "/ios-app-testing", label: "iOS app testing" },
   { path: "/android-app-testing", label: "Android app testing" },
   { path: "/accessibility-testing-services", label: "accessibility testing services" },
+  { path: "/ada-compliance-website-testing", label: "ADA compliance website testing" },
+  { path: "/tools/accessibility-checker", label: "free accessibility checker" },
   { path: "/faq", label: "FAQ" },
 ];
 
