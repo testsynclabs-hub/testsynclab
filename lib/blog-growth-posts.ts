@@ -755,4 +755,97 @@ export const growthBlogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "ada-compliance-website-checklist",
+    title: "ADA Compliance Website Checklist (WCAG 2.2 AA): 20 Checks You Can Run",
+    description:
+      "A plain ADA compliance website checklist based on WCAG 2.2 AA: 20 checks for images, keyboard, forms, contrast and checkout, plus what a tool can't catch.",
+    date: "2026-12-18",
+    readingTime: "8 min",
+    tags: ["Accessibility", "ADA", "WCAG"],
+    keywords: [
+      "ada compliance website checklist",
+      "ada website checklist",
+      "wcag 2.2 checklist",
+      "ada website compliance checklist",
+      "how to make a website ada compliant",
+      "website accessibility checklist",
+    ],
+    sections: [
+      {
+        heading: "What \u201cADA compliant\u201d means for a website",
+        paragraphs: [
+          "The Americans with Disabilities Act doesn\u2019t include a technical spec for websites. In practice, courts and the US Department of Justice point to the Web Content Accessibility Guidelines (WCAG) at Level AA as the benchmark. WCAG 2.2 is the current version, published by the W3C in October 2023. If your site meets WCAG 2.2 AA on the pages people actually use, you\u2019re in a far better spot than most.",
+          "This checklist turns that standard into 20 checks you can run yourself in an afternoon. You don\u2019t need special software to start. You need a keyboard, a browser, and a free screen reader (NVDA on Windows or VoiceOver on Mac and iPhone). It isn\u2019t legal advice, and no checklist can promise you won\u2019t get a demand letter. It will show you where the real problems are.",
+        ],
+      },
+      {
+        heading: "Before you start: pick the pages that matter",
+        paragraphs: [
+          "Don\u2019t test 200 pages. Test the journeys a customer has to finish: home page, main navigation, a product or service page, search, sign up or log in, contact form, cart and checkout, and booking if you have it. Most ADA website claims are about someone who couldn\u2019t buy, book or contact a business. Those flows come first.",
+          "Run our free checker at /tools/accessibility-checker on each page for a quick baseline. Automated tools catch the easy, measurable issues like missing alt text or low contrast. They can\u2019t tell you if alt text makes sense, if focus order is logical, or if a screen reader user can finish checkout. That\u2019s what the manual checks below are for.",
+        ],
+      },
+      {
+        heading: "Images and media (checks 1\u20134)",
+        paragraphs: [
+          "1. Every meaningful image has alt text that says what it shows or does. A product photo needs the product name and key detail, not \u201cimage123.jpg\u201d. 2. Decorative images have empty alt (alt=\"\") so screen readers skip them. 3. Icon-only buttons (cart, search, close, menu) have an accessible name. Turn on a screen reader, tab to the button and listen. If it says \u201cbutton\u201d and nothing else, it fails. 4. Videos have captions, and anything that plays on its own for more than five seconds can be paused or stopped.",
+        ],
+      },
+      {
+        heading: "Keyboard and focus (checks 5\u20139)",
+        paragraphs: [
+          "Unplug your mouse, or just don\u2019t touch it. Use Tab, Shift+Tab, Enter, Space and the arrow keys. 5. You can reach every link, button, menu and form field. 6. You can see where focus is at all times. If the outline disappears, that\u2019s a fail. 7. Focus moves in a sensible order and doesn\u2019t jump around the page. 8. Pop-ups, cookie banners and modals can be closed with the keyboard, and focus doesn\u2019t get trapped behind them. 9. New in WCAG 2.2: the focused item isn\u2019t fully hidden behind a sticky header, footer or chat widget (2.4.11 Focus Not Obscured).",
+          "There\u2019s also a \u201cskip to main content\u201d link worth checking. It should be the first thing you hit when you press Tab, so keyboard users don\u2019t have to tab through the whole menu on every page.",
+        ],
+      },
+      {
+        heading: "Forms and checkout (checks 10\u201314)",
+        paragraphs: [
+          "Forms are where most real users get stuck. 10. Every field has a visible label that a screen reader reads out. Placeholder text alone isn\u2019t a label. 11. Error messages say what went wrong and how to fix it, in text, not just a red border. 12. Required fields are marked in a way that doesn\u2019t rely on color alone. 13. New in WCAG 2.2: users aren\u2019t asked to type the same information twice in one process, like re-entering a shipping address as billing with no \u201csame as shipping\u201d option (3.3.7 Redundant Entry). 14. New in WCAG 2.2: log in doesn\u2019t depend on a memory or puzzle test with no alternative. Allowing password managers and paste into password fields is usually enough (3.3.8 Accessible Authentication).",
+          "Then do the real test: complete checkout or the contact form start to finish with only a keyboard and a screen reader. If you can\u2019t, a blind customer can\u2019t either.",
+        ],
+      },
+      {
+        heading: "Color, text and layout (checks 15\u201318)",
+        paragraphs: [
+          "15. Normal body text has a contrast ratio of at least 4.5:1 against its background, and large text at least 3:1. Light gray on white is the usual offender. 16. Buttons, input borders and icons people need to see have at least 3:1 contrast. 17. The page still works at 200% browser zoom, and at 400% on a narrow width it reflows into one column without sideways scrolling. 18. Color isn\u2019t the only way you show something, like a sale price or an out-of-stock size.",
+        ],
+      },
+      {
+        heading: "Structure, help and mobile (checks 19\u201320)",
+        paragraphs: [
+          "19. Each page has one clear H1, headings follow a logical order, the page has a unique title, and the language is set in the HTML. Screen reader users jump by headings, so a page made of styled divs is hard to use. 20. On mobile, tap targets are at least 24 by 24 CSS pixels or spaced so they don\u2019t overlap (2.5.8 Target Size, new in 2.2), anything done by dragging has a simple tap alternative (2.5.7), and if you offer help like chat or a phone number, it sits in the same place on every page (3.2.6 Consistent Help).",
+        ],
+      },
+      {
+        heading: "What about accessibility overlay widgets?",
+        paragraphs: [
+          "Overlay plugins add a toolbar that changes fonts or contrast. They don\u2019t add missing form labels, fix a keyboard trap, or rename an unlabeled button in your code. Sites with overlays still receive ADA claims. If you already pay for one, keep it if you like it, but treat it as an extra, not as your fix.",
+        ],
+      },
+      {
+        heading: "When to bring in a manual audit",
+        paragraphs: [
+          "If your checks found a handful of issues on a small site, your developer can probably fix them from this list. Bring in help if you sell online, have a checkout or booking flow, have already received a demand letter, or just don\u2019t have time to learn a screen reader. A manual audit gives you a dated record of what was tested and fixed, which is worth having if anyone ever asks.",
+          "Our ADA audit at /ada-compliance-website-testing covers up to 10 pages or flows for $699. Real testers use NVDA, VoiceOver, keyboard only, zoom and mobile. You get every issue with its WCAG 2.2 criterion, severity and a fix your developer can apply, plus one retest after fixes. For larger sites or ongoing checks before each release, see /accessibility-testing-services.",
+        ],
+      },
+      {
+        heading: "FAQ",
+        paragraphs: [
+          "Is WCAG 2.1 or 2.2 the standard for ADA? Many settlements and the DOJ\u2019s 2024 rule for state and local government websites name WCAG 2.1 AA. WCAG 2.2 AA includes everything in 2.1 AA (minus one obsolete parsing rule) plus six new A and AA checks, so testing to 2.2 covers both.",
+          "How long does an ADA website check take? The 20 checks above take a few hours on five to ten key pages. A manual audit of up to 10 pages or flows usually takes a few working days, depending on the site.",
+          "Does a free checker make my site compliant? No. A passing automated score means the measurable issues are gone. It doesn\u2019t mean a screen reader or keyboard user can finish checkout. You still need a manual pass.",
+          "Do I need this if I\u2019m in the UK, Canada or Australia? Different laws apply (the Equality Act, the AODA in Ontario, and the Disability Discrimination Act in Australia), but they all point back to WCAG, so the same checklist applies.",
+        ],
+      },
+      {
+        heading: "Get a free quote in 24 hours",
+        paragraphs: [
+          "Send us your site and the flows that matter most at /contact. We\u2019ll take a quick look and reply within 24 hours with what we\u2019d test, how long it takes and a fixed price. No sales call needed.",
+        ],
+      },
+    ],
+  },
 ];
