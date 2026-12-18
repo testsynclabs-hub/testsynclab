@@ -47,9 +47,9 @@ const starters = [
 
 export function StarterPlans() {
   return (
-    <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
+    <ul className="-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-3 sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-5">
       {starters.map((item) => (
-        <li key={item.name} className="h-full">
+        <li key={item.name} className="h-full w-[78%] shrink-0 snap-start sm:w-auto">
           <Link
             href={item.href}
             className="group flex h-full flex-col rounded-2xl border border-line bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand/40 hover:shadow-xl hover:shadow-brand/10"

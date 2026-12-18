@@ -7,7 +7,7 @@ export function TrustSignals({
 }) {
   return (
     <ul
-      className={`grid gap-4 sm:grid-cols-2 lg:grid-cols-4 ${className}`}
+      className={`grid grid-cols-2 gap-3 sm:gap-4 lg:grid-cols-4 ${className}`}
       aria-label="Engagement commitments"
     >
       {trustSignals.map((item) => (
@@ -16,7 +16,7 @@ export function TrustSignals({
           className="rounded-2xl border border-white/15 bg-white/5 px-4 py-3 backdrop-blur-sm"
         >
           <p className="text-sm font-bold text-white">{item.title}</p>
-          <p className="mt-1 text-xs leading-relaxed text-slate-300">
+          <p className="mt-1 hidden text-xs leading-relaxed text-slate-300 sm:block">
             {item.detail}
           </p>
         </li>

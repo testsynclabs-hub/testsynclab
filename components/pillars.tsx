@@ -3,9 +3,9 @@ import { pillars } from "@/lib/offer";
 
 export function Pillars() {
   return (
-    <ul className="grid gap-5 lg:grid-cols-3">
+    <ul className="-mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-3 sm:mx-0 sm:grid sm:gap-5 sm:overflow-visible sm:px-0 sm:pb-0 lg:grid-cols-3">
       {pillars.map((pillar, index) => (
-        <li key={pillar.id} className="h-full">
+        <li key={pillar.id} className="h-full w-[85%] shrink-0 snap-start sm:w-auto">
           <article className="flex h-full flex-col rounded-2xl border border-line bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-brand/10 sm:p-7">
             <p className="flex items-center gap-3">
               <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand text-sm font-extrabold text-white">
