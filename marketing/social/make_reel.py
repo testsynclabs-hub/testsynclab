@@ -70,7 +70,7 @@ def end_card():
         im.paste(lg, ((W - 180) // 2, 0), m)
     for txt, f, y, c in (("TestSync Lab", font("ExtraBold", 84), 220, (255, 255, 255)),
                          ("testsynclab.com", font("SemiBold", 56), 340, COLORS["accent"]),
-                         ("Lahore, Pakistan", font("Medium", 40), 430, COLORS["light"])):
+                         ("QA · Testing · Support", font("Medium", 40), 430, COLORS["light"])):
         d.text(((W - d.textlength(txt, font=f)) / 2, y), txt, font=f, fill=c + (255,))
     return im
 
