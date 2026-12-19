@@ -295,14 +295,14 @@
     "dur": 4.2,
     "lines": [
      {
-      "text": "We're in Lahore (UTC+5)",
+      "text": "Our team works US nights",
       "size": 64,
       "weight": "Bold",
       "color": "white",
       "box": false
      },
      {
-      "text": "US nights are our working day",
+      "text": "Same macros, same tone as yours",
       "size": 64,
       "weight": "Bold",
       "color": "white",
@@ -348,7 +348,7 @@
     "end": true
    }
   ],
-  "caption": "If most of your customers are in the US, the tickets that land at 2am wait until morning.\n\nWe're in Lahore, so US overnight hours are a normal workday for us. Our agents follow your macros and tone, and when a ticket is really a bug they write it up properly for your developers.\n\nFrom $449/mo, month to month.",
+  "caption": "If most of your customers are in the US, the tickets that land at 2am wait until morning.\n\nOur team covers US overnight hours as a normal workday. Agents follow your macros and tone, and when a ticket is really a bug they write it up properly for your developers.\n\nFrom $449/mo, month to month.",
   "hashtags": "#CustomerSupport #SaaS #Ecommerce #Startups #Outsourcing"
  },
  {
