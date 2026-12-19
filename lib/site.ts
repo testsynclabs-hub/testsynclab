@@ -8,6 +8,7 @@ export const WEBSITE_ID = "https://www.testsynclab.com/#website" as const;
 export const SITE_LOGO = "https://www.testsynclab.com/brand/logo-icon-1024.png" as const;
 export const SITE_LINKEDIN =
   "https://www.linkedin.com/company/testsync-lab/" as const;
+export const SITE_INSTAGRAM = "https://www.instagram.com/testsync_lab/" as const;
 
 export const SITE_TITLE =
   "TestSync Lab | QA, AI Chatbots & Remote Teams from $449" as const;
@@ -652,7 +653,7 @@ export const organizationJsonLd = {
       },
     ],
   },
-  sameAs: [SITE_LINKEDIN],
+  sameAs: [SITE_LINKEDIN, SITE_INSTAGRAM],
   mainEntityOfPage: `${SITE_URL}/qa-agency`,
 } as const;
 

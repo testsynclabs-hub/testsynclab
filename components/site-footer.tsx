@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { FooterColumns } from "@/components/footer-link-group";
 import { consultHref, FREE_CONSULT_LABEL } from "@/lib/cta";
-import { SITE_EMAIL, SITE_LINKEDIN, SITE_NAME } from "@/lib/site";
+import { SITE_EMAIL, SITE_INSTAGRAM, SITE_LINKEDIN, SITE_NAME } from "@/lib/site";
 
 /** Top 10 shown first; remainder behind “Show more”. */
 const serviceLinks = [
@@ -126,6 +126,14 @@ export function SiteFooter() {
           className="inline-flex rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm font-medium text-white transition-colors hover:border-blue-400/40 hover:bg-white/10"
         >
           LinkedIn
+        </a>
+        <a
+          href={SITE_INSTAGRAM}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-sm font-medium text-white transition-colors hover:border-blue-400/40 hover:bg-white/10"
+        >
+          Instagram
         </a>
       </div>
     </div>
