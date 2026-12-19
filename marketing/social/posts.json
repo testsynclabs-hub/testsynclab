@@ -1,0 +1,142 @@
+[
+  {
+    "tag": "App launch",
+    "title": "5 things to test before you launch your app",
+    "points": ["Sign up, login and password reset", "Payments and in-app purchases, including refunds", "Push notifications on iPhone and Android", "Slow or no internet in the middle of a task", "Small screens and older OS versions"],
+    "cta": "Fixed-price launch testing",
+    "caption": "Most launch-day bugs aren't exotic. They're the basics nobody had time to check on a real phone.\n\nBefore you hit publish, run through these five on at least one iPhone and one Android:\n\n1. Sign up, login, password reset\n2. Payments and in-app purchases (refunds too)\n3. Push notifications\n4. Losing signal halfway through a task\n5. A small screen and an older OS\n\nIf you're launching soon and want a second pair of eyes, we do fixed-price launch testing.\n\n#AppTesting #QA #MobileApps"
+  },
+  {
+    "tag": "Shopify",
+    "title": "4 accessibility checks for your Shopify store",
+    "points": ["Tab through the page. Can you reach Add to cart?", "Do product images have real alt text?", "Do cart, search and menu icons have names?", "Can every pop-up be closed with Esc?"],
+    "cta": "Free Shopify accessibility check",
+    "caption": "You can check a lot of your store's accessibility in 10 minutes, no tools needed.\n\nPut your mouse away and press Tab. Can you pick a size, add to cart and reach checkout? Is it clear where you are on the page?\n\nThen check the small stuff: alt text on product photos, names on icon buttons, and pop-ups you can close with Esc.\n\nThese are the issues we find on almost every theme. Happy to run a free check on yours.\n\n#Shopify #Accessibility #Ecommerce"
+  },
+  {
+    "tag": "QA tip",
+    "title": "A bug report developers can fix in one go",
+    "points": ["Short title that says what broke", "Exact steps, numbered", "Expected vs what actually happened", "Device, OS, browser and app version", "A screen recording"],
+    "cta": "Bug reports with video, every time",
+    "caption": "\"It doesn't work\" costs a developer an hour before they even start fixing.\n\nA good bug report has five parts: a clear title, numbered steps, expected vs actual, the device and version, and a short screen recording.\n\nThat's the format our testers use on every issue, so devs can reproduce it on the first try.\n\nSteal it for your team.\n\n#QA #SoftwareTesting #BugReport"
+  },
+  {
+    "tag": "Hiring",
+    "title": "Hire a QA engineer or bring in a QA team?",
+    "points": ["Hiring takes weeks. A team can start this week", "One person covers one time zone and goes on leave", "A team brings its own devices and checklists", "Start month to month, keep it only if it works"],
+    "cta": "1-week pilot to try us",
+    "caption": "Hiring your first QA engineer is a good move. It's also slow: job post, interviews, notice period, onboarding.\n\nA lot of teams we talk to cover the gap with an outside QA team first. You get testing this sprint, on real devices, and you learn what kind of QA person you actually need before you hire.\n\nIf it doesn't help, you stop. No long contract.\n\nWe start most teams with a one-week pilot.\n\n#QA #Startups #Hiring"
+  },
+  {
+    "tag": "App Store",
+    "title": "Common reasons apps get rejected by Apple",
+    "points": ["Crashes or obvious bugs during review", "Placeholder text or broken links", "No demo login for the reviewer", "Missing privacy policy", "In-app purchases that don't work"],
+    "cta": "Launch testing before you submit",
+    "caption": "Waiting a few days for review, then getting rejected for a crash on the login screen, hurts.\n\nMost rejections we see come from things a quick test would catch: a crash, leftover placeholder text, a broken link, no demo account for the reviewer, a missing privacy policy, or purchases that fail in sandbox.\n\nRun through these before you submit and you'll save yourself a round trip.\n\n#iOS #AppStore #AppTesting"
+  },
+  {
+    "tag": "Accessibility",
+    "title": "Accessibility widgets don't fix your code",
+    "points": ["Overlays sit on top of the page", "They can't add missing labels to buttons", "They can't make a menu work by keyboard", "Real fixes happen in the theme or code"],
+    "cta": "Manual WCAG 2.2 AA audits",
+    "caption": "A lot of store owners install an accessibility widget and assume they're covered.\n\nThe widget can change font size and colours. It can't add a name to an icon button, fix a menu you can't open with a keyboard, or make a checkout work with a screen reader. Those need changes in the actual theme or code.\n\nThe good news: most of these fixes are small once you know where they are.\n\n#Accessibility #WCAG #ADA"
+  },
+  {
+    "tag": "Releases",
+    "title": "What to retest after every release",
+    "points": ["Login and account settings", "The main thing users pay you for", "Checkout or billing", "Anything the release touched, plus its neighbours", "Emails and notifications"],
+    "cta": "Regression testing every sprint",
+    "caption": "New features get tested. Old features get forgotten, until a customer finds the bug.\n\nA short regression list after every release catches most of it: login, your core flow, billing, whatever the release touched and the screens next to it, and the emails it sends.\n\nWrite it down once, run it every time. Automate the boring parts when they stop changing.\n\n#RegressionTesting #QA #SaaS"
+  },
+  {
+    "tag": "Support",
+    "title": "Your customers don't stop at 5pm",
+    "points": ["Lahore is UTC+5, so US nights are our days", "Overnight tickets answered before you wake up", "Same tone and rules as your own team", "Agents also write clear bug reports"],
+    "cta": "Support agents from $449/mo",
+    "caption": "If most of your customers are in the US, the tickets that come in at 2am wait until morning. Sometimes that's the difference between a refund and a happy customer.\n\nWe're in Lahore (UTC+5), so US overnight hours are a normal workday for us. Our agents follow your macros and tone, and when a ticket is really a bug, they write it up properly for your devs.\n\n#CustomerSupport #SaaS #Ecommerce"
+  },
+  {
+    "tag": "AI chatbots",
+    "title": "Test these before your AI chatbot goes live",
+    "points": ["Questions it should refuse or hand off", "Wrong or made-up answers about your prices", "Handoff to a human that actually works", "Tone with angry customers", "What it does with personal data"],
+    "cta": "Chatbot builds and testing",
+    "caption": "An AI chatbot that confidently gives the wrong refund policy is worse than no chatbot.\n\nBefore going live, try to break it: ask about prices, policies and edge cases, ask things it should hand to a human, be rude to it, and paste in personal details to see what it does.\n\nWe build chatbots and we test them, and the testing part is where most of the work is.\n\n#AI #Chatbots #CustomerSupport"
+  },
+  {
+    "tag": "WCAG 2.2",
+    "title": "What WCAG 2.2 added that sites often miss",
+    "points": ["Focus not hidden behind sticky headers", "Tap targets at least 24 by 24 pixels", "An alternative to drag-only actions", "Logins that don't rely on memory puzzles", "Don't ask for the same info twice"],
+    "cta": "WCAG 2.2 AA audits from $699",
+    "caption": "WCAG 2.2 added a few checks that older audits never looked at.\n\nThe ones we see fail most: a sticky header covering the focused element, tiny tap targets on mobile, drag-only sliders, logins that need you to solve a puzzle or remember something, and forms that make you type the same address twice.\n\nIf your last audit was against 2.1, these are worth a look.\n\n#WCAG #Accessibility #WebDesign"
+  },
+  {
+    "tag": "Free check",
+    "title": "Free accessibility check for Shopify stores",
+    "points": ["We test home, product, cart and checkout", "Keyboard and screen reader, by a person", "Plain-English fix list in 2 business days", "No admin access, nothing to install"],
+    "cta": "Message us your store link",
+    "caption": "We're doing free accessibility checks for a handful of Shopify stores this month.\n\nA tester goes through your home page, a product page, cart and checkout using only a keyboard and a screen reader, then sends you a short list of what to fix and where. No admin access needed, nothing to install, no catch.\n\nIf you run a store, send us a message with your link.\n\n#Shopify #Accessibility #Ecommerce"
+  },
+  {
+    "tag": "Checkout",
+    "title": "Checkout testing checklist",
+    "points": ["Guest and logged-in checkout", "Discount codes, valid and expired", "Every payment method you offer", "Shipping to a few countries and postcodes", "Order email and stock update after purchase"],
+    "cta": "E-commerce testing on real devices",
+    "caption": "Checkout is the one page where a bug costs you money directly.\n\nOur basic checklist: guest and logged-in, valid and expired discount codes, every payment method, a few shipping addresses, and what happens after (order email, stock count, refunds).\n\nRun it on a phone, not just your laptop. That's where most shoppers are.\n\n#Ecommerce #QA #Shopify"
+  },
+  {
+    "tag": "QA tip",
+    "title": "Manual or automated testing? Use both",
+    "points": ["Automate flows that rarely change", "Test new features by hand first", "Keep a human eye on design and copy", "Fix flaky tests or delete them"],
+    "cta": "Manual + Playwright regression",
+    "caption": "\"Should we automate everything?\" comes up a lot.\n\nOur rule of thumb: automate the flows that are stable and run every release (login, checkout, core actions). Test new features by hand first, because they change every week. And keep a person looking at layout and copy, since a test that passes can still look broken.\n\nA flaky test nobody trusts is worse than no test.\n\n#TestAutomation #Playwright #QA"
+  },
+  {
+    "tag": "Agencies",
+    "title": "For agencies: QA when a project comes in",
+    "points": ["We test client builds before handover", "Project by project, no retainer", "Reports in your format, under your name", "Catch bugs before your client does"],
+    "cta": "White-label QA for agencies",
+    "caption": "Most agencies don't have a full-time tester, and don't need one. But every project still needs testing before the client sees it.\n\nWe work with agencies project by project: you send the build, we test it on real devices, and you get a bug list you can share under your own name.\n\nYour client sees a clean handover. You don't carry another salary.\n\n#Agency #QA #WebDevelopment"
+  },
+  {
+    "tag": "Mobile",
+    "title": "Why testing on one phone isn't enough",
+    "points": ["Different screen sizes break layouts", "Older OS versions behave differently", "Android makers change how things look", "Low-end phones expose slow screens"],
+    "cta": "Real-device mobile testing",
+    "caption": "\"It works on my phone\" is the most common sentence in mobile development.\n\nYour users have small screens, big screens, two-year-old iPhones and budget Androids with custom skins. Layouts wrap, keyboards cover buttons, and slow phones show every heavy screen.\n\nYou don't need 50 devices. A sensible spread of 5 or 6 catches most of it.\n\n#MobileTesting #Android #iOS"
+  },
+  {
+    "tag": "Security",
+    "title": "5 security checks for any web app",
+    "points": ["Can user A see user B's data by changing an ID?", "Are passwords and resets rate limited?", "Do old sessions end after logout?", "Are file uploads checked?", "Are error messages leaking details?"],
+    "cta": "OWASP-style web app checks",
+    "caption": "Some security issues need a full pentest. A lot of them don't.\n\nFive quick checks we run on web apps: change an ID in the URL and see if you get someone else's data, try many password resets in a row, log out and reuse the old session, upload a file that isn't what it claims, and read your error messages for leaked details.\n\nIf any of these fail, fix them before anything fancier.\n\n#WebSecurity #OWASP #QA"
+  },
+  {
+    "tag": "Startups",
+    "title": "Signs it's time to get help with testing",
+    "points": ["Customers find bugs before you do", "Developers test their own work at midnight", "Releases slip because nobody signed off", "The same bug keeps coming back"],
+    "cta": "Start with a 1-week pilot",
+    "caption": "Early on, developers testing their own work is fine. Then the product grows and it quietly stops working.\n\nThe signs: customers report bugs first, releases wait for someone to check, devs test late at night, and old bugs come back.\n\nThat's usually the point where a few hours of dedicated testing a week pays for itself.\n\n#Startups #QA #SaaS"
+  },
+  {
+    "tag": "Accessibility",
+    "title": "Accessibility helps more people than you think",
+    "points": ["Keyboard users, not just screen readers", "People zooming in on small text", "Anyone on a phone in bright sunlight", "Older customers with tired eyes"],
+    "cta": "Free accessibility check",
+    "caption": "Accessibility isn't only about blind users with screen readers.\n\nIt's also the person zoomed in to 200% because the text is tiny, someone using only a keyboard after a wrist injury, your older customers, and anyone reading your site on a phone outside.\n\nGood contrast, clear labels and keyboard support make the site easier for all of them.\n\n#Accessibility #UX #WebDesign"
+  },
+  {
+    "tag": "Support",
+    "title": "What a good support handoff looks like",
+    "points": ["Macros for your top 20 questions", "Clear rules for refunds and exceptions", "When to escalate, and to whom", "A weekly note on what customers asked"],
+    "cta": "Part-time or full-time agents",
+    "caption": "Bringing in outside support agents works when the handoff is clear.\n\nBefore day one we ask for: answers to your most common questions, the rules for refunds and exceptions, who to escalate to and when, and a sample of past tickets to match your tone.\n\nThen every week we send back what customers asked about most. That part often turns into product ideas.\n\n#CustomerSupport #Outsourcing #SaaS"
+  },
+  {
+    "tag": "QA tip",
+    "title": "Test like a customer, not like a developer",
+    "points": ["Use the app without reading the docs", "Do things in the wrong order", "Fill forms with long names and emoji", "Hit back, refresh and double-tap", "Try it on a slow connection"],
+    "cta": "Exploratory testing by real people",
+    "caption": "Developers test the path they built. Customers take every other path.\n\nSo do what customers do: skip the instructions, do steps in the wrong order, paste a 60-character name with an emoji, double-tap buttons, hit back in the middle of a payment, and try it on bad Wi-Fi.\n\nHalf the bugs we find come from exactly this.\n\n#ExploratoryTesting #QA #UX"
+  }
+]
