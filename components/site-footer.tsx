@@ -19,6 +19,8 @@ const serviceLinks = [
   { href: "/website-accessibility-audit", label: "Website accessibility audit" },
   { href: "/web-application-security-testing", label: "Web app security testing" },
   { href: "/app-launch-testing", label: "App launch testing (fixed price)" },
+  { href: "/bug-bash-testing", label: "Bug bash ($499)" },
+  { href: "/real-user-testing", label: "Real user test ($299)" },
   { href: "/pricing", label: "QA pricing" },
   { href: "/ai", label: "AI & chatbot testing" },
   { href: "/manual-testing-services", label: "Manual testing services" },

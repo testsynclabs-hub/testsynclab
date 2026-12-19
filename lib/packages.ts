@@ -194,3 +194,28 @@ export const riskFreeWeek = {
     "If you stay, billing runs month to month. No annual contract, cancel any month.",
   ],
 } as const;
+
+/** One-off, fixed-price tests. A low-risk first step before a monthly plan. */
+export const oneOffTests = [
+  {
+    name: "Bug Bash",
+    price: "$499",
+    href: "/bug-bash-testing",
+    summary:
+      "A small team of testers (usually 3 to 5) spends a day trying to break your app or site on real phones and browsers. Every bug with steps and video within 48 hours.",
+  },
+  {
+    name: "App launch testing",
+    price: "Fixed quote",
+    href: "/app-launch-testing",
+    summary:
+      "A full pre-launch pass on iOS and Android: sign-up, payments, notifications, store-review issues. Quoted per app before we start.",
+  },
+  {
+    name: "Real User Test",
+    price: "$299",
+    href: "/real-user-testing",
+    summary:
+      "5 people who have never seen your product try to use it while recording their screen and voice. You see where they get stuck, in 3 business days.",
+  },
+] as const;

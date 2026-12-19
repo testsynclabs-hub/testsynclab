@@ -957,6 +957,164 @@ export const qaTestingLandings: RankLanding[] = [
     serviceName: "ADA compliance website testing",
   },
   {
+    slug: "bug-bash-testing",
+    path: "/bug-bash-testing",
+    navLabel: "Bug bash testing",
+    navDescription: "A day of testers trying to break your app. $499, bugs in 48h.",
+    eyebrow: "Bug bash",
+    h1: "Bug bash testing: a day of testers trying to break your app",
+    title: "Bug Bash Testing Service | $499 Fixed Price, Bugs in 48h | TestSync Lab",
+    description:
+      "Book a bug bash: a small team of testers spends a day on your app or site on real phones and browsers. Every bug with steps and video in 48 hours. $499, no contract.",
+    keywords: [
+      "bug bash",
+      "bug bash testing",
+      "bug bash service",
+      "crowdtesting alternative",
+      "pre-launch bug hunt",
+      "one-off app testing",
+    ],
+    intro:
+      "A bug bash is the fastest way to find out what\u2019s broken before your users do. A small team of our testers, usually 3 to 5, spends one working day on your app or website across real iPhones, Android phones and desktop browsers. They follow your main flows, then go off-script to break things. Within 48 hours you get every bug with numbered steps, the device it happened on and a screen recording. One fixed price, $499, no monthly plan.",
+    highlights: [
+      {
+        title: "Many devices in one day",
+        detail:
+          "Different phones, OS versions and browsers at the same time, so you see the bugs that only show up on someone else\u2019s device.",
+      },
+      {
+        title: "Bugs you can fix straight away",
+        detail:
+          "Each issue has a clear title, steps, expected vs actual, device details and video. Duplicates are merged before you see them.",
+      },
+      {
+        title: "Same testers, if you want more",
+        detail:
+          "Unlike a crowd platform, the people who tested your app stay the same. If you keep us monthly, they already know your product.",
+      },
+    ],
+    pains: [
+      {
+        title: "Launching next week",
+        detail:
+          "Your team has tested its own work for months and can\u2019t see the gaps any more. Fresh eyes find them in a day.",
+      },
+      {
+        title: "No QA team yet",
+        detail:
+          "You need a proper test before a release or a demo, not a full-time hire or a long contract.",
+      },
+      {
+        title: "Crowd testing felt noisy",
+        detail:
+          "Pay-per-bug platforms can bury you in small duplicates. We send a cleaned-up list, worst bugs first.",
+      },
+    ],
+    faqs: [
+      {
+        question: "What does a bug bash cost?",
+        answer:
+          "$499 for one working day of testing by a small team (usually 3 to 5 testers) on one app or website, with the bug list in 48 hours. Larger products or several apps are quoted before we start.",
+      },
+      {
+        question: "What do you need from us?",
+        answer:
+          "A build or link we can test (TestFlight, an APK, a staging site or production), test accounts if login is needed, and the 3 to 5 flows that matter most.",
+      },
+      {
+        question: "How is this different from crowdtesting platforms?",
+        answer:
+          "Crowd platforms send your app to many unknown testers, often paid per bug. We use a small, managed team, merge duplicates and rank the bugs, and the same people can keep testing your product afterwards.",
+      },
+      {
+        question: "Can we keep testing after the bug bash?",
+        answer:
+          "Yes. Many teams move to a monthly QA plan from $449. The bug bash is a good way to see how we work first.",
+      },
+    ],
+    areaServedName: [...NA],
+    serviceName: "Bug bash testing",
+  },
+  {
+    slug: "real-user-testing",
+    path: "/real-user-testing",
+    navLabel: "Real user testing",
+    navDescription: "5 people try your product on video. $299, results in 3 days.",
+    eyebrow: "Real user test",
+    h1: "Watch 5 real people try your app or website",
+    title: "Real User Testing | 5 Recorded Sessions for $299 | TestSync Lab",
+    description:
+      "See where people get stuck. 5 people who have never seen your product try it while recording their screen and voice. Videos and a short summary in 3 business days. $299.",
+    keywords: [
+      "real user testing",
+      "user testing service",
+      "usability test videos",
+      "remote user testing",
+      "test my website with real users",
+      "app usability testing",
+    ],
+    intro:
+      "You know your product too well to see what confuses a newcomer. For a Real User Test, 5 people who have never seen your app or website try to complete tasks you choose, such as signing up, finding a product or booking a call, while recording their screen and talking through what they think. You get the 5 videos plus a one-page summary of where people got stuck and what to fix first, in 3 business days. $299, one-off.",
+    highlights: [
+      {
+        title: "Real reactions on video",
+        detail:
+          "Screen and voice for every session, so you hear the moment someone hesitates or gives up.",
+      },
+      {
+        title: "Tasks you choose",
+        detail:
+          "Up to 5 tasks per person. We help you word them so they don\u2019t give away the answer.",
+      },
+      {
+        title: "A summary you can act on",
+        detail:
+          "The main problems ranked by how many people hit them, with the timestamps in the videos.",
+      },
+    ],
+    pains: [
+      {
+        title: "Sign-ups but no activation",
+        detail:
+          "People create an account, then leave. Watching 5 people usually shows why within minutes.",
+      },
+      {
+        title: "Before a redesign",
+        detail:
+          "Find out what actually confuses people before you spend weeks changing the wrong screens.",
+      },
+      {
+        title: "Arguments in the team",
+        detail:
+          "Five videos settle most \u201cusers will understand this\u201d debates faster than another meeting.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Who are the 5 people?",
+        answer:
+          "Adults from our tester network who have not seen your product before. They are good for spotting confusing design and copy. If you need a very specific audience, such as US nurses or CFOs, tell us first and we\u2019ll say honestly whether we can find them.",
+      },
+      {
+        question: "What does a Real User Test cost?",
+        answer:
+          "$299 for 5 recorded sessions of up to 20 minutes each, plus a one-page summary, delivered in 3 business days.",
+      },
+      {
+        question: "Can you test a prototype instead of a live product?",
+        answer:
+          "Yes. A clickable Figma prototype, a staging site, a TestFlight build or a live product all work.",
+      },
+      {
+        question: "Is this the same as QA testing?",
+        answer:
+          "No. QA testing looks for bugs. A Real User Test shows whether people understand and can use the product. Many teams do both: a bug bash for bugs, a user test for clarity.",
+      },
+    ],
+    areaServedName: [...NA],
+    serviceName: "Real user testing",
+  },
+  {
     slug: "shopify-accessibility-check",
     path: "/shopify-accessibility-check",
     navLabel: "Shopify accessibility check",

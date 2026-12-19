@@ -13,6 +13,7 @@ import {
   planComparisonRows,
   pricingComparePoints,
   riskFreeWeek,
+  oneOffTests,
 } from "@/lib/packages";
 import { packageNeedMap } from "@/lib/client-guide";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
@@ -226,6 +227,29 @@ export default function PricingPage() {
               The free QA audit is separate. It&apos;s a short written review of
               your product before you pick any plan, and it costs nothing.
             </p>
+          </div>
+          <div className="mt-10">
+            <h3 className="font-[family-name:var(--font-display)] text-lg font-bold text-brand-deep">
+              One-off tests, no monthly plan
+            </h3>
+            <p className="mt-1 text-sm text-muted">
+              Want to try us on one piece of work first? These are fixed price and done in days.
+            </p>
+            <ul className="mt-4 grid gap-4 sm:grid-cols-3">
+              {oneOffTests.map((t) => (
+                <li key={t.name} className="rounded-2xl border border-line bg-white p-5">
+                  <p className="font-semibold text-slate-900">{t.name}</p>
+                  <p className="mt-1 text-xl font-bold text-brand-deep">{t.price}</p>
+                  <p className="mt-2 text-sm leading-relaxed text-slate-700">{t.summary}</p>
+                  <Link
+                    href={t.href}
+                    className="mt-3 inline-block text-sm font-semibold text-brand hover:text-brand-deep"
+                  >
+                    See how it works<span className="sr-only"> for {t.name}</span> →
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
           <p className="mt-10 text-center text-sm text-muted">
             Need more than one pod, a game/desktop scope, or a custom SLA?{" "}
