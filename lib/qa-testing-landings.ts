@@ -957,6 +957,90 @@ export const qaTestingLandings: RankLanding[] = [
     serviceName: "ADA compliance website testing",
   },
   {
+    slug: "shopify-accessibility-check",
+    path: "/shopify-accessibility-check",
+    navLabel: "Shopify accessibility check",
+    navDescription: "Free WCAG 2.2 AA check for your Shopify store.",
+    eyebrow: "Shopify accessibility",
+    h1: "Free accessibility check for your Shopify store",
+    title: "Shopify Accessibility Check (WCAG 2.2 AA / ADA) | Free | TestSync Lab",
+    description:
+      "Free accessibility check for Shopify stores. A real tester uses a screen reader and keyboard on your home, product, cart and checkout pages, then sends a plain-English fix list.",
+    keywords: [
+      "shopify accessibility",
+      "shopify accessibility check",
+      "shopify ada compliance",
+      "shopify wcag",
+      "shopify store accessibility audit",
+      "is my shopify store ada compliant",
+    ],
+    intro:
+      "Most Shopify themes look fine but still trip up shoppers who use a screen reader or a keyboard: product images with no alt text, cart and search icons with no name, variant pickers you can\u2019t reach, and pop-ups you can\u2019t close. Send us your store and a real tester will go through your home page, a product page, the cart and checkout against WCAG 2.2 AA. You get a short list of what to fix, in plain English, with the theme file or setting to change. It\u2019s free, and there\u2019s nothing to install.",
+    highlights: [
+      {
+        title: "Checked by a person",
+        detail:
+          "NVDA and VoiceOver screen readers, keyboard only and mobile, on the pages where people actually buy. Not just an automated score.",
+      },
+      {
+        title: "Fix list you can use",
+        detail:
+          "Each issue with where it is, who it affects and how to fix it in your theme, so you or your developer can sort it quickly.",
+      },
+      {
+        title: "Help if you want it",
+        detail:
+          "If you\u2019d rather not touch the theme, we can fix the issues on a duplicate theme first and retest. That part is quoted separately, only if you ask.",
+      },
+    ],
+    pains: [
+      {
+        title: "ADA demand letters",
+        detail:
+          "Small and mid-size online stores in the US regularly receive ADA website claims, often about the same few theme problems.",
+      },
+      {
+        title: "Apps and widgets don\u2019t fix the theme",
+        detail:
+          "Accessibility overlay apps sit on top of the page. They can\u2019t add missing labels or keyboard support to your theme code.",
+      },
+      {
+        title: "Shoppers who give up",
+        detail:
+          "If someone can\u2019t pick a size or reach the checkout button, they buy somewhere else and you never hear why.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is the Shopify accessibility check really free?",
+        answer:
+          "Yes. We check your home page, one product page, the cart and checkout and send you the fix list. There\u2019s no obligation. If you want a full audit or help fixing things later, we\u2019ll quote that separately.",
+      },
+      {
+        question: "Do I need to give you access to my Shopify admin?",
+        answer:
+          "No. We test your live storefront like a shopper would. We only need admin or collaborator access if you later ask us to fix the theme.",
+      },
+      {
+        question: "Is my Shopify store ADA compliant out of the box?",
+        answer:
+          "Shopify\u2019s checkout is built with accessibility in mind, but themes, apps and your own content (images, colours, pop-ups, product options) often add problems. That\u2019s where most issues we find come from.",
+      },
+      {
+        question: "Will an accessibility app make my store compliant?",
+        answer:
+          "Not on its own. Overlay apps can\u2019t change how your theme is built, and stores using them still get ADA claims. Fixing the theme itself is what actually helps shoppers.",
+      },
+      {
+        question: "Can you guarantee we won\u2019t get an ADA claim?",
+        answer:
+          "No one can honestly promise that. Fixing the issues we find and keeping a record of testing puts you in a much stronger position. For legal questions, speak to a lawyer.",
+      },
+    ],
+    areaServedName: [...NA],
+    serviceName: "Shopify accessibility check",
+  },
+  {
     slug: "website-accessibility-audit",
     path: "/website-accessibility-audit",
     navLabel: "Website accessibility audit",

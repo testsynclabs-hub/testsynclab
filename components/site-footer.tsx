@@ -15,6 +15,7 @@ const serviceLinks = [
   { href: "/accessibility-testing-services", label: "Accessibility testing (WCAG)" },
   { href: "/security-testing-services", label: "Security testing (OWASP)" },
   { href: "/ada-compliance-website-testing", label: "ADA compliance testing" },
+  { href: "/shopify-accessibility-check", label: "Free Shopify accessibility check" },
   { href: "/website-accessibility-audit", label: "Website accessibility audit" },
   { href: "/web-application-security-testing", label: "Web app security testing" },
   { href: "/app-launch-testing", label: "App launch testing (fixed price)" },
