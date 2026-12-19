@@ -1,0 +1,551 @@
+[
+ {
+  "seed": 3,
+  "scenes": [
+   {
+    "dur": 2.6,
+    "lines": [
+     {
+      "text": "Launching next week?",
+      "size": 108,
+      "weight": "ExtraBold"
+     }
+    ]
+   },
+   {
+    "dur": 3.2,
+    "lines": [
+     {
+      "text": "Book a Bug Bash",
+      "size": 104,
+      "weight": "ExtraBold",
+      "color": "accent"
+     },
+     {
+      "text": "A team of testers spends a full day trying to break your app",
+      "size": 60,
+      "weight": "SemiBold",
+      "color": "light"
+     }
+    ]
+   },
+   {
+    "dur": 4.6,
+    "lines": [
+     {
+      "text": "Real iPhones and Androids",
+      "size": 64,
+      "weight": "Bold"
+     },
+     {
+      "text": "Desktop browsers",
+      "size": 64,
+      "weight": "Bold"
+     },
+     {
+      "text": "Every bug with steps and video",
+      "size": 64,
+      "weight": "Bold"
+     }
+    ]
+   },
+   {
+    "dur": 3.2,
+    "lines": [
+     {
+      "text": "$499",
+      "size": 200,
+      "weight": "Black",
+      "color": "accent"
+     },
+     {
+      "text": "Bugs in your inbox in 48 hours",
+      "size": 60,
+      "weight": "SemiBold"
+     },
+     {
+      "text": "No monthly plan",
+      "size": 52,
+      "weight": "Bold",
+      "box": true
+     }
+    ]
+   },
+   {
+    "dur": 3.0,
+    "end": true
+   }
+  ],
+  "title": "Bug Bash",
+  "caption": "Launching next week? Book a Bug Bash.\n\nA small team of our testers spends a full day trying to break your app on real iPhones, Android phones and desktop browsers. Every bug comes with steps and a screen recording, in your inbox within 48 hours.\n\n$499, one time. No monthly plan, no contract.\n\nDM us \"bug bash\" and we'll tell you what we need to start.",
+  "hashtags": "#AppTesting #QA #Startups #MobileApps #AppLaunch #SoftwareTesting"
+ },
+ {
+  "seed": 7,
+  "scenes": [
+   {
+    "dur": 2.8,
+    "lines": [
+     {
+      "text": "Sign-ups but nobody sticks around?",
+      "size": 100,
+      "weight": "ExtraBold"
+     }
+    ]
+   },
+   {
+    "dur": 3.2,
+    "lines": [
+     {
+      "text": "Watch 5 real people try your app",
+      "size": 96,
+      "weight": "ExtraBold",
+      "color": "accent"
+     },
+     {
+      "text": "Screen and voice recorded",
+      "size": 60,
+      "weight": "SemiBold",
+      "color": "light"
+     }
+    ]
+   },
+   {
+    "dur": 4.6,
+    "lines": [
+     {
+      "text": "You pick the tasks",
+      "size": 64,
+      "weight": "Bold"
+     },
+     {
+      "text": "They think out loud",
+      "size": 64,
+      "weight": "Bold"
+     },
+     {
+      "text": "You see exactly where they get stuck",
+      "size": 64,
+      "weight": "Bold"
+     }
+    ]
+   },
+   {
+    "dur": 3.2,
+    "lines": [
+     {
+      "text": "$299",
+      "size": 200,
+      "weight": "Black",
+      "color": "accent"
+     },
+     {
+      "text": "5 videos and a one-page summary",
+      "size": 60,
+      "weight": "SemiBold"
+     },
+     {
+      "text": "Ready in 3 business days",
+      "size": 52,
+      "weight": "Bold",
+      "box": true
+     }
+    ]
+   },
+   {
+    "dur": 3.0,
+    "end": true
+   }
+  ],
+  "title": "Real User Test",
+  "caption": "People sign up, then leave. Why?\n\nWatch 5 real people try your app or website while recording their screen and voice. You choose the tasks, they think out loud, and you see exactly where they get stuck.\n\n$299 for 5 videos plus a one-page summary, ready in 3 business days.\n\nDM us \"user test\" to book one.",
+  "hashtags": "#UXResearch #UserTesting #Startups #ProductDesign #SaaS #UX"
+ },
+ {
+  "title": "Free Shopify check",
+  "seed": 11,
+  "scenes": [
+   {
+    "dur": 2.8,
+    "lines": [
+     {
+      "text": "Is your Shopify store usable without a mouse?",
+      "size": 96,
+      "weight": "ExtraBold",
+      "color": "white",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 4.6,
+    "lines": [
+     {
+      "text": "Can you reach Add to cart with Tab?",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "Do product photos have alt text?",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "Can you close every pop-up?",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 3.2,
+    "lines": [
+     {
+      "text": "We'll check it for free",
+      "size": 96,
+      "weight": "ExtraBold",
+      "color": "accent",
+      "box": false
+     },
+     {
+      "text": "Home, product, cart and checkout",
+      "size": 58,
+      "weight": "SemiBold",
+      "color": "light",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 3.0,
+    "lines": [
+     {
+      "text": "Plain-English fix list",
+      "size": 72,
+      "weight": "ExtraBold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "in 2 business days",
+      "size": 58,
+      "weight": "SemiBold",
+      "color": "light",
+      "box": false
+     },
+     {
+      "text": "Nothing to install",
+      "size": 52,
+      "weight": "Bold",
+      "color": "white",
+      "box": true
+     }
+    ]
+   },
+   {
+    "dur": 3.0,
+    "end": true
+   }
+  ],
+  "caption": "Most Shopify themes look fine but trip up shoppers who use a keyboard or a screen reader.\n\nWe're checking a handful of stores for free this month: home page, a product page, cart and checkout. You get a short plain-English list of what to fix. No admin access, nothing to install.\n\nDM us your store link.",
+  "hashtags": "#Shopify #ShopifyStore #Accessibility #Ecommerce #SmallBusiness #WCAG"
+ },
+ {
+  "title": "Overnight support",
+  "seed": 5,
+  "scenes": [
+   {
+    "dur": 2.8,
+    "lines": [
+     {
+      "text": "Your customers email at 2am",
+      "size": 100,
+      "weight": "ExtraBold",
+      "color": "white",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 3.2,
+    "lines": [
+     {
+      "text": "Your team replies at 10am",
+      "size": 96,
+      "weight": "ExtraBold",
+      "color": "accent",
+      "box": false
+     },
+     {
+      "text": "By then some have already asked for a refund",
+      "size": 58,
+      "weight": "SemiBold",
+      "color": "light",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 4.2,
+    "lines": [
+     {
+      "text": "We're in Lahore (UTC+5)",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "US nights are our working day",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "Tickets answered before you wake up",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 3.2,
+    "lines": [
+     {
+      "text": "From $449/mo",
+      "size": 150,
+      "weight": "Black",
+      "color": "accent",
+      "box": false
+     },
+     {
+      "text": "Part-time or full-time agents",
+      "size": 58,
+      "weight": "SemiBold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "Month to month",
+      "size": 52,
+      "weight": "Bold",
+      "color": "white",
+      "box": true
+     }
+    ]
+   },
+   {
+    "dur": 3.0,
+    "end": true
+   }
+  ],
+  "caption": "If most of your customers are in the US, the tickets that land at 2am wait until morning.\n\nWe're in Lahore, so US overnight hours are a normal workday for us. Our agents follow your macros and tone, and when a ticket is really a bug they write it up properly for your developers.\n\nFrom $449/mo, month to month.",
+  "hashtags": "#CustomerSupport #SaaS #Ecommerce #Startups #Outsourcing"
+ },
+ {
+  "title": "Bug report",
+  "seed": 9,
+  "scenes": [
+   {
+    "dur": 2.6,
+    "lines": [
+     {
+      "text": "\"It doesn't work\"",
+      "size": 120,
+      "weight": "ExtraBold",
+      "color": "white",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 3.0,
+    "lines": [
+     {
+      "text": "is not a bug report",
+      "size": 96,
+      "weight": "ExtraBold",
+      "color": "accent",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 5.0,
+    "lines": [
+     {
+      "text": "1. A clear title",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "2. Numbered steps",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "3. Expected vs actual",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "4. Device and version",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "5. A screen recording",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 3.0,
+    "lines": [
+     {
+      "text": "That's how we report every bug",
+      "size": 80,
+      "weight": "ExtraBold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "so developers fix it on the first try",
+      "size": 58,
+      "weight": "SemiBold",
+      "color": "light",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 3.0,
+    "end": true
+   }
+  ],
+  "caption": "\"It doesn't work\" costs a developer an hour before they even start.\n\nA bug report that gets fixed fast has five parts: a clear title, numbered steps, expected vs actual, the device and version, and a short screen recording.\n\nSave this for your team.",
+  "hashtags": "#QA #SoftwareTesting #BugReport #Developers #Startups"
+ },
+ {
+  "title": "App launch checklist",
+  "seed": 13,
+  "scenes": [
+   {
+    "dur": 2.6,
+    "lines": [
+     {
+      "text": "Before you hit publish",
+      "size": 104,
+      "weight": "ExtraBold",
+      "color": "white",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 5.4,
+    "lines": [
+     {
+      "text": "Sign up and password reset",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "Payments and in-app purchases",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "Push notifications",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "Losing signal mid-task",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "Small screens, older OS",
+      "size": 64,
+      "weight": "Bold",
+      "color": "white",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 3.2,
+    "lines": [
+     {
+      "text": "Test on a real iPhone",
+      "size": 80,
+      "weight": "ExtraBold",
+      "color": "accent",
+      "box": false
+     },
+     {
+      "text": "and a real Android",
+      "size": 80,
+      "weight": "ExtraBold",
+      "color": "accent",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 3.0,
+    "lines": [
+     {
+      "text": "Or let us do it",
+      "size": 88,
+      "weight": "ExtraBold",
+      "color": "white",
+      "box": false
+     },
+     {
+      "text": "Fixed-price launch testing",
+      "size": 58,
+      "weight": "SemiBold",
+      "color": "light",
+      "box": false
+     }
+    ]
+   },
+   {
+    "dur": 3.0,
+    "end": true
+   }
+  ],
+  "caption": "Most launch-day bugs aren't exotic. They're the basics nobody had time to check on a real phone.\n\nSign-up and password reset, payments, push notifications, losing signal halfway through, and small screens with older OS versions.\n\nCheck these on at least one iPhone and one Android before you publish. Or send it to us: fixed-price launch testing.",
+  "hashtags": "#AppTesting #AppLaunch #iOS #Android #MobileApps #QA"
+ }
+]
