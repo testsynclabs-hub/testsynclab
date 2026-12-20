@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { FreeQaAuditCta } from "@/components/free-qa-audit-cta";
-import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
+import { auditHref, FREE_QA_AUDIT_LABEL, trialHref } from "@/lib/cta";
 import type { ServiceLanding } from "@/lib/service-landings";
 import { brandTitle, withSocial } from "@/lib/seo";
 import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
@@ -121,10 +121,10 @@ export function ServiceLandingPage({ landing }: { landing: ServiceLanding }) {
               {FREE_QA_AUDIT_LABEL}
             </Link>
             <Link
-              href="/pricing"
+              href={trialHref(`service-${landing.slug}`)}
               className="inline-flex rounded-xl border border-brand/30 bg-white px-5 py-3 text-sm font-bold text-brand-deep hover:bg-brand-soft"
             >
-              See packages
+              Start 1-week trial ($449)
             </Link>
           </div>
         </div>

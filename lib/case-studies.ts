@@ -22,7 +22,10 @@ export type CaseStudy = {
   deliverables: string[];
 };
 
-/** Anonymized delivery snapshots — real patterns, no invented logos. */
+/**
+ * Example engagements: how we approach common projects. These are NOT client results.
+ * Replace or add real case studies only with real clients and their permission.
+ */
 export const caseStudies: CaseStudy[] = [
   {
     id: "saas-checkout",
@@ -31,10 +34,10 @@ export const caseStudies: CaseStudy[] = [
     summary:
       "Pre-release coverage for checkout, seats, and failed payments before a pricing go-live.",
     problem:
-      "Founders were still click-testing checkout the night before go-live. Same payment edge cases kept returning.",
-    work: "Mapped critical journeys, ran exploratory + regression on billing, seats, and failed-payment paths.",
+      "Founders click-test checkout themselves the night before a pricing change, and the same payment edge cases keep coming back.",
+    work: "Map the money journeys, then run exploratory and regression testing on billing, seat changes, coupons and failed payments.",
     outcome:
-      "14 high-severity issues caught pre-release — including a seat-upgrade path that silently under-charged.",
+      "A prioritized bug list with steps and video before go-live, and a short regression checklist you can rerun on every pricing change.",
     lanes: ["manual"],
     services: [
       { href: "/saas-testing-services", label: "SaaS testing" },
@@ -55,10 +58,10 @@ export const caseStudies: CaseStudy[] = [
     summary:
       "Shared iOS and Android coverage for install, signup, and the first session before a store release.",
     problem:
-      "Install → signup → first value was leaking users. No shared test notes across iOS and Android.",
-    work: "Device-matrix smoke plus deep exploratory on auth, permissions, and first-session journeys.",
+      "Users drop off between install, sign-up and first use, and nobody has tested iOS and Android side by side.",
+    work: "A smoke pass across a device matrix, then deep exploratory testing on login, permissions and the first session.",
     outcome:
-      "Blocked a release with a login-loop on Android 14 and shipped a tighter go/no-go checklist.",
+      "Bugs per device and OS version with recordings, plus a go/no-go checklist for each store release.",
     lanes: ["mobile", "manual"],
     services: [
       { href: "/mobile-app-testing", label: "Mobile app testing" },
@@ -79,10 +82,10 @@ export const caseStudies: CaseStudy[] = [
     summary:
       "Contract checks on auth, webhooks, and error shapes, wired into a weekly release gate.",
     problem:
-      "UI looked fine while contract breaks in partner webhooks reached production twice in a month.",
-    work: "API/contract checks on auth, webhooks, and error shapes — wired into the release gate.",
+      "The UI looks fine, but API and webhook changes break partner integrations in production.",
+    work: "API and contract checks on auth, webhooks and error responses, run before every release.",
     outcome:
-      "Zero webhook-class escapes in the next four releases; eng got reproducible payloads, not screenshots.",
+      "Failing requests with exact payloads your engineers can reproduce, and a check that runs before each weekly release.",
     lanes: ["api"],
     services: [
       { href: "/services/api-testing", label: "API testing" },

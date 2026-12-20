@@ -11,7 +11,7 @@ export function CaseStudiesSection() {
       <div className="mx-auto w-full max-w-6xl px-5 sm:px-8">
         <div className="max-w-2xl">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand">
-            Delivery snapshots
+            Example engagements
           </p>
           <h2
             id="cases-heading"
@@ -20,8 +20,8 @@ export function CaseStudiesSection() {
             What a month of senior QA looks like
           </h2>
           <p className="mt-4 text-lg text-muted">
-            Anonymized patterns from product teams that needed coverage before
-            the next release — without hiring a full QA department.
+            Example engagements showing how we approach common projects and
+            what you get. These are illustrations, not named client results.
           </p>
           <Link
             href="/portfolio"
@@ -47,15 +47,15 @@ export function CaseStudiesSection() {
                 </h3>
                 <dl className="mt-5 space-y-4 text-sm leading-relaxed">
                   <div>
-                    <dt className="font-semibold text-slate-800">Problem</dt>
+                    <dt className="font-semibold text-slate-800">Typical situation</dt>
                     <dd className="mt-1 text-muted">{item.problem}</dd>
                   </div>
                   <div>
-                    <dt className="font-semibold text-slate-800">What we did</dt>
+                    <dt className="font-semibold text-slate-800">What we test</dt>
                     <dd className="mt-1 text-muted">{item.work}</dd>
                   </div>
                   <div>
-                    <dt className="font-semibold text-slate-800">Outcome</dt>
+                    <dt className="font-semibold text-slate-800">What you get</dt>
                     <dd className="mt-1 font-medium text-brand-deep">
                       {item.outcome}
                     </dd>

@@ -1,5 +1,5 @@
 import { allRoles } from "@/lib/roles";
-export const FREE_QA_AUDIT_LABEL = "Free QA Audit" as const;
+export const FREE_QA_AUDIT_LABEL = "Get a free QA audit" as const;
 export const FREE_CONSULT_LABEL = "Get a Free Quote" as const;
 
 /** General (all services) consultation — used by header and sticky CTAs. */
@@ -14,7 +14,7 @@ export const AI_CONSULT_PLAN = "ai" as const;
 
 export const PLAN_LABELS: Record<string, string> = {
   audit: "Free QA Audit",
-  "release-check": "1-Week QA Release Check ($449 fixed)",
+  "release-check": "1-week QA trial ($449 fixed)",
   starter: "Starter",
   basic: "Basic",
   growth: "Growth",
@@ -53,6 +53,13 @@ export function planDisplayName(plan: string) {
     return role ? `${role.title} (part-time from $449, full-time ${role.fullTime}/mo)` : "Custom remote team";
   }
   return plan.replace(/-/g, " ");
+}
+
+/** The paid 1-week trial (URL kept as /qa-release-check for SEO). */
+export function trialHref(source?: string) {
+  const params = new URLSearchParams({ plan: "release-check" });
+  if (source) params.set("source", source);
+  return `/contact?${params.toString()}`;
 }
 
 export function auditHref(source?: string) {

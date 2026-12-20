@@ -1,6 +1,5 @@
 import Link from "next/link";
-import { consultHref, FREE_CONSULT_LABEL } from "@/lib/cta";
-import { SITE_EMAIL } from "@/lib/site";
+import { auditHref, trialHref } from "@/lib/cta";
 
 export function StickyCta() {
   return (
@@ -9,17 +8,17 @@ export function StickyCta() {
       className="fixed inset-x-0 bottom-0 z-40 w-full border-t border-brand/20 bg-white/95 p-3 shadow-[0_-8px_30px_rgba(29,78,216,0.12)] backdrop-blur md:hidden"
     >
       <div className="mx-auto flex max-w-6xl gap-2">
-        <a
-          href={`mailto:${SITE_EMAIL}?subject=Free%20Consultation%20Request`}
+        <Link
+          href={trialHref("sticky-mobile")}
           className="inline-flex flex-1 items-center justify-center rounded-lg border border-brand/30 px-3 py-3 text-sm font-bold text-brand-deep"
         >
-          Email Us
-        </a>
+          1-week trial
+        </Link>
         <Link
-          href={consultHref("sticky-mobile")}
+          href={auditHref("sticky-mobile")}
           className="inline-flex flex-[1.4] items-center justify-center rounded-lg bg-brand px-3 py-3 text-sm font-bold text-white"
         >
-          {FREE_CONSULT_LABEL}
+          Free QA audit
         </Link>
       </div>
     </div>

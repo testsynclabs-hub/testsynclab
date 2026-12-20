@@ -62,7 +62,7 @@ export default async function PortfolioPiecePage({ params }: Props) {
         description: item.summary,
         url,
         image: `${SITE_URL}${ogImageUrl(item.title, item.industry)}`,
-        genre: "Software QA case study (anonymized)",
+        genre: "Example QA engagement",
         about: item.industry,
         author: { "@id": ORG_ID },
         publisher: { "@id": ORG_ID },
@@ -101,9 +101,9 @@ export default async function PortfolioPiecePage({ params }: Props) {
           <dl className="grid gap-6 lg:grid-cols-3">
             {(
               [
-                ["Problem", item.problem],
-                ["What we did", item.work],
-                ["Outcome", item.outcome],
+                ["Typical situation", item.problem],
+                ["What we test", item.work],
+                ["What you get", item.outcome],
               ] as const
             ).map(([label, text]) => (
               <div
@@ -113,7 +113,7 @@ export default async function PortfolioPiecePage({ params }: Props) {
                 <dt className="text-sm font-bold text-slate-900">{label}</dt>
                 <dd
                   className={`mt-2 leading-relaxed ${
-                    label === "Outcome"
+                    label === "What you get"
                       ? "font-medium text-brand-deep"
                       : "text-muted"
                   }`}
@@ -167,7 +167,7 @@ export default async function PortfolioPiecePage({ params }: Props) {
 
           <p className="mt-12 text-sm text-muted">
             <Link href="/portfolio" className="font-bold text-brand hover:text-brand-deep">
-              ← All snapshots
+              ← All examples
             </Link>
           </p>
         </div>

@@ -6,7 +6,8 @@ import Link from "next/link";
 import { AiPackageGrid } from "@/components/ai-package-grid";
 import { FreeQaAuditCta } from "@/components/free-qa-audit-cta";
 import { PackageGrid } from "@/components/package-grid";
-import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
+import { auditHref, trialHref } from "@/lib/cta";
+import { moreServices } from "@/lib/site";
 import { aiPackagePolicy, aiPackages } from "@/lib/ai";
 import {
   planComparisonColumns,
@@ -19,9 +20,9 @@ import { packageNeedMap } from "@/lib/client-guide";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = withSocial({
-  title: "Pricing: QA, AI & Support Plans from $449",
+  title: "QA Testing Pricing: Plans from $449/mo + $449 Trial Week",
   description:
-    "QA pricing: Starter $449 (~15h/week), Basic $999, Growth $1,899, Scale $2,799 (~40h/week). Risk-free first week, month-to-month. AI support from $99/mo.",
+    "QA testing pricing: 1-week trial $449, Starter $449/mo (~15h/week), Basic $999, Growth $1,899, Scale $2,799 (~40h/week). Bug Bash $499. Month to month.",
   keywords: [
     "QA testing pricing",
     "QA retainer pricing",
@@ -123,18 +124,20 @@ export default function PricingPage() {
             not more hours. Your first week is risk-free, and every plan is
             month-to-month.
           </p>
-          <p className="mt-3 max-w-2xl text-base font-semibold text-brand-deep">
-            Need customer support or sales help too?{" "}
-            <Link href="/ai-support-sales" className="underline hover:text-brand">
-              AI support & sales teams from $99/mo →
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <Link
+              href={auditHref("pricing-hero")}
+              className="inline-flex justify-center rounded-xl bg-brand px-5 py-3 text-sm font-bold text-white hover:bg-brand-deep"
+            >
+              Get a free QA audit
             </Link>
-          </p>
-          <Link
-            href={auditHref("pricing-hero")}
-            className="mt-6 inline-flex rounded-xl bg-brand px-5 py-3 text-sm font-bold text-white hover:bg-brand-deep"
-          >
-            {FREE_QA_AUDIT_LABEL} first
-          </Link>
+            <Link
+              href={trialHref("pricing-hero")}
+              className="inline-flex justify-center rounded-xl border border-brand/30 bg-white px-5 py-3 text-sm font-bold text-brand-deep hover:bg-brand-soft"
+            >
+              Start 1-week trial ($449)
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -376,6 +379,35 @@ export default function PricingPage() {
         </div>
       </section>
 
+      <section
+        className="border-t border-line bg-white py-16 sm:py-20"
+        aria-labelledby="pricing-more-heading"
+      >
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <h2
+            id="pricing-more-heading"
+            className="font-[family-name:var(--font-display)] text-2xl font-extrabold tracking-tight text-brand-deep sm:text-3xl"
+          >
+            More services
+          </h2>
+          <p className="mt-3 max-w-2xl text-muted">
+            Besides QA, we also build and run products. Prices are on each page.
+          </p>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {moreServices.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="block h-full rounded-2xl border border-line bg-surface p-5 transition hover:border-brand/40"
+                >
+                  <span className="font-bold text-slate-900">{item.title}</span>
+                  <span className="mt-2 block text-sm leading-relaxed text-muted">{item.summary}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
       <FreeQaAuditCta
         source="pricing-footer"
         heading="Unsure which package fits?"

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { trackCtaClick } from "@/lib/analytics";
-import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
+import { auditHref, FREE_QA_AUDIT_LABEL, trialHref } from "@/lib/cta";
 
 type Variant = "banner" | "card" | "compact";
 
@@ -55,10 +55,10 @@ export function FreeQaAuditCta({
             {FREE_QA_AUDIT_LABEL}
           </Link>
           <Link
-            href="/pricing"
+            href={trialHref(source)}
             className="inline-flex items-center justify-center rounded-xl border border-brand/30 bg-white px-5 py-2.5 text-sm font-bold text-brand-deep hover:bg-brand-soft"
           >
-            View packages
+            Start 1-week trial ($449)
           </Link>
         </div>
       </aside>
@@ -74,13 +74,21 @@ export function FreeQaAuditCta({
           </h2>
           <p className="mt-3 text-base text-blue-100 sm:text-lg">{body}</p>
         </div>
-        <Link
-          href={href}
-          onClick={onAuditClick}
-          className="inline-flex shrink-0 items-center justify-center rounded-xl bg-white px-6 py-3.5 text-base font-bold text-brand-deep transition duration-200 hover:bg-brand-soft"
-        >
-          {FREE_QA_AUDIT_LABEL}
-        </Link>
+        <div className="flex shrink-0 flex-col gap-3 sm:items-end">
+          <Link
+            href={href}
+            onClick={onAuditClick}
+            className="inline-flex items-center justify-center rounded-xl bg-white px-6 py-3.5 text-base font-bold text-brand-deep transition duration-200 hover:bg-brand-soft"
+          >
+            {FREE_QA_AUDIT_LABEL}
+          </Link>
+          <Link
+            href={trialHref(source)}
+            className="inline-flex items-center justify-center rounded-xl border border-white/40 px-6 py-3 text-sm font-bold text-white transition duration-200 hover:bg-white/10"
+          >
+            Start 1-week trial ($449)
+          </Link>
+        </div>
       </div>
     </section>
   );

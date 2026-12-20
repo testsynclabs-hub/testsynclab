@@ -13,9 +13,9 @@ import {
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = withSocial({
-  title: "QA Portfolio: SaaS, Mobile & API Testing Work",
+  title: "Case Studies & Example QA Work: SaaS, Mobile & API",
   description:
-    "TestSync Lab portfolio — anonymized QA delivery snapshots for SaaS, mobile, and API releases. One practice, one report, client names kept private.",
+    "How TestSync Lab tests SaaS checkouts, mobile apps and APIs: example engagements, what we test and what you get, plus a sample bug report. Client case studies coming soon.",
   keywords: [
     "TestSync Lab portfolio",
     "QA agency portfolio",
@@ -27,7 +27,7 @@ export const metadata: Metadata = withSocial({
   openGraph: {
     title: "QA portfolio | TestSync Lab",
     description:
-      "Anonymized delivery snapshots from TestSync Lab — manual, API, and mobile QA under one brand.",
+      "Example QA engagements from TestSync Lab: what we test and what you get.",
     url: "/portfolio",
   },
 }, { eyebrow: "Portfolio" });
@@ -39,7 +39,7 @@ const portfolioJsonLd = {
       ...webPageNode({
         path: "/portfolio",
         name: `${SITE_NAME} QA portfolio`,
-        description: "Anonymized software QA delivery snapshots from TestSync Lab.",
+        description: "Example QA engagements from TestSync Lab.",
         type: "CollectionPage",
       }),
       mainEntity: { "@id": `${SITE_URL}/portfolio#list` },
@@ -68,15 +68,16 @@ export default function PortfolioPage() {
       <section className="border-b border-line bg-gradient-to-br from-white via-sky-50 to-blue-100 py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">
           <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand">
-            {SITE_NAME} portfolio
+            Case studies
           </p>
           <h1 className="mt-3 max-w-3xl font-[family-name:var(--font-display)] text-4xl font-extrabold tracking-tight text-brand-deep sm:text-5xl">
-            The work, under one lab
+            How we test, with examples
           </h1>
           <p className="mt-4 max-w-2xl text-lg text-muted">
-            Anonymized snapshots from product teams that needed coverage before
-            the next release. Client names stay private. The practice does not:
-            every engagement is scoped, staffed, and reported as {SITE_NAME}.
+            We&apos;re a young team, so instead of polished client stories
+            here&apos;s exactly how we approach common projects and what you get
+            at the end. Client case studies will be added here once clients
+            agree to share them.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Link
@@ -100,26 +101,26 @@ export default function PortfolioPage() {
           <div className="grid gap-6 lg:grid-cols-3">
             <div className="rounded-2xl border border-line bg-white p-5">
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-brand">
-                One brand
+                Honest examples
               </p>
               <p className="mt-2 font-[family-name:var(--font-display)] text-lg font-bold text-slate-900">
-                Clients hire the lab
+                No invented results
               </p>
               <p className="mt-2 text-sm leading-relaxed text-muted">
-                Scope, cycle, and handoff sit with {SITE_NAME}. There is one
-                portfolio because there is one report.
+                These describe how we work, not results from named clients. We
+                won&apos;t publish numbers we can&apos;t stand behind.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-white p-5">
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-brand">
-                NDA-safe
+                See the real format
               </p>
               <p className="mt-2 font-[family-name:var(--font-display)] text-lg font-bold text-slate-900">
-                Patterns, not logos
+                Sample bug report
               </p>
               <p className="mt-2 text-sm leading-relaxed text-muted">
-                No invented client marks. These are the same delivery patterns
-                already on the homepage, written so a buyer can see the work.
+                Every engagement ends with bugs like the ones in our sample
+                report: steps, severity, device and a screen recording.
               </p>
             </div>
             <div className="rounded-2xl border border-line bg-white p-5">
@@ -138,11 +139,11 @@ export default function PortfolioPage() {
 
           <div className="mt-14">
             <h2 className="font-[family-name:var(--font-display)] text-2xl font-bold text-slate-900">
-              Delivery snapshots
+              Example engagements
             </h2>
             <p className="mt-3 max-w-2xl text-muted">
-              Three anonymized engagements. Open any snapshot for the problem,
-              the work, and the artifacts that left the cycle.
+              Three typical projects. Open any one for the situation, what we
+              test, and what you get.
             </p>
             <div className="mt-8">
               <PortfolioBrowser />
