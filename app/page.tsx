@@ -477,7 +477,7 @@ export default function HomePage() {
               </Link>
             </p>
           </div>
-          <div className="rounded-2xl border border-line bg-white p-5 shadow-sm sm:p-8">
+          <div>
             <ContactForm plan="audit" source="home-form" />
           </div>
         </div>
