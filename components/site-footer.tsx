@@ -1,40 +1,34 @@
 import Link from "next/link";
 import { FooterColumns } from "@/components/footer-link-group";
-import { consultHref, FREE_CONSULT_LABEL } from "@/lib/cta";
+import { auditHref } from "@/lib/cta";
 import { SITE_EMAIL, SITE_INSTAGRAM, SITE_LINKEDIN, SITE_NAME } from "@/lib/site";
 
 /** Top 10 shown first; remainder behind “Show more”. */
 const serviceLinks = [
-  { href: "/services", label: "Test — QA & testing" },
-  { href: "/ai-development", label: "Build — AI chatbots & development" },
-  { href: "/ai-support-sales", label: "Run — AI support & sales teams" },
-  { href: "/hire-remote-agents", label: "Hire remote agents by role" },
-  { href: "/ai-chatbot-development", label: "AI chatbot development" },
-  { href: "/hire-ai-ml-engineers", label: "Hire AI/ML engineers" },
-  { href: "/customer-support-outsourcing", label: "Customer support outsourcing" },
+  { href: "/services", label: "All QA services" },
+  { href: "/services/manual-testing", label: "Manual & exploratory testing" },
+  { href: "/services/playwright-automation", label: "Playwright automation" },
+  { href: "/services/api-testing", label: "API testing" },
+  { href: "/mobile-app-testing", label: "Mobile app testing" },
+  { href: "/ecommerce-testing-services", label: "Shopify & e-commerce testing" },
+  { href: "/chatbot-testing-services", label: "AI chatbot testing" },
+  { href: "/bug-bash-testing", label: "Bug Bash ($499)" },
+  { href: "/real-user-testing", label: "Real User Test ($299)" },
+  { href: "/qa-release-check", label: "1-week QA trial ($449)" },
+  // More
+  { href: "/white-label-qa", label: "White-label QA for agencies" },
+  { href: "/app-launch-testing", label: "App launch testing (fixed price)" },
   { href: "/accessibility-testing-services", label: "Accessibility testing (WCAG)" },
-  { href: "/security-testing-services", label: "Security testing (OWASP)" },
   { href: "/ada-compliance-website-testing", label: "ADA compliance testing" },
   { href: "/shopify-accessibility-check", label: "Free Shopify accessibility check" },
   { href: "/website-accessibility-audit", label: "Website accessibility audit" },
+  { href: "/security-testing-services", label: "Security testing (OWASP)" },
   { href: "/web-application-security-testing", label: "Web app security testing" },
-  { href: "/app-launch-testing", label: "App launch testing (fixed price)" },
-  { href: "/bug-bash-testing", label: "Bug bash ($499)" },
-  { href: "/real-user-testing", label: "Real user test ($299)" },
-  { href: "/pricing", label: "QA pricing" },
-  { href: "/ai", label: "AI & chatbot testing" },
+  { href: "/ai", label: "AI testing" },
   { href: "/manual-testing-services", label: "Manual testing services" },
   { href: "/automation-testing-services", label: "Automation testing" },
-  { href: "/mobile-app-testing", label: "Mobile app testing" },
   { href: "/api-testing-services", label: "API testing services" },
   { href: "/saas-testing-services", label: "SaaS testing" },
-  // More
-  { href: "/shopify-customer-support-outsourcing", label: "Shopify customer support" },
-  { href: "/appointment-setting-services", label: "Appointment setting & SDR" },
-  { href: "/ai-automation-agency", label: "AI automation" },
-  { href: "/services/manual-testing", label: "Manual testing" },
-  { href: "/services/api-testing", label: "API testing" },
-  { href: "/services/playwright-automation", label: "Playwright automation" },
   { href: "/services/performance-testing", label: "Performance testing" },
   { href: "/ai-qa-testing", label: "AI QA / AI SQA" },
   { href: "/qa-as-a-service", label: "QA as a service" },
@@ -44,7 +38,6 @@ const serviceLinks = [
   { href: "/sqa-services", label: "SQA services" },
   { href: "/qa-qc-services", label: "QA QC services" },
   { href: "/regression-testing-services", label: "Regression testing" },
-  { href: "/ecommerce-testing-services", label: "Ecommerce testing" },
   { href: "/functional-testing-services", label: "Functional testing" },
   { href: "/end-to-end-testing", label: "End-to-end testing" },
   { href: "/continuous-testing-services", label: "Continuous testing" },
@@ -54,15 +47,28 @@ const serviceLinks = [
   { href: "/cross-browser-testing", label: "Cross-browser testing" },
   { href: "/dedicated-qa-team", label: "Dedicated QA team" },
   { href: "/offshore-qa-testing", label: "Offshore QA" },
-  { href: "/chatbot-testing-services", label: "Chatbot testing" },
   { href: "/ios-app-testing", label: "iOS app testing" },
   { href: "/android-app-testing", label: "Android app testing" },
+] as const;
+
+const otherServiceLinks = [
+  { href: "/more-services", label: "All other services" },
+  { href: "/ai-chatbot-development", label: "AI chatbots & automation" },
+  { href: "/ai-automation-agency", label: "AI automation" },
+  { href: "/ai-development", label: "Websites & MVPs" },
+  { href: "/ai-support-sales", label: "AI + human support & sales teams" },
+  { href: "/customer-support-outsourcing", label: "Customer support outsourcing" },
+  { href: "/shopify-customer-support-outsourcing", label: "Shopify customer support" },
+  { href: "/appointment-setting-services", label: "Appointment setting & SDR" },
+  { href: "/hire-remote-agents", label: "Hire remote agents by role" },
+  { href: "/hire-ai-ml-engineers", label: "Hire AI/ML engineers" },
 ] as const;
 
 const companyLinks = [
   { href: "/pricing", label: "Pricing" },
   { href: "/about", label: "About" },
-  { href: "/portfolio", label: "Portfolio" },
+  { href: "/portfolio", label: "Case studies" },
+  { href: "/white-label-qa", label: "For agencies" },
   { href: "/blog", label: "Blog" },
   { href: "/tools", label: "Free tools" },
   { href: "/faq", label: "FAQ" },
@@ -103,8 +109,8 @@ export function SiteFooter() {
         {SITE_NAME}
       </p>
       <p className="mt-3 max-w-xs text-sm leading-relaxed text-slate-400">
-        One senior remote team to test, build, and run your product — QA,
-        AI chatbots, development, and support & sales teams.
+        QA testing for SaaS teams, Shopify stores and agencies. Manual and
+        automated testing, with every bug reported with steps and video.
       </p>
       <a
         href={`mailto:${SITE_EMAIL}`}
@@ -114,10 +120,10 @@ export function SiteFooter() {
       </a>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         <Link
-          href={consultHref("footer-contact")}
+          href={auditHref("footer-contact")}
           className="inline-flex rounded-lg bg-brand px-3.5 py-2 text-sm font-bold text-white hover:bg-brand-bright"
         >
-          {FREE_CONSULT_LABEL}
+          Get a free QA audit
         </Link>
         <a
           href={SITE_LINKEDIN}
@@ -156,6 +162,21 @@ export function SiteFooter() {
           </li>
         ))}
       </ul>
+      <h3 className="mt-8 font-[family-name:var(--font-display)] text-xs font-semibold uppercase tracking-[0.14em] text-blue-300">
+        More services
+      </h3>
+      <ul className="mt-3 space-y-2 text-sm">
+        {otherServiceLinks.map((link) => (
+          <li key={link.href}>
+            <Link
+              href={link.href}
+              className="transition-colors hover:text-blue-300"
+            >
+              {link.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
     </nav>
   );
 
@@ -178,7 +199,7 @@ export function SiteFooter() {
       <div className="border-t border-white/10">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-5 py-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-8 sm:text-sm">
           <p>
-            © {year} {SITE_NAME}. QA testing, AI development, and support &amp; sales teams worldwide.
+            © {year} {SITE_NAME}. QA and software testing for SaaS, e-commerce and agencies.
           </p>
           <nav aria-label="Legal">
             <ul className="flex flex-wrap gap-x-4 gap-y-1">

@@ -150,19 +150,21 @@ export const growthLandings: GrowthLanding[] = [
   {
     slug: "qa-release-check",
     path: "/qa-release-check",
-    title: "1-Week QA Release Check — $449 Fixed | TestSync Lab",
+    title: "1-Week QA Trial ($449 Fixed): Test Before You Commit | TestSync Lab",
     description:
-      "One week of senior QA on your web or mobile app before release: real devices, a prioritized bug report with screen recordings, and a walkthrough call. $449 fixed price.",
+      "Try our QA team for one week: senior testers on your web or mobile app, real devices, a prioritized bug report with screen recordings and a walkthrough call. $449 fixed, pay only if it's useful.",
     keywords: [
       "QA release check",
+      "1 week QA trial",
+      "QA trial",
       "pre-release testing service",
       "one week QA audit",
       "app testing before launch",
       "fixed price software testing",
       "UAT testing service",
     ],
-    eyebrow: "Fixed-price QA",
-    h1: "1-Week QA Release Check — $449 fixed",
+    eyebrow: "1-week QA trial",
+    h1: "1-week QA trial: $449 fixed",
     intro:
       "Before your next release, our senior testers spend one week on your web or mobile app. You get a prioritized bug report with steps, screenshots, and screen recordings — and a 20-minute walkthrough. No contract, no monthly commitment.",
     highlightsHeading: "What you get in one week",
@@ -194,7 +196,7 @@ export const growthLandings: GrowthLanding[] = [
     ],
     plans: [
       {
-        name: "1-Week Release Check",
+        name: "1-week QA trial",
         price: "$449",
         note: "fixed",
         detail: "One app or website, 5 key journeys, real devices, bug report with videos, walkthrough call.",
@@ -233,9 +235,9 @@ export const growthLandings: GrowthLanding[] = [
       { href: "/uat-testing-services", label: "UAT testing" },
       { href: "/pricing", label: "All QA plans" },
     ],
-    cta: { href: c("release-check", "release-check-hero"), label: "Book a release check" },
+    cta: { href: c("release-check", "release-check-hero"), label: "Start your 1-week trial" },
     closing: "Tell us what you are shipping and when. We reply within one business day with a start date.",
-    serviceName: "1-Week QA Release Check",
+    serviceName: "1-week QA trial",
     serviceType: "Software testing",
     areaServed: GLOBAL,
   },

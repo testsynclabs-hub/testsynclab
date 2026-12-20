@@ -94,7 +94,7 @@ export function FooterColumns({
 
         <nav aria-label="Services" className="min-w-0">
           <h3 className="font-[family-name:var(--font-display)] text-xs font-semibold uppercase tracking-[0.14em] text-blue-300">
-            Services
+            QA services
           </h3>
           <PreviewList links={servicePreview} />
           {serviceMore.length > 0 ? (
@@ -171,7 +171,7 @@ export function FooterColumns({
       (openSection === "markets" && marketMore.length > 0) ? (
         <div className="mx-auto w-full max-w-6xl px-5 pb-8 sm:px-8">
           <ExpandPanel
-            title="Services"
+            title="QA services"
             links={serviceMore}
             open={openSection === "services"}
           />

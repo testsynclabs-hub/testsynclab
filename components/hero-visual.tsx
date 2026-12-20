@@ -3,13 +3,12 @@
 import { useEffect, useState } from "react";
 
 const contexts = [
-  "web & mobile testing",
+  "SaaS web apps",
+  "Shopify checkouts",
+  "iOS & Android apps",
+  "APIs",
   "AI chatbots",
-  "websites & apps",
-  "support desks",
-  "sales outreach",
-  "MIS & reporting",
-  "collections",
+  "every release",
 ] as const;
 
 export function HeroVisual() {
@@ -40,7 +39,7 @@ export function HeroVisual() {
 
       <div className="animate-drift relative max-w-md text-right">
         <p className="text-sm font-medium text-slate-200 lg:text-base">
-          TestSync Lab covers
+          We test
         </p>
         <div className="mt-3 ml-auto inline-flex min-h-[3rem] items-center rounded-full border-2 border-emerald-300/80 bg-emerald-400/10 px-4 py-2 shadow-[0_0_40px_rgba(52,211,153,0.15)] backdrop-blur-sm lg:mt-4 lg:min-h-[3.25rem] lg:px-5 lg:py-2.5">
           <span
@@ -62,7 +61,7 @@ export function HeroVisual() {
               </span>
             ))}
             <span className="invisible col-start-1 row-start-1 whitespace-nowrap">
-              web & mobile testing
+              iOS & Android apps
             </span>
           </span>
         </div>

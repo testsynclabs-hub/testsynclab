@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { PackageGrid } from "@/components/package-grid";
 import { Reveal } from "@/components/reveal";
-import { auditHref, FREE_QA_AUDIT_LABEL } from "@/lib/cta";
+import { auditHref, FREE_QA_AUDIT_LABEL, trialHref } from "@/lib/cta";
 import type { MarketFaq } from "@/lib/markets";
 import { marketNavChildren } from "@/lib/markets";
 import { breadcrumbNode, webPageNode } from "@/lib/structured-data";
@@ -108,10 +108,10 @@ export function MarketLanding({
               {FREE_QA_AUDIT_LABEL}
             </Link>
             <Link
-              href="/pricing"
+              href={trialHref(`${path.replace("/", "")}-hero`)}
               className="inline-flex rounded-xl border border-brand/30 bg-white px-6 py-3.5 font-bold text-brand-deep hover:bg-brand-soft"
             >
-              See packages
+              Start 1-week trial ($449)
             </Link>
           </div>
         </div>

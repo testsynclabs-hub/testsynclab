@@ -11,13 +11,13 @@ export const SITE_LINKEDIN =
 export const SITE_INSTAGRAM = "https://www.instagram.com/testsync_lab/" as const;
 
 export const SITE_TITLE =
-  "TestSync Lab | QA, AI Chatbots & Remote Teams from $449" as const;
+  "QA Testing for SaaS & Shopify Stores | TestSync Lab" as const;
 
 export const SITE_DESCRIPTION =
-  "TestSync Lab tests, builds, and runs software for teams in the USA, UK, Europe, Canada, Australia, UAE, and Saudi Arabia: QA testing from $449/mo, AI chatbots and agents, websites and apps, and AI + human support and sales teams. Senior QA engineers, fixed prices, risk-free first week." as const;
+  "TestSync Lab is a QA testing company for SaaS teams, Shopify and e-commerce stores, and dev agencies: manual and exploratory testing, Playwright and API automation, mobile and AI chatbot testing. Free QA audit, 1-week trial for $449, then month to month." as const;
 
 export const SITE_TAGLINE =
-  "One senior remote team to test, build, and run your product — with AI." as const;
+  "QA testing that catches bugs before your users do." as const;
 
 export const SITE_ALTERNATE_NAMES = [
   "TestSync Lab QA",
@@ -184,54 +184,23 @@ export type PrimaryNavItem =
   | { type: "link"; href: string; label: string }
   | { type: "menu"; id: string; label: string; href?: string; children: NavChild[] };
 
-/** Testlio-style primary navigation with dropdowns */
+/** QA-first primary navigation. Non-QA services sit one level deeper under "More Services". */
 export const primaryNav: PrimaryNavItem[] = [
-  { type: "link", href: "/", label: "Home" },
   {
     type: "menu",
-    id: "services",
-    label: "Services",
+    id: "qa",
+    label: "QA Services",
     href: "/services",
     children: [
       {
-        href: "/services",
-        label: "Test — QA & testing",
-        description: "Manual, API, automation, and AI testing from $449/mo.",
-      },
-      {
-        href: "/ai-development",
-        label: "Build — AI chatbots & development",
-        description: "AI chatbots, agents, websites, and apps at fixed prices.",
-      },
-      {
-        href: "/ai-support-sales",
-        label: "Run — AI support & sales teams",
-        description: "AI chat assistant plus human support and sales agents.",
-      },
-      {
-        href: "/hire-remote-agents",
-        label: "Hire remote agents by role",
-        description: "Support, CSM, collections, SDR, MIS — from $449/mo.",
-      },
-      {
-        href: "/ai-chatbot-development",
-        label: "AI chatbot development",
-        description: "Website and WhatsApp chatbots from $449 setup.",
-      },
-      {
-        href: "/hire-ai-ml-engineers",
-        label: "Hire AI/ML engineers",
-        description: "Remote AI engineers from $449/mo.",
-      },
-      {
-        href: "/customer-support-outsourcing",
-        label: "Customer support outsourcing",
-        description: "Live chat, email, and phone agents from $449/mo.",
-      },
-      {
         href: "/services/manual-testing",
-        label: "Manual testing",
-        description: "Exploratory and regression coverage before every release.",
+        label: "Manual & exploratory testing",
+        description: "Real people testing your key journeys before every release.",
+      },
+      {
+        href: "/services/playwright-automation",
+        label: "Playwright automation",
+        description: "Automated regression for critical paths, wired into CI.",
       },
       {
         href: "/services/api-testing",
@@ -239,206 +208,107 @@ export const primaryNav: PrimaryNavItem[] = [
         description: "Contract and integration checks that protect your backend.",
       },
       {
-        href: "/services/playwright-automation",
-        label: "Playwright automation",
-        description: "Playwright suites wired into CI for critical paths.",
-      },
-      {
-        href: "/services/performance-testing",
-        label: "Performance testing",
-        description: "Load signals and release gates for traffic spikes.",
-      },
-      {
-        href: "/ai",
-        label: "AI testing",
-        description: "Chatbots, RAG, LLM evals, and AI product QA.",
-      },
-      {
-        href: "/ai-qa-testing",
-        label: "AI QA / AI SQA",
-        description: "AI quality assurance for LLM and chatbot releases.",
-      },
-      {
-        href: "/software-quality-assurance",
-        label: "Software quality assurance",
-        description: "SQA retainers — risk, gates, and senior testing.",
-      },
-      {
-        href: "/quality-assurance-services",
-        label: "Quality assurance services",
-        description: "Remote QA services for SaaS teams.",
-      },
-      {
-        href: "/sqa-services",
-        label: "SQA services",
-        description: "Hire remote SQA on a monthly retainer.",
-      },
-      {
-        href: "/qa-qc-services",
-        label: "QA QC services",
-        description: "Quality assurance and quality control together.",
-      },
-      {
-        href: "/regression-testing-services",
-        label: "Regression testing",
-        description: "Release regression packs for weekly shipping.",
-      },
-      {
-        href: "/automation-testing-services",
-        label: "Automation testing",
-        description: "Playwright, Cypress, Selenium CI suites.",
-      },
-      {
         href: "/mobile-app-testing",
         label: "Mobile app testing",
-        description: "iOS and Android QA on remote retainers.",
+        description: "iOS and Android on real devices, including launch testing.",
+      },
+      {
+        href: "/chatbot-testing-services",
+        label: "AI chatbot testing",
+        description: "Wrong answers, hand-offs and edge cases before customers see them.",
+      },
+      {
+        href: "/ecommerce-testing-services",
+        label: "Shopify & e-commerce testing",
+        description: "Checkout, discounts, payments and mobile shopping flows.",
+      },
+      {
+        href: "/bug-bash-testing",
+        label: "Bug Bash ($499)",
+        description: "A day of testers trying to break your app. Bugs in 48 hours.",
+      },
+      {
+        href: "/real-user-testing",
+        label: "Real User Test ($299)",
+        description: "Watch 5 people try your product on video.",
+      },
+      {
+        href: "/accessibility-testing-services",
+        label: "Accessibility testing",
+        description: "WCAG 2.2 AA and ADA audits from $699.",
+      },
+      {
+        href: "/services",
+        label: "All QA services",
+        description: "Every testing service we offer.",
       },
     ],
   },
   { type: "link", href: "/pricing", label: "Pricing" },
+  { type: "link", href: "/portfolio", label: "Case Studies" },
+  { type: "link", href: "/white-label-qa", label: "For Agencies" },
+  { type: "link", href: "/blog", label: "Blog" },
+  { type: "link", href: "/contact", label: "Contact" },
   {
     type: "menu",
-    id: "resources",
-    label: "Resources",
+    id: "more",
+    label: "More Services",
+    href: "/more-services",
     children: [
       {
-        href: "/blog",
-        label: "Blog",
-        description: "Practical QA guides for product and engineering teams.",
+        href: "/ai-chatbot-development",
+        label: "AI chatbots & automation",
+        description: "Website and WhatsApp chatbots, AI agents and workflows.",
       },
       {
-        href: "/faq",
-        label: "FAQ",
-        description: "Retainers, timelines, and how engagements work.",
+        href: "/ai-development",
+        label: "Websites & MVPs",
+        description: "Landing pages, websites and web or mobile app MVPs.",
       },
       {
-        href: "/ai",
-        label: "AI testing guide",
-        description: "Chatbots, RAG, LLM evals — and how we price the lane.",
+        href: "/ai-support-sales",
+        label: "AI + human support & sales teams",
+        description: "Chat assistant plus human support and sales agents.",
       },
       {
-        href: "/blog/ai-testing-sprint-vs-retainer-addon",
-        label: "AI sprint vs add-on",
-        description: "When to buy a sprint vs fold AI into Growth or Scale.",
+        href: "/hire-remote-agents",
+        label: "Hire remote engineers & agents",
+        description: "Developers, AI/ML engineers and agents by role.",
+      },
+      {
+        href: "/more-services",
+        label: "See all other services",
+        description: "Everything we do besides QA.",
       },
     ],
   },
+];
+
+/** Non-QA services, shown on /more-services and in the footer. */
+export const moreServices = [
   {
-    type: "menu",
-    id: "company",
-    label: "Company",
-    children: [
-      {
-        href: "/about",
-        label: "About us",
-        description: "Hands-on QA with AI testing and optional AI build.",
-      },
-      {
-        href: "/portfolio",
-        label: "Portfolio",
-        description: "Anonymized QA snapshots — one lab, one report.",
-      },
-      {
-        href: "/best-qa-company",
-        label: "Best QA company",
-        description: "How to choose a QA partner — and when we fit.",
-      },
-      {
-        href: "/hire-qa-testers",
-        label: "Hire QA testers",
-        description: "Retainer vs full-time hire for SaaS teams.",
-      },
-      {
-        href: "/qa-retainer-vs-hiring",
-        label: "Retainer vs hiring",
-        description: "Cost and fit: monthly QA vs a full-time seat.",
-      },
-      {
-        href: "/qa-agency",
-        label: "QA agency",
-        description: "Remote monthly retainers for product teams.",
-      },
-      {
-        href: "/qa-agency-lahore",
-        label: "QA agency Lahore",
-        description: "Lahore-based testing company for local and global teams.",
-      },
-      {
-        href: "/software-testing-company",
-        label: "Testing company",
-        description: "Manual, API, and Playwright software testing.",
-      },
-      {
-        href: "/qa-services-usa",
-        label: "QA for US teams",
-        description: "Remote retainers for United States product teams.",
-      },
-      {
-        href: "/qa-services-canada",
-        label: "QA for Canadian teams",
-        description: "USD packages and ET/PT-friendly handoffs.",
-      },
-      {
-        href: "/qa-services-uk",
-        label: "QA for UK teams",
-        description: "USD retainers with UK-hour overlap.",
-      },
-      {
-        href: "/qa-services-australia",
-        label: "QA for Australian teams",
-        description: "USD packages and AEST-friendly handoffs.",
-      },
-      {
-        href: "/qa-services-europe",
-        label: "QA for European teams",
-        description: "USD retainers with EU-hour overlap.",
-      },
-      {
-        href: "/qa-services-germany",
-        label: "QA for German teams",
-        description: "Remote QA for German SaaS — English delivery.",
-      },
-      {
-        href: "/remote-qa-services",
-        label: "Remote QA services",
-        description: "Follow-the-sun QA without a local hire.",
-      },
-      {
-        href: "/qa-outsourcing",
-        label: "QA outsourcing",
-        description: "Outsource software QA on a monthly retainer.",
-      },
-      {
-        href: "/playwright-testing-company",
-        label: "Playwright testing company",
-        description: "Playwright automation wired into CI.",
-      },
-      {
-        href: "/software-testing-services",
-        label: "Software testing services",
-        description: "Manual, API, automation, and performance QA.",
-      },
-      {
-        href: "/outsourced-qa",
-        label: "Outsourced QA",
-        description: "Senior coverage without a hiring cycle.",
-      },
-      {
-        href: "/qa-agency",
-        label: "QA agency overview",
-        description: "What TestSync Lab is — remote QA retainers for SaaS.",
-      },
-      {
-        href: "/contact",
-        label: "Contact",
-        description: "Book a free QA audit or ask about AI testing.",
-      },
-      {
-        href: "/become-a-tester",
-        label: "Careers / Join us",
-        description: "QA testers, support agents, and sales assistants.",
-      },
-    ],
+    href: "/ai-chatbot-development",
+    title: "AI chatbots & automation",
+    summary:
+      "Website and WhatsApp chatbots that answer customers, plus AI agents that automate repetitive work. Chatbots from $449 setup + $99/mo, agents from $1,499.",
+  },
+  {
+    href: "/ai-development",
+    title: "Websites & MVPs",
+    summary:
+      "Landing pages from $449, websites from $799 and web or mobile app MVPs from $2,999, tested by our own QA team before launch.",
+  },
+  {
+    href: "/ai-support-sales",
+    title: "AI + human support & sales teams",
+    summary:
+      "An AI chat assistant plus human agents for live chat, email, phone and outbound sales. From $449/mo.",
+  },
+  {
+    href: "/hire-remote-agents",
+    title: "Hire remote engineers & agents",
+    summary:
+      "Developers, AI/ML engineers, support agents and SDRs by role, part-time or full-time, month to month.",
   },
 ] as const;
 

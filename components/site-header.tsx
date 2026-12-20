@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useId, useRef, useState } from "react";
-import { consultHref, FREE_CONSULT_LABEL } from "@/lib/cta";
+import { auditHref } from "@/lib/cta";
 import {
   primaryNav,
   SITE_EMAIL,
@@ -133,7 +133,7 @@ export function SiteHeader() {
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
-                  className={`rounded-lg px-3 py-2 transition-colors hover:bg-brand-soft/70 hover:text-brand ${
+                  className={`rounded-lg px-2.5 py-2 transition-colors hover:bg-brand-soft/70 hover:text-brand ${
                     active ? "bg-brand-soft/80 text-brand" : ""
                   }`}
                 >
@@ -155,7 +155,7 @@ export function SiteHeader() {
               >
                 <button
                   type="button"
-                  className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-2 transition-colors hover:bg-brand-soft/70 hover:text-brand ${
+                  className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-2 transition-colors hover:bg-brand-soft/70 hover:text-brand ${
                     active || open ? "bg-brand-soft/80 text-brand" : ""
                   }`}
                   aria-expanded={open}
@@ -206,10 +206,10 @@ export function SiteHeader() {
           })}
 
           <Link
-            href={consultHref("header")}
-            className="ml-2 rounded-full bg-brand px-4 py-2 text-white shadow-md shadow-brand/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-deep"
+            href={auditHref("header")}
+            className="ml-2 whitespace-nowrap rounded-full bg-brand px-4 py-2 text-white shadow-md shadow-brand/25 transition-all duration-300 hover:-translate-y-0.5 hover:bg-brand-deep"
           >
-            {FREE_CONSULT_LABEL}
+            Free QA audit
           </Link>
         </nav>
 
@@ -309,11 +309,11 @@ export function SiteHeader() {
             </li>
             <li>
               <Link
-                href={consultHref("header-mobile")}
+                href={auditHref("header-mobile")}
                 className="mt-1 inline-flex rounded-full bg-brand px-4 py-2.5 text-white"
                 onClick={() => setMobileOpen(false)}
               >
-                {FREE_CONSULT_LABEL}
+                Free QA audit
               </Link>
             </li>
           </ul>
