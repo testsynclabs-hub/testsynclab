@@ -9,6 +9,14 @@ export const SITE_LOGO = "https://www.testsynclab.com/brand/logo-icon-1024.png" 
 export const SITE_LINKEDIN =
   "https://www.linkedin.com/company/testsync-lab/" as const;
 export const SITE_INSTAGRAM = "https://www.instagram.com/testsync_lab/" as const;
+/**
+ * 15-minute call booking page (Google Calendar appointment schedule or Calendly).
+ * Set NEXT_PUBLIC_BOOKING_URL in Vercel. Booking buttons stay hidden until it is set.
+ */
+export const BOOKING_URL = (() => {
+  const raw = process.env.NEXT_PUBLIC_BOOKING_URL?.trim() || "";
+  return /^https:\/\/(calendar\.app\.google|calendar\.google\.com|calendly\.com|cal\.com)\//.test(raw) ? raw : "";
+})();
 
 export const SITE_TITLE =
   "QA Testing for SaaS & Shopify Stores | TestSync Lab" as const;

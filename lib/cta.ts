@@ -62,10 +62,10 @@ export function trialHref(source?: string) {
   return `/contact?${params.toString()}`;
 }
 
+/** Free QA audit: dedicated short-form landing page. */
 export function auditHref(source?: string) {
-  const params = new URLSearchParams({ plan: FREE_QA_AUDIT_PLAN });
-  if (source) params.set("source", source);
-  return `/contact?${params.toString()}`;
+  if (!source) return "/free-qa-audit";
+  return `/free-qa-audit?${new URLSearchParams({ source }).toString()}`;
 }
 
 export function isAiInquiry(plan: string) {

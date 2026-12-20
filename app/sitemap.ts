@@ -70,6 +70,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/ada-compliance-website-testing",
     "/shopify-accessibility-check",
     "/white-label-qa",
+    "/free-qa-audit",
+    "/pre-launch-qa-checklist",
     "/more-services",
     "/bug-bash-testing",
     "/real-user-testing",

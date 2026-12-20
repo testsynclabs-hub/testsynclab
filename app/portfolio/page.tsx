@@ -11,6 +11,7 @@ import {
   FREE_QA_AUDIT_LABEL,
 } from "@/lib/cta";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import { clientCaseStudies } from "@/lib/client-case-studies";
 
 export const metadata: Metadata = withSocial({
   title: "Case Studies & Example QA Work: SaaS, Mobile & API",
@@ -95,6 +96,27 @@ export default function PortfolioPage() {
           </div>
         </div>
       </section>
+
+      {clientCaseStudies.length > 0 ? (
+        <section className="border-b border-line bg-white py-16 sm:py-20" aria-labelledby="client-cases">
+          <div className="mx-auto max-w-6xl px-5 sm:px-8">
+            <h2 id="client-cases" className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep">
+              Client case studies
+            </h2>
+            <ul className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {clientCaseStudies.map((c) => (
+                <li key={c.slug}>
+                  <Link href={`/case-studies/${c.slug}`} className="block h-full rounded-2xl border border-line bg-surface p-6 transition hover:border-brand/40">
+                    <span className="text-xs font-bold uppercase tracking-[0.14em] text-brand">{c.clientType}</span>
+                    <span className="mt-2 block font-[family-name:var(--font-display)] text-lg font-bold text-slate-900">{c.headline}</span>
+                    <span className="mt-2 block text-sm leading-relaxed text-muted">{c.result}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : null}
 
       <section className="py-16 sm:py-20">
         <div className="mx-auto max-w-6xl px-5 sm:px-8">

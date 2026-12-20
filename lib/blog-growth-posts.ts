@@ -18,6 +18,108 @@ type BlogPost = {
 
 export const growthBlogPosts: BlogPost[] = [
   {
+    slug: "shopify-checkout-testing-checklist",
+    title: "Shopify Checkout Testing: 20 Checks Before a Sale or Theme Update",
+    description:
+      "A practical Shopify checkout testing checklist: cart, discounts, Shop Pay, shipping, taxes, apps and mobile. What to test before a sale, a theme update or a new app.",
+    date: "2026-12-20",
+    readingTime: "8 min",
+    tags: ["Shopify", "E-commerce", "QA Checklist"],
+    keywords: [
+      "shopify checkout testing",
+      "shopify testing checklist",
+      "test shopify checkout",
+      "shopify store QA",
+      "shopify theme update testing",
+      "shopify discount code testing",
+    ],
+    sections: [
+      {
+        heading: "Why Shopify checkouts still break",
+        paragraphs: [
+          "Shopify runs the checkout itself, so it's easy to assume nothing there can go wrong. In practice most checkout problems start before the checkout page: a theme update that breaks the cart drawer, an app that changes prices, a discount that stacks when it shouldn't, or a shipping rule that leaves one region with no options at all.",
+          "These bugs rarely show up on the owner's laptop. They show up on a customer's phone, during a sale, when you're busy and the cost of a broken checkout is highest. The checklist below is the one our testers use on Shopify stores. Run it before a big sale, after any theme update, and every time you install or update an app that touches the cart, prices or shipping.",
+        ],
+      },
+      {
+        heading: "Before you start: set up safe test orders",
+        paragraphs: [
+          "Don't test with real money on your live payment setup. Shopify lets you place test orders: if you use Shopify Payments you can turn on test mode, and on development or trial stores you can use Shopify's Bogus Gateway. Both let you complete a full checkout without charging a card. Turn test mode off again when you're done, and cancel or archive the test orders so they don't confuse your reports.",
+          "Use a phone as well as a laptop. Most Shopify traffic is mobile, and the cart drawer, sticky add-to-cart bars and pop-ups behave very differently on a small screen.",
+        ],
+      },
+      {
+        heading: "Product page and cart (checks 1 to 6)",
+        paragraphs: [
+          "1. Every variant can be selected: size, colour and any custom options. Pick each combination you sell and check the price, image and stock message update correctly.",
+          "2. Sold-out variants can't be added to the cart, and the message is clear. If you allow pre-orders or backorders, the wording says so.",
+          "3. Add to cart works from the product page, collection quick-add and any upsell blocks. Check the cart count and cart drawer update without a page reload.",
+          "4. Change quantities in the cart, remove items, and add them back. The subtotal should always match the line items.",
+          "5. Leave the store with items in the cart, come back later in the same browser, and check the cart is still there.",
+          "6. Cart notes, gift options and delivery date pickers (often added by apps) save and reach the order.",
+        ],
+      },
+      {
+        heading: "Discounts and pricing (checks 7 to 11)",
+        paragraphs: [
+          "7. Each active discount code works on the products it should, and is rejected on the ones it shouldn't. Try it in the cart and at checkout.",
+          "8. Expired, used-up and misspelled codes show a clear message and don't silently do nothing.",
+          "9. Discount combinations behave as intended. If a product discount and a free-shipping code shouldn't combine, prove it. This is where sale-day bugs usually hide.",
+          "10. Automatic discounts (buy X get Y, tiered spend) trigger at the right thresholds, including exactly on the threshold.",
+          "11. If you sell in more than one currency, prices, discounts and rounding look right in each currency you've enabled.",
+        ],
+      },
+      {
+        heading: "Checkout, payment and shipping (checks 12 to 16)",
+        paragraphs: [
+          "12. Complete a test order with each payment method you offer: cards, Shop Pay, PayPal, Apple Pay or Google Pay on supported devices, and any buy-now-pay-later option.",
+          "13. Use a declined test card. The error should be clear, the customer should stay on the payment step, and no order should be created.",
+          "14. Enter addresses in each region you ship to and check every shipping option and price. Make sure no valid address ends up with no shipping options.",
+          "15. Check taxes for at least two regions where the rules differ.",
+          "16. Try the express checkout buttons on the product and cart pages as well as the main checkout. They skip steps, so they can skip your assumptions too.",
+        ],
+      },
+      {
+        heading: "After the order (checks 17 to 20)",
+        paragraphs: [
+          "17. The order confirmation email arrives with the right products, prices, discount and branding, and its links work.",
+          "18. Stock goes down once, not twice, and apps that react to orders (fulfilment, reviews, loyalty points, accounting) each record the order exactly once.",
+          "19. Cancel and refund a test order. The customer email, stock level and any app data should all update.",
+          "20. Log in as a customer, if you offer accounts, and check the order appears in their history with the right status.",
+        ],
+      },
+      {
+        heading: "The three moments to run this checklist",
+        paragraphs: [
+          "Before a sale. Run the whole list a few days ahead, with the actual discount codes and banners you'll use, not test ones. Then run checks 3, 7, 9 and 12 again on the morning the sale starts.",
+          "After a theme update. Theme changes are the most common reason a cart drawer, variant picker or add-to-cart button stops working on mobile. Test a duplicate theme first, then publish.",
+          "After installing or updating an app. Any app that touches price, cart, upsells, subscriptions or shipping can change checkout behaviour. Run the cart, discount and checkout sections before you call it done.",
+        ],
+      },
+      {
+        heading: "Don't forget mobile and accessibility",
+        paragraphs: [
+          "Run the cart and checkout on a real iPhone and a real Android phone. Watch for pop-ups you can't close, sticky bars covering the checkout button, and the keyboard hiding form fields.",
+          "Then try the store with a keyboard only: can you choose a size, add to cart and reach checkout without a mouse? Icon-only buttons such as the cart, search and menu should have a name a screen reader can announce. These issues stop real customers from buying, and they're a common reason US stores receive ADA website complaints.",
+        ],
+      },
+      {
+        heading: "FAQ",
+        paragraphs: [
+          "Can I test Shopify checkout without being charged? Yes. Use Shopify Payments test mode or, on a development store, the Bogus Gateway. You can complete full test orders without real charges, then turn test mode off.",
+          "How often should I test my Shopify checkout? Before every sale or campaign, after every theme update, and after installing or updating any app that touches the cart, prices or shipping. A quick monthly check is a good habit even when nothing has changed.",
+          "Do I need automated tests for a Shopify store? Most small and mid-size stores do well with a manual checklist like this one, run at the right moments. Automation starts to pay off when you release theme changes every week or run many campaigns at once.",
+        ],
+      },
+      {
+        heading: "Want someone to run it for you?",
+        paragraphs: [
+          "Our testers run this checklist on real phones and browsers and send every bug with steps and a screen recording. Start with a free QA audit of your store at /free-qa-audit, see how we test online stores at /ecommerce-testing-services, or book a one-day Bug Bash before your next sale at /bug-bash-testing.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "qa-retainer-vs-full-time-hire-usa",
     title: "QA Retainer vs Full-Time Hire (USA): Which Should You Pick?",
     description:
