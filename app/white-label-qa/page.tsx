@@ -51,10 +51,35 @@ const points = [
     detail:
       "Websites, web apps, iOS and Android apps, Shopify and WooCommerce stores, including checkout and payment flows.",
   },
+];
+
+const confidentiality = [
+  "We sign your NDA (or ours) before we see a build, a brief or a client name.",
+  "We never contact your client, never mention TestSync Lab to them, and never list them as our client.",
+  "Reports, bug tickets and emails use your template, your terminology and your sender name if you want.",
+  "We use test accounts and staging links only. No production customer data unless you agree it in writing.",
+  "Access is removed when the project ends, and project files are deleted on request.",
+  "The same testers stay on your projects, so fewer people see your work and they learn your standards.",
+];
+
+const pricing = [
   {
-    title: "NDA from day one",
+    name: "Per project",
+    price: "$499",
+    note: "Bug Bash, one day",
     detail:
-      "We sign your NDA before we see anything, use test accounts only, and remove access when the project ends.",
+      "A small team tests one client app or site for a full day on real devices. Every bug with steps and video within 48 hours. Larger builds get a fixed quote before we start.",
+    href: "/bug-bash-testing",
+    cta: "How a Bug Bash works",
+  },
+  {
+    name: "Monthly",
+    price: "from $449",
+    note: "per month",
+    detail:
+      "A tester for your agency's projects every week: about 15 hours a week for $449, or full-time (about 40 hours a week) from $999. Month to month, cancel anytime.",
+    href: "/pricing",
+    cta: "See monthly plans",
   },
 ];
 
@@ -135,6 +160,49 @@ export default function WhiteLabelQaPage() {
               <li key={p.title} className="rounded-2xl border border-line bg-surface p-6">
                 <h3 className="font-[family-name:var(--font-display)] text-lg font-bold text-slate-900">{p.title}</h3>
                 <p className="mt-2 leading-relaxed text-slate-700">{p.detail}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="border-t border-line bg-brand-deep py-14 text-white sm:py-20" aria-labelledby="wl-nda">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <h2 id="wl-nda" className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight sm:text-4xl">
+            NDA and confidentiality
+          </h2>
+          <p className="mt-3 max-w-2xl text-lg text-blue-100">
+            Your client relationship stays yours. This is how we keep it that way.
+          </p>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            {confidentiality.map((c) => (
+              <li key={c} className="flex gap-3 rounded-2xl border border-white/15 bg-white/5 p-5">
+                <span className="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-sky-300" aria-hidden="true" />
+                <span className="leading-relaxed text-blue-50">{c}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="border-t border-line bg-white py-14 sm:py-20" aria-labelledby="wl-pricing">
+        <div className="mx-auto max-w-6xl px-5 sm:px-8">
+          <h2 id="wl-pricing" className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl">
+            Simple pricing
+          </h2>
+          <p className="mt-3 max-w-2xl text-muted">Pay per project, or keep a tester on your agency&apos;s work every month.</p>
+          <ul className="mt-8 grid gap-5 md:grid-cols-2">
+            {pricing.map((p) => (
+              <li key={p.name} className="flex flex-col rounded-2xl border border-line bg-surface p-6">
+                <p className="font-[family-name:var(--font-display)] text-lg font-bold text-slate-900">{p.name}</p>
+                <p className="mt-2">
+                  <span className="text-3xl font-extrabold text-brand-deep">{p.price}</span>
+                  <span className="ml-2 text-sm text-muted">{p.note}</span>
+                </p>
+                <p className="mt-3 flex-1 leading-relaxed text-slate-700">{p.detail}</p>
+                <Link href={p.href} className="mt-4 text-sm font-bold text-brand hover:text-brand-deep">
+                  {p.cta} →
+                </Link>
               </li>
             ))}
           </ul>

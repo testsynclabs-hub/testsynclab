@@ -4,6 +4,10 @@ import type { ReactNode } from "react";
 /** Money / commercial paths we linkify inside blog body copy. */
 const BLOG_PATH_LINKS: { path: string; label: string }[] = [
   { path: "/contact", label: "contact" },
+  { path: "/free-qa-audit", label: "free QA audit" },
+  { path: "/bug-bash-testing", label: "Bug Bash" },
+  { path: "/pre-launch-qa-checklist", label: "pre-launch QA checklist" },
+  { path: "/white-label-qa", label: "white-label QA" },
   { path: "/pricing", label: "pricing" },
   { path: "/best-qa-company", label: "best QA company" },
   { path: "/hire-qa-testers", label: "hire QA testers" },

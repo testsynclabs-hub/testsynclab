@@ -9,6 +9,7 @@ import { HeroHeadline } from "@/components/hero-headline";
 import { HeroVisual } from "@/components/hero-visual";
 import { Reveal } from "@/components/reveal";
 import { StickyCta } from "@/components/sticky-cta";
+import { BookCallButton } from "@/components/book-call-button";
 import { auditHref, trialHref } from "@/lib/cta";
 import {
   homeAudiences,
@@ -476,6 +477,9 @@ export default function HomePage() {
                 See a sample bug report →
               </Link>
             </p>
+            <div className="mt-6 max-w-xs">
+              <BookCallButton source="home-form" label="Or book a 15-minute call" />
+            </div>
           </div>
           <div>
             <ContactForm plan="audit" source="home-form" />

@@ -2,6 +2,7 @@ import { sendGAEvent } from "@next/third-parties/google";
 
 const PLAN_VALUES: Record<string, number> = {
   audit: 999,
+  checklist: 0,
   basic: 999,
   growth: 1899,
   scale: 2799,
