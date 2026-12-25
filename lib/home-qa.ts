@@ -141,6 +141,8 @@ export type HomeTestimonial = {
   name: string;
   /** optional extra line, e.g. "Shopify store testing" */
   context?: string;
+  /** optional public LinkedIn profile the client agreed to share */
+  linkedin?: string;
 };
 
 export const homeCaseStudies: HomeCaseStudy[] = [];
@@ -150,6 +152,7 @@ export const homeTestimonials: HomeTestimonial[] = [
     quote:
       "We had TestSync Lab test our app on both iOS and Android before release. They tested it on real devices, found issues we had completely missed, and gave us clear bug reports with steps and screenshots, so our developers could fix them fast. The release went much smoother because of it. Professional, quick and easy to work with.",
     name: "Danish Ammar, App founder",
+    linkedin: "https://www.linkedin.com/in/danishammar/",
   },
   {
     quote:

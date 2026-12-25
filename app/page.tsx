@@ -373,6 +373,16 @@ export default function HomePage() {
                       {t.name}
                     </p>
                     {t.context ? <p className="text-sm text-muted">{t.context}</p> : null}
+                    {t.linkedin ? (
+                      <a
+                        href={t.linkedin}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-1 inline-block text-sm font-semibold text-brand hover:text-brand-deep"
+                      >
+                        LinkedIn profile<span className="sr-only"> of {t.name} (opens in a new tab)</span>
+                      </a>
+                    ) : null}
                   </li>
                 ))}
               </ul>
