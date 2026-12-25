@@ -191,6 +191,16 @@ export function ServiceSeoPage({ landing }: { landing: GrowthLanding }) {
                   <p className="mt-5 border-t border-line pt-4 text-sm font-bold text-slate-900">
                     {t.name}
                   </p>
+                  {t.linkedin ? (
+                    <a
+                      href={t.linkedin}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-1 inline-block text-sm font-semibold text-brand hover:text-brand-deep"
+                    >
+                      LinkedIn profile<span className="sr-only"> of {t.name} (opens in a new tab)</span>
+                    </a>
+                  ) : null}
                 </li>
               ))}
             </ul>

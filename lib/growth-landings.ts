@@ -31,7 +31,7 @@ export type GrowthLanding = {
   serviceType: string;
   areaServed: string[];
   /** Real client reviews only, word for word, with the client's permission. */
-  testimonials?: { quote: string; name: string }[];
+  testimonials?: { quote: string; name: string; linkedin?: string }[];
 };
 
 const GLOBAL = [
@@ -528,6 +528,7 @@ export const growthLandings: GrowthLanding[] = [
         quote:
           "I reached out to TestSync Lab for technical support on the machine learning side of my research work. They were patient, explained things clearly and helped me get my setup and experiments running properly. Communication was easy even with the time difference, and they always replied quickly. I'd recommend them to anyone who needs reliable AI/ML help.",
         name: "Amina J., PhD researcher, China",
+        linkedin: "https://www.linkedin.com/in/amna-javed-8a6883221/",
       },
     ],
     serviceName: "Remote AI/ML engineers",
