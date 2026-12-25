@@ -33,9 +33,9 @@ export const rankLandings: RankLanding[] = [
     navDescription: "How to judge a QA partner — and when TestSync Lab fits.",
     eyebrow: "Buyer guide",
     h1: "Best QA company for SaaS — especially US product teams",
-    title: "Best QA Company USA & Worldwide | Remote Retainers from $449 | TestSync Lab",
+    title: "Best QA Company for Startups | Free QA Audit, from $449/mo",
     description:
-      "Looking for the best QA company for US SaaS startups? Compare fit signals: release speed, bug quality, retainer clarity. TestSync Lab offers remote QA from $449/mo with a free audit — also serving Canada, UK, AU, and worldwide.",
+      "How to pick a QA company for your startup: what to check, red flags to avoid, and real pricing. Remote QA from $449/mo, plus a free QA audit to start.",
     keywords: [
       "best QA company",
       "best QA company USA",

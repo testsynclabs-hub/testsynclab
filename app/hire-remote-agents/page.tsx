@@ -8,9 +8,9 @@ import { ORG_ID, SITE_NAME, SITE_URL } from "@/lib/site";
 import { allRoles, ROLES_PATH, roleFaqs, roleGroups, roleHref } from "@/lib/roles";
 
 export const metadata: Metadata = withSocial({
-  title: "Hire Remote Agents: Support, Sales & MIS",
+  title: { absolute: "Hire Remote Support & Sales Agents | From $449/mo" },
   description:
-    "Hire trained remote agents by role: support, CSM, collections, SDRs, appointment setters, MIS, VAs, QA testers and developers. From $449/mo, month-to-month.",
+    "Hire trained remote support agents, SDRs, appointment setters and VAs by role. From $449/mo, month-to-month. Get a quote within 24 hours.",
   keywords: [
     ...allRoles.map((role) => role.searchName),
     "hire remote agents",

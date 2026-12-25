@@ -320,9 +320,9 @@ export const growthLandings: GrowthLanding[] = [
   {
     slug: "customer-support-outsourcing",
     path: "/customer-support-outsourcing",
-    title: "Customer Support Outsourcing | AI + Human Agents from $449/mo | TestSync Lab",
+    title: "Customer Support Outsourcing | Live Chat Agents from $449/mo",
     description:
-      "Outsourced customer support with AI and trained human agents: live chat team from $449/mo, dedicated agents from $999/mo, phone support from $1,399/mo. Month-to-month for USA, UK, Europe, UAE, and Saudi businesses.",
+      "Outsource customer support for your US, UK, CA or AU business: live chat from $449/mo, dedicated agents from $999/mo. Month-to-month, quote in 24 hours.",
     keywords: [
       "customer support outsourcing",
       "outsourced customer service",
