@@ -170,6 +170,34 @@ export function ServiceSeoPage({ landing }: { landing: GrowthLanding }) {
         </div>
       </section>
 
+      {landing.testimonials && landing.testimonials.length > 0 ? (
+        <section
+          className="border-t border-line bg-surface py-16 sm:py-20"
+          aria-labelledby="client-reviews-heading"
+        >
+          <div className="mx-auto max-w-3xl px-5 sm:px-8">
+            <h2
+              id="client-reviews-heading"
+              className="font-[family-name:var(--font-display)] text-3xl font-extrabold tracking-tight text-brand-deep sm:text-4xl"
+            >
+              What clients say
+            </h2>
+            <ul className="mt-8 space-y-5">
+              {landing.testimonials.map((t) => (
+                <li key={t.name} className="rounded-2xl border border-line bg-white p-6 sm:p-7">
+                  <blockquote className="text-base leading-relaxed text-slate-800 sm:text-lg">
+                    &ldquo;{t.quote}&rdquo;
+                  </blockquote>
+                  <p className="mt-5 border-t border-line pt-4 text-sm font-bold text-slate-900">
+                    {t.name}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : null}
+
       <section className="border-t border-line bg-white py-16 sm:py-20" aria-labelledby="faq-heading">
         <div className="mx-auto max-w-3xl px-5 sm:px-8">
           <h2

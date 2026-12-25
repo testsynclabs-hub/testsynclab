@@ -123,7 +123,7 @@ export const homeFaqs = [
  * Case studies and testimonials. Only add REAL ones, with the client's permission.
  * The homepage section stays hidden until SHOW_HOME_PROOF is true AND there is at least one entry.
  */
-export const SHOW_HOME_PROOF = false;
+export const SHOW_HOME_PROOF = true;
 
 export type HomeCaseStudy = {
   /** e.g. "Shopify store, US" or the client name if they agreed to be named */
@@ -139,9 +139,26 @@ export type HomeTestimonial = {
   quote: string;
   /** e.g. "Amina K., Founder" as the client agreed */
   name: string;
-  /** e.g. "Shopify store testing" */
-  context: string;
+  /** optional extra line, e.g. "Shopify store testing" */
+  context?: string;
 };
 
 export const homeCaseStudies: HomeCaseStudy[] = [];
-export const homeTestimonials: HomeTestimonial[] = [];
+/** Real client reviews, word for word as the clients gave them. Do not edit the text. */
+export const homeTestimonials: HomeTestimonial[] = [
+  {
+    quote:
+      "We had TestSync Lab test our app on both iOS and Android before release. They tested it on real devices, found issues we had completely missed, and gave us clear bug reports with steps and screenshots, so our developers could fix them fast. The release went much smoother because of it. Professional, quick and easy to work with.",
+    name: "Danish Ammar, App founder",
+  },
+  {
+    quote:
+      "We brought in TestSync Lab to test our Magento store. They went through the full customer journey, from browsing and search to cart, checkout and account pages, on both desktop and mobile. Their bug reports were clear and well prioritised, so our team knew exactly what to fix first. Very thorough and easy to work with.",
+    name: "Paul H., COO, Ecommerce company, Dubai",
+  },
+  {
+    quote:
+      "TestSync Lab moved our gaming store from Magento to a custom platform. They rebuilt the customer side so it works properly on mobile, built a web admin panel that makes managing products and orders much easier, and tested everything thoroughly before launch. They kept us updated throughout and delivered what they promised.",
+    name: "Muhammad Sheikh, Ecommerce store owner, Dubai",
+  },
+];

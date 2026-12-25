@@ -360,14 +360,19 @@ export default function HomePage() {
               </ul>
             ) : null}
             {homeTestimonials.length > 0 ? (
-              <ul className="mt-10 grid gap-5 md:grid-cols-2">
+              <ul className="mt-10 grid gap-5 lg:grid-cols-3">
                 {homeTestimonials.map((t) => (
-                  <li key={t.name} className="rounded-2xl border border-line bg-white p-6">
-                    <blockquote className="text-lg leading-relaxed text-slate-800">
+                  <li
+                    key={t.name}
+                    className="flex flex-col rounded-2xl border border-line bg-surface p-6 sm:p-7"
+                  >
+                    <blockquote className="flex-1 text-base leading-relaxed text-slate-800">
                       &ldquo;{t.quote}&rdquo;
                     </blockquote>
-                    <p className="mt-4 text-sm font-bold text-slate-900">{t.name}</p>
-                    <p className="text-sm text-muted">{t.context}</p>
+                    <p className="mt-5 border-t border-line pt-4 text-sm font-bold text-slate-900">
+                      {t.name}
+                    </p>
+                    {t.context ? <p className="text-sm text-muted">{t.context}</p> : null}
                   </li>
                 ))}
               </ul>
