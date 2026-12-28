@@ -1115,6 +1115,85 @@ export const qaTestingLandings: RankLanding[] = [
     serviceName: "Real user testing",
   },
   {
+    slug: "google-play-closed-testing",
+    path: "/google-play-closed-testing",
+    navLabel: "Google Play launch QA",
+    navDescription: "Real QA during your 14-day closed test. $149.",
+    eyebrow: "Google Play launch QA",
+    h1: "Pass Google Play\u2019s 14-day closed test with real QA behind it",
+    title: "Google Play Closed Testing QA | 14-Day Launch Help, $149 | TestSync Lab",
+    description:
+      "New Google Play account? We test your app during the 14-day closed test, send a bug report each week so you can ship updates, and help with the production access form. $149.",
+    keywords: [
+      "google play closed testing",
+      "google play 12 testers 14 days",
+      "google play production access rejected",
+      "closed testing help",
+      "android app testing before launch",
+      "testers were not engaged with your app",
+    ],
+    intro:
+      "New personal Google Play accounts must run a closed test with at least 12 testers for 14 days before they can publish. Having testers is only half of it: Google also looks for real use, feedback and updates. During your 14 days, our testers use your app on real Android phones in 3 rounds, send you a bug report after each round so you can ship fixes, check your store listing paperwork, and help you write clear answers for the production access form. $149, fixed.",
+    highlights: [
+      {
+        title: "3 rounds of real testing",
+        detail:
+          "Days 1, 6 and 11 of your test: sign-up, main features, payments and crashes on real Android phones.",
+      },
+      {
+        title: "A bug report each round",
+        detail:
+          "Steps, device, Android version and a screen recording for every bug, so you can ship an update each week.",
+      },
+      {
+        title: "Production access help",
+        detail:
+          "A checklist for privacy policy, Data Safety, content rating and target audience, plus a review of your form answers.",
+      },
+    ],
+    pains: [
+      {
+        title: "\u201cTesters were not engaged\u201d",
+        detail:
+          "Testers installed the app once and never opened it again. Our testers actually use it, every round.",
+      },
+      {
+        title: "No feedback, no updates",
+        detail:
+          "Google likes to see feedback acted on. Our weekly bug reports give you real fixes to ship during the test.",
+      },
+      {
+        title: "Missing store paperwork",
+        detail:
+          "A missing privacy policy or an unfinished Data Safety form can block you even after 14 good days.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Do you provide all 12 testers?",
+        answer:
+          "No. Our QA team counts toward your list, and you bring the rest: friends, colleagues, your community or a tester-exchange group. We\u2019ll tell you good free ways to find them. We never use fake accounts or installs, because Google can tell and it puts your account at risk.",
+      },
+      {
+        question: "What does it cost?",
+        answer:
+          "$149 fixed for the full 14 days: 3 rounds of testing, 3 bug reports, the store paperwork checklist and a review of your production access answers.",
+      },
+      {
+        question: "Do you guarantee production access?",
+        answer:
+          "No one can honestly guarantee Google\u2019s decision. We make sure the testing is real, the feedback is acted on and your answers are clear, which is what Google says it checks.",
+      },
+      {
+        question: "What happens after launch?",
+        answer:
+          "Nothing, unless you want more. Many developers follow up with a Bug Bash before a big update or a monthly QA plan.",
+      },
+    ],
+    areaServedName: [...NA],
+    serviceName: "Google Play closed testing QA",
+  },
+  {
     slug: "shopify-accessibility-check",
     path: "/shopify-accessibility-check",
     navLabel: "Shopify accessibility check",

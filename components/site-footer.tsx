@@ -14,6 +14,7 @@ const serviceLinks = [
   { href: "/chatbot-testing-services", label: "AI chatbot testing" },
   { href: "/bug-bash-testing", label: "Bug Bash ($499)" },
   { href: "/real-user-testing", label: "Real User Test ($299)" },
+  { href: "/google-play-closed-testing", label: "Google Play launch QA ($149)" },
   { href: "/qa-release-check", label: "1-week QA trial ($449)" },
   // More
   { href: "/white-label-qa", label: "White-label QA for agencies" },

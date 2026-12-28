@@ -218,4 +218,11 @@ export const oneOffTests = [
     summary:
       "5 people who have never seen your product try to use it while recording their screen and voice. You see where they get stuck, in 3 business days.",
   },
+  {
+    name: "Google Play Launch QA",
+    price: "$149",
+    href: "/google-play-closed-testing",
+    summary:
+      "Real testing during your 14-day Google Play closed test: 3 rounds on Android phones, a bug report each round, and help with the production access form.",
+  },
 ] as const;
