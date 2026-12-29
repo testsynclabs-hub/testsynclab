@@ -52,6 +52,8 @@ const nextConfig: NextConfig = {
       { source: "/qa-services-melbourne", destination: "/qa-services-australia", permanent: true },
       { source: "/qa-services-berlin", destination: "/qa-services-germany", permanent: true },
       { source: "/qa-services-amsterdam", destination: "/qa-services-europe", permanent: true },
+      // Near-duplicate of /software-quality-assurance (same SQA intent); merged there.
+      { source: "/sqa-services", destination: "/software-quality-assurance", permanent: true },
     ];
   },
   async headers() {

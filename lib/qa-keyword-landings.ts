@@ -28,6 +28,11 @@ export const qaKeywordLandings: RankLanding[] = [
       "SQA company",
       "hire SQA",
       "SQA for SaaS",
+      "SQA testing services",
+      "hire SQA engineer",
+      "remote SQA",
+      "SQA outsourcing",
+      "SQA for startups",
     ],
     intro:
       "Software quality assurance is more than clicking through a build. SQA means risk maps, release gates, reproducible bugs, and a cadence your eng team can trust. TestSync Lab delivers remote SQA retainers from $449/mo — USA-first, also UK, Canada, Australia, and Europe.",
@@ -75,6 +80,16 @@ export const qaKeywordLandings: RankLanding[] = [
         question: "Do you offer AI SQA?",
         answer:
           "Yes — chatbot, RAG, and LLM evaluation as a scoped AI testing sprint or add-on. Classic SQA retainers stay on /pricing; AI lane on /ai and /ai-qa-testing.",
+      },
+      {
+        question: "SQA services vs hiring an SQA engineer?",
+        answer:
+          "Hire when you need a daily internal owner and can wait on recruiting. Buy SQA services when the next release needs coverage now. Compare on /qa-retainer-vs-hiring.",
+      },
+      {
+        question: "Do you cover QC as well?",
+        answer:
+          "Yes. Execution checks (QC-style verification) sit inside our QA and SQA retainers. See /quality-control-testing and /qa-qc-services.",
       },
       {
         question: "How do US teams start SQA with you?",
@@ -158,80 +173,6 @@ export const qaKeywordLandings: RankLanding[] = [
     ],
     areaServedName: [...NA],
     serviceName: "Quality assurance services for SaaS",
-  },
-  {
-    slug: "sqa-services",
-    path: "/sqa-services",
-    navLabel: "SQA services",
-    navDescription: "Hire remote SQA — release gates and senior testing.",
-    eyebrow: "SQA services",
-    h1: "SQA services: senior software quality assurance on a retainer",
-    title: "SQA Services | Hire Remote Software Quality Assurance from $449",
-    description:
-      "SQA services for SaaS startups. Hire remote software quality assurance for release gates, manual QA, API testing, and Playwright — monthly from $449. Free SQA audit.",
-    keywords: [
-      "SQA services",
-      "SQA testing services",
-      "hire SQA engineer",
-      "SQA company",
-      "remote SQA",
-      "SQA outsourcing",
-      "SQA for startups",
-    ],
-    intro:
-      "Looking for SQA services without a six-month hire? TestSync Lab staffs senior software quality assurance as a remote retainer. You get risk-ranked testing, clear bugs, and optional automation — primarily for US SaaS, also UK, Canada, Australia, and Europe.",
-    highlights: [
-      {
-        title: "SQA ownership without headcount delay",
-        detail:
-          "Named pod, weekly cadence, release-gate support on Scale — start in days after scope.",
-      },
-      {
-        title: "From exploratory to automation",
-        detail:
-          "Basic is manual SQA execution. Growth/Scale add API and Playwright CI depth.",
-      },
-      {
-        title: "AI SQA when you ship copilots",
-        detail:
-          "Classic SQA packages stay clean. Chatbot/LLM SQA is a separate sprint — see /ai-qa-testing.",
-      },
-    ],
-    pains: [
-      {
-        title: "Junior SQA benches that burn eng time",
-        detail:
-          "We write bugs your engineers reopen and fix — severity and evidence included.",
-      },
-      {
-        title: "SQA title, no release judgment",
-        detail:
-          "We prioritize money paths and failure modes, not vanity case counts.",
-      },
-      {
-        title: "Hourly SQA that vanishes on busy weeks",
-        detail:
-          "Retainers reserve capacity so quality does not stop when the sprint gets hard.",
-      },
-    ],
-    faqs: [
-      {
-        question: "SQA services vs hiring an SQA engineer?",
-        answer:
-          "Hire when you need a daily internal owner and can wait on recruiting. Buy SQA services when the next release needs coverage now. Compare on /qa-retainer-vs-hiring.",
-      },
-      {
-        question: "Do you cover QC as well?",
-        answer:
-          "Yes — execution checks (QC-style verification) sit inside our QA/SQA retainers. See /quality-control-testing and /qa-qc-services.",
-      },
-      {
-        question: "How do we start?",
-        answer: "Request a free audit at /contact.",
-      },
-    ],
-    areaServedName: [...NA, "Pakistan"],
-    serviceName: "SQA services for SaaS",
   },
   {
     slug: "quality-control-testing",
@@ -369,7 +310,7 @@ export const qaKeywordLandings: RankLanding[] = [
       {
         question: "Where does SQA fit?",
         answer:
-          "SQA is the broader quality system. See /software-quality-assurance and /sqa-services.",
+          "SQA is the broader quality system. See /software-quality-assurance.",
       },
       {
         question: "How do we start?",

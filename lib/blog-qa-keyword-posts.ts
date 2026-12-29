@@ -73,7 +73,7 @@ export const qaKeywordBlogPosts: BlogPost[] = [
       {
         heading: "SQA services = owned quality outcomes",
         paragraphs: [
-          "SQA services are not a pile of resumes. They are risk maps, executed tests, engineer-ready bugs, and release gates. TestSync Lab sells SQA as monthly retainers — see /sqa-services and /software-quality-assurance.",
+          "SQA services are not a pile of resumes. They are risk maps, executed tests, engineer-ready bugs, and release gates. TestSync Lab sells SQA as monthly retainers — see /software-quality-assurance.",
           "US startups use SQA services when hiring is too slow for the next launch. UK, Canada, and Europe buyers use the same model with timezone-aware handoffs.",
         ],
       },
@@ -242,6 +242,14 @@ export const qaKeywordBlogPosts: BlogPost[] = [
         heading: "Automation later is fine",
         paragraphs: [
           "Start with strong manual mobile QA. Add automation when flows stabilize. Related: /automation-testing-services.",
+        ],
+      },
+      {
+        heading: "Launching soon? Test the first-week journeys",
+        paragraphs: [
+          "Most bad launch reviews come from a few places: sign-up and login, the paywall and restore purchase, push permission prompts, and older phones. Test those on clean accounts, not the developer's phone.",
+          "For platform-specific checks see /ios-app-testing and /android-app-testing. New Google Play personal accounts also need a 14-day closed test before production; /google-play-closed-testing covers that for $149.",
+          "If your launch date is set, /app-launch-testing is a fixed-price test on real iPhones and Android phones with recorded bug reports and a retest. Send your app details through /contact and get a fixed quote in 24 hours.",
         ],
       },
     ],
