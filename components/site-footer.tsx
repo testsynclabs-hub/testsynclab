@@ -36,7 +36,6 @@ const serviceLinks = [
   { href: "/software-quality-assurance", label: "Software quality assurance" },
   { href: "/test-automation-company", label: "Test automation company" },
   { href: "/quality-assurance-services", label: "Quality assurance services" },
-  { href: "/sqa-services", label: "SQA services" },
   { href: "/qa-qc-services", label: "QA QC services" },
   { href: "/regression-testing-services", label: "Regression testing" },
   { href: "/functional-testing-services", label: "Functional testing" },

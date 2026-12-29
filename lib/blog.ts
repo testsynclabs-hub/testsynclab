@@ -445,6 +445,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Write exit criteria: smoke green, no open criticals, known issues listed, owner named. TestSync Lab uses this gate on Scale retainers so timezone handoffs stay explicit.",
           "Want this checklist applied to your product? Request a free QA audit and we will tailor the first regression pack to your next release.",
+          "Short on hands to run this list every release? /regression-testing-services runs it for you on a monthly retainer from $449. Get a free quote in 24 hours via /contact.",
         ],
       },
     ],

@@ -301,6 +301,7 @@ export const growthBlogPosts: BlogPost[] = [
         paragraphs: [
           "Shortlist two or three partners. Give each the same brief: staging access, top five revenue flows, and last month’s production bugs. Compare the quality of their audit notes — not their slide decks. The partner who finds real risk fastest is usually the right hire.",
           "TestSync Lab offers a free QA audit at /contact so US startups can see coverage gaps before committing. Monthly retainers start at $449. Chatbot and LLM testing stay a separate lane so product QA capacity stays predictable.",
+          "Compare plans side by side on /pricing, or start with the /free-qa-audit and get a written risk list before you sign anything.",
         ],
       },
     ],
