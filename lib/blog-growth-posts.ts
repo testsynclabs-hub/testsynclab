@@ -18,6 +18,105 @@ type BlogPost = {
 
 export const growthBlogPosts: BlogPost[] = [
   {
+    slug: "in-app-purchase-testing-checklist",
+    title: "In-App Purchase Testing Checklist for iOS and Android (2027)",
+    description:
+      "A practical in-app purchase testing checklist for iOS and Google Play: sandbox setup, subscriptions, trials, restore, refunds and the failures stores reject for.",
+    date: "2027-01-01",
+    readingTime: "7 min",
+    tags: ["Mobile App Testing", "App Launch", "QA Checklist"],
+    keywords: [
+      "in app purchase testing",
+      "in-app purchase testing checklist",
+      "ios in app purchase testing",
+      "google play in app purchase testing",
+      "test in-app purchases before launch",
+      "subscription testing mobile app",
+    ],
+    sections: [
+      {
+        heading: "Why in-app purchases break at launch",
+        paragraphs: [
+          "Payments are the one part of an app where a bug costs you money on day one. A paywall that doesn't load, a subscription that doesn't unlock, or a restore button that does nothing means lost revenue, refund requests and one-star reviews. It can also mean a rejection from App Review before you even launch.",
+          "The tricky part is that purchases behave differently in every environment. What works in Xcode on the developer's phone can fail on a clean TestFlight install, on a second Apple ID, or on an Android phone signed into a different Google account. This checklist is the set of checks we run before an app goes live with in-app purchases or subscriptions. Use it with your own team, or hand it to a tester.",
+        ],
+      },
+      {
+        heading: "Step 1: Set up test accounts properly",
+        paragraphs: [
+          "On iOS, there are two places to test. StoreKit Testing in Xcode lets developers test locally with a configuration file, no App Store Connect needed. That's useful early, but it's not the real store. Before launch you also need Sandbox Apple Accounts, created in App Store Connect under Users and Access. TestFlight builds use the sandbox environment, so testers don't get charged.",
+          "On Android, add your testers as license testers in the Google Play Console, then ship the build through the internal or closed testing track. License testers see test payment methods, like a test card that always approves and one that always declines, so you can test both paths without real money.",
+          "Create at least three test accounts per platform: one brand new, one that has already bought something, and one set to a different country or currency. Most purchase bugs only show up on one of these.",
+        ],
+      },
+      {
+        heading: "Step 2: One-time purchases and consumables",
+        paragraphs: [
+          "1. Every product loads with the right name, price and currency on the paywall or store screen. If products come back empty, the app should show a clear message, not a blank screen or a spinner that never stops.",
+          "2. A successful purchase unlocks the right content right away, without restarting the app.",
+          "3. Cancelling the purchase sheet returns the user to where they were, with no error and nothing unlocked.",
+          "4. A declined payment shows a plain message and lets the user try again.",
+          "5. Consumables (coins, credits, lives) are added once per purchase. Tap buy, then kill the app before it finishes, and check the balance when you reopen it. Credits should arrive once, not zero times and not twice.",
+          "6. On Android, purchases are acknowledged or consumed. Google Play refunds purchases that aren't acknowledged within three days, so a missing acknowledge call turns into a wave of silent refunds after launch.",
+          "7. Non-consumables (remove ads, unlock pro) survive a reinstall and show up on a second device with the same account.",
+        ],
+      },
+      {
+        heading: "Step 3: Subscriptions and free trials",
+        paragraphs: [
+          "Subscriptions are where most of the bugs live, because they change state over time. In both sandboxes, renewals happen much faster than in real life, so you can watch a full cycle in minutes instead of a month.",
+          "8. Starting a free trial unlocks premium and shows the trial end date if your app displays one.",
+          "9. The trial converts to paid, and the app keeps access with no gap.",
+          "10. Cancelling keeps access until the end of the paid period, then removes it. Premium shouldn't vanish the moment a user cancels, and it shouldn't stay forever after expiry.",
+          "11. Upgrades, downgrades and switching between monthly and yearly work, and the user ends up with one active plan, not two.",
+          "12. A user who is already subscribed can't buy the same plan again by accident.",
+          "13. Failed renewals are handled. Both stores have billing retry and an optional grace period. Check what the app does when payment fails: keep access during grace, then lock, with a message that tells the user to update their payment method.",
+          "14. Family Sharing on iOS, if you turned it on for a product, gives access to family members and removes it when they leave.",
+        ],
+      },
+      {
+        heading: "Step 4: Restore, refunds and edge cases",
+        paragraphs: [
+          "15. There is a visible Restore Purchases option, and it works on a fresh install and on a new device. Apple's App Review Guidelines (section 3.1.1) require a restore mechanism for restorable purchases, and a missing or broken one is a common reason builds get sent back.",
+          "16. Refunds remove access. On iOS, refunds come through App Store Server Notifications. On Android, use Real-time Developer Notifications or the voided purchases API. If your backend doesn't listen, refunded users keep premium.",
+          "17. Pending purchases are handled. Ask to Buy on iOS and cash or delayed payment methods on Google Play can leave a purchase waiting for hours. The app shouldn't unlock early or show an error. It should tell the user the purchase is pending.",
+          "18. Airplane mode or a weak connection during purchase doesn't lose the transaction. When the connection comes back, the app finishes the purchase and unlocks content.",
+          "19. If you validate receipts on your server, the server and the app agree. Test with the server slow or down, and make sure a user who paid isn't locked out because of a timeout.",
+          "20. If you use RevenueCat, Adapty or a similar tool, check that the entitlement in their dashboard matches what the user sees in the app for every case above.",
+        ],
+      },
+      {
+        heading: "Step 5: The paywall itself",
+        paragraphs: [
+          "Stores review the paywall screen, not just the code behind it. Check that the price, billing period and what happens after a free trial are clear before the user taps buy. Links to your terms and privacy policy should work. The close button should be visible and tappable. Test the paywall on a small phone, a large phone and a tablet if you support one, with the largest text size turned on. Text that runs off the screen or hides the price is easy to miss and easy for a reviewer to flag.",
+          "Then test it in every language and storefront you sell in. Prices should come from the store, not be hard-coded, so a user in the UK sees pounds and a user in Australia sees Australian dollars.",
+        ],
+      },
+      {
+        heading: "How long this takes",
+        paragraphs: [
+          "For one app on iOS and Android with a handful of products and a subscription, a careful pass through this list takes a tester a few days, mostly because of account setup, waiting for sandbox renewals and repeating each path on both platforms. It takes longer if your backend also tracks entitlements, because every case needs checking on the server too.",
+          "If you want someone outside the team to run it, this is part of our fixed-price /app-launch-testing package: two weeks on real iOS and Android devices, covering purchases, subscriptions, restore and the paywall, with recorded bug reports and a retest after fixes. For ongoing releases after launch, see /mobile-app-testing. If you're going through Google Play's closed testing requirement first, there's a separate /google-play-closed-testing option.",
+        ],
+      },
+      {
+        heading: "FAQ",
+        paragraphs: [
+          "Do testers get charged in the sandbox? No. Sandbox Apple Accounts and Google Play license testers use test payment methods, so no real money moves. Make sure testers use a sandbox or license tester account, not their personal one.",
+          "Can we test in-app purchases before the app is approved? Yes. On iOS, products need to be set up in App Store Connect, and you can test them through TestFlight or StoreKit Testing in Xcode before approval. On Android, the app needs to be uploaded to a testing track in the Play Console, and products need to be active.",
+          "Why does a purchase work for the developer but not for testers? Usually it's account setup: the tester isn't added as a sandbox or license tester, products aren't active yet, or the paid apps agreement isn't signed in App Store Connect. Check these first before digging into code.",
+          "Is automated testing enough for purchases? No. Unit tests and StoreKit Testing catch logic errors, but store dialogs, account states and real-device behavior still need manual checks before launch.",
+        ],
+      },
+      {
+        heading: "Get a free quote in 24 hours",
+        paragraphs: [
+          "Launching an app with purchases or subscriptions? Send us your app details and launch date at /contact. We'll reply within 24 hours with what we'd test, how long it takes and a fixed price. Pricing for launch tests starts from $449 for smaller apps, and you can see our other options at /pricing.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "shopify-checkout-testing-checklist",
     title: "Shopify Checkout Testing: 20 Checks Before a Sale or Theme Update",
     description:
